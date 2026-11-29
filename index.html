@@ -349,7 +349,7 @@
     const catLabel = { slang:'Slang', social:'Social Trend', meme:'Meme', abbreviation:'Abbreviation', news:'Of the moment', chengyu:'Chengyu' };
     let deck = [], queue = [], current = null, showingBack = false;
     let mode = 'study';
-    let sortBy = 'new', filterCat = 'all', searchText = '';
+    let sortBy = 'new', filterCat = 'all', searchText = '', hidePrinted = false;
     // Reference modes live in reference.json, apart from vocab.json: they are
     // read-only lists that never enter the review queue, and the daily fetch
     // doesn't own them. Maps a nav mode -> its collection in that file.
@@ -1067,6 +1067,9 @@
     // ---------- render: browse ----------
     function passesFilter(c){
       if (filterCat !== 'all' && c.category !== filterCat) return false;
+      // `printed` is the date a word went out on a printed glossary; this toggle
+      // leaves those out, so an export holds only what hasn't been printed yet.
+      if (hidePrinted && c.printed) return false;
       if (searchText){
         const norm = s => (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
         const q = norm(searchText);
@@ -1127,6 +1130,9 @@
             </select>
           </div>
           <div class="chips">${chips}</div>
+          <div class="chips">
+            <button class="chip ${hidePrinted?'active':''}" id="hidePrinted" title="Leave out words already on a printed glossary — applies to the list and to exports">Hide printed (${deck.filter(c=>c.printed).length})</button>
+          </div>
           <div class="export-row">
             <span class="label">Export</span>
             <button class="export-btn" id="exportCsv" title="Download the words shown as a CSV (opens in Excel)">Excel (CSV)</button>
@@ -1140,7 +1146,8 @@
       sel.value = sortBy;
       sel.addEventListener('change', e => { sortBy = e.target.value; renderBrowse(); });
       bindLiveSearch(document.getElementById('search'), v => { searchText = v; renderBrowse(); });
-      main.querySelectorAll('.chip').forEach(ch => ch.addEventListener('click', () => { filterCat = ch.dataset.cat; renderBrowse(); }));
+      main.querySelectorAll('.chip[data-cat]').forEach(ch => ch.addEventListener('click', () => { filterCat = ch.dataset.cat; renderBrowse(); }));
+      document.getElementById('hidePrinted').addEventListener('click', () => { hidePrinted = !hidePrinted; renderBrowse(); });
       document.getElementById('exportCsv').addEventListener('click', () => exportDeck('csv'));
       document.getElementById('exportXml').addEventListener('click', () => exportDeck('xml'));
       main.querySelectorAll('.item').forEach(it => it.addEventListener('click', e => {
@@ -1153,7 +1160,7 @@
     // Columns to export, in order. Edward will refine this list / structure later.
     // `sources` is an array of {url, note, lang}; it's flattened per format below
     // (one delimited cell in CSV, nested <source> elements in XML).
-    const EXPORT_COLUMNS = ['id','hanzi','pinyin','literal','meaning','meaning_zh','example','example_pinyin','example_translation','context','category','date_added','sources'];
+    const EXPORT_COLUMNS = ['id','hanzi','pinyin','literal','meaning','meaning_zh','example','example_pinyin','example_translation','context','category','date_added','printed','sources'];
 
     // Flatten the sources array into a single CSV cell: "note — url (lang)" per
     // source, joined by " | ". Empty string if none.

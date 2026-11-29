@@ -262,6 +262,9 @@ example. Every source object has three required fields:
 Use the actual sources you verified the term against in step 4 — **copy the URL from a real search
 result, never construct or guess one.** If you leaned on several, list them all. Sourcing is never
 shown on the study card — it exists to keep entries verifiable and to be pulled out on export.
+
+Some entries also carry an optional `printed` date (`YYYY-MM-DD`): the day the word went out on a printed
+glossary. **Never set or change it in a fetch run.** New entries simply don't have it.
 `add_words.py` rejects any entry whose `sources` is missing or malformed.
 
 ## Quality bar

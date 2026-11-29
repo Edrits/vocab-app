@@ -97,6 +97,11 @@ def validate(entry, i):
                     f"not one of {sorted(CATEGORIES)}")
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", entry["date_added"]):
         errs.append(f"entry {i} ({entry['hanzi']}): date_added must be YYYY-MM-DD")
+    # Optional: the date this word went out on a printed glossary. Set by hand
+    # after a print run, never by the daily fetch.
+    if "printed" in entry and not (isinstance(entry["printed"], str)
+                                   and re.fullmatch(r"\d{4}-\d{2}-\d{2}", entry["printed"])):
+        errs.append(f"entry {i} ({entry['hanzi']}): printed must be YYYY-MM-DD when present")
     for f in ("pinyin", "example_pinyin"):
         if re.search(r"[a-zA-Zü]\d", entry[f]):
             errs.append(f"entry {i} ({entry['hanzi']}): '{f}' looks like tone numbers — "
