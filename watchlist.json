@@ -1,13 +1,5 @@
 [
   {
-    "hanzi": "零分朋友",
-    "reason": "niche",
-    "first_seen": "2026-11-01",
-    "last_seen": "2026-11-01",
-    "sightings": 1,
-    "note": "Weibo hot search 2026-10-31 '王子璇眼里文吉儿已经是零分朋友了' — from a reality show (再见朋友?) about friendship rifts. Tied to one show so far; watch if it becomes a general label for a friend you've written off."
-  },
-  {
     "hanzi": "刷题闯关",
     "reason": "unverified",
     "first_seen": "2026-11-02",
@@ -259,9 +251,9 @@
     "hanzi": "融脸",
     "reason": "unverified",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-28",
-    "sightings": 2,
-    "note": "Baidu hot search 2026-11-27 '《丑狐》融脸': a model says her likeness was merged into an AI short-drama 'cyber villain'. Seems a variant of deck word 偷脸 (added 2026-11-27); add only if 融脸 gets its own established sense. | 2026-11-28: 2026-11-28: Re-sighted on Baidu hot search ('我的脸被AI融走了 谁之责' — model says AI short drama 融脸'd her; experts say liability is hard to pin down). Still reads as a variant of deck word 偷脸."
+    "last_seen": "2026-11-29",
+    "sightings": 3,
+    "note": "Baidu hot search 2026-11-27 '《丑狐》融脸': a model says her likeness was merged into an AI short-drama 'cyber villain'. Seems a variant of deck word 偷脸 (added 2026-11-27); add only if 融脸 gets its own established sense. | 2026-11-28: 2026-11-28: Re-sighted on Baidu hot search ('我的脸被AI融走了 谁之责' — model says AI short drama 融脸'd her; experts say liability is hard to pin down). Still reads as a variant of deck word 偷脸. | 2026-11-29: 2026-11-29: Third Baidu hot-search sighting ('模特遭AI短剧融脸：脸上的痣都一样'). Still reads as a variant of deck word 偷脸."
   },
   {
     "hanzi": "数字实习生",
@@ -278,5 +270,21 @@
     "last_seen": "2026-11-28",
     "sightings": 1,
     "note": "Blank-faced Bikini Bottom residents from SpongeBob used as a stand-in for exhausted office workers; seen as a Halloween costume theme in Digitaling 2026-11-03 (digitaling.com/articles/1615564.html). Add if used as a general label for the worker state."
+  },
+  {
+    "hanzi": "俺不中嘞",
+    "reason": "unverified",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "sightings": 1,
+    "note": "Mock-Henanese 'I can't / no way', made up by self-styled beginners learning Henan dialect tones (World Journal via 新周刊, 2025); on 克劳锐's 2025 top-ten 梗 list (woshipm.com/it/6307727.html). No explainer for the phrase itself or sign of current use found 2026-11-29."
+  },
+  {
+    "hanzi": "职场CK裤衩",
+    "reason": "unverified",
+    "first_seen": "2026-11-29",
+    "last_seen": "2026-11-29",
+    "sightings": 1,
+    "note": "'AI is job seekers' CK underpants' — you must wear it and let the waistband show, i.e. flaunt AI skills on the CV (36氪/酷玩实验室 2026-06-15, 36kr.com/p/3854150322050056). Only one author's phrase so far; check for independent use."
   }
 ]

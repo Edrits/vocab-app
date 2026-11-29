@@ -10425,5 +10425,73 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "jineng-wuziqi",
+    "hanzi": "技能五子棋",
+    "pinyin": "jìnéng wǔzǐqí",
+    "literal": "skill(s) + gomoku (five-in-a-row)",
+    "meaning": "Catchphrase template from a surreal comedy sketch: 'Skill gomoku — flying sand and rolling stones!' Netizens swap 五子棋 for any noun (技能谷子, 技能刑法题, 技能演唱会) and tack on a grandiose move name to mock something ordinary being dressed up with absurd 'special skills', or just for nonsense hype.",
+    "meaning_zh": "源自喜剧小品《技能五子棋》的流行句式：“技能五子棋，飞沙走石！”网友把“五子棋”换成任何名词（技能谷子、技能刑法题、技能演唱会），再配一个夸张的招式名，用来调侃把普通事物硬加上离谱“技能”，或单纯抽象搞笑。",
+    "example": "我玩的可不是普通的谷子，是技能谷子——飞沙走石！",
+    "example_pinyin": "Wǒ wán de kě bú shì pǔtōng de gǔzi, shì jìnéng gǔzi — fēi shā zǒu shí!",
+    "example_translation": "I'm not into ordinary fan merch — this is *skill* merch: flying sand and rolling stones!",
+    "context": "A sketch on the variety show 喜人奇妙夜 (Happy Tonight) by 张兴朝 and 李嘉诚, with 张呈, developed from a framework built with writer 翟小明 in workshops and live shows. Its pitch: traditional gomoku is just lining up five stones — 'so dull, so boring' — so they add skills. Principal '技能五' and student '子棋' battle with moves like 飞沙走石 ('flying sand, rolling stones') and 力拔山兮 (from Xiang Yu's 'strength to uproot mountains'), which here means smashing the board to win. It scored modestly with the live audience but went viral online; per The Paper (Oct 2025), people replaced 五子棋 with 谷子, 刑法题, 演唱会, 动画片 and more, and the bit turned up at top singers' concerts and in livestream rooms. Its pure absurdity split viewers — some lamented comedy going 抽象 — which is part of its appeal to the 搞抽象 crowd.",
+    "category": "meme",
+    "date_added": "2026-11-29",
+    "sources": [
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_31834785",
+        "note": "澎湃新闻《今年最爆的笑话，5个字》(2025-10-27)：《技能五子棋》创作经过与网络二创",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.36kr.com/p/3626312061830402",
+        "note": "36氪/卡思数据《爆火的年末热梗，藏着年轻人的精神密码》(2026-01-05)，列入年末热梗",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "yuzhi-renliang",
+    "hanzi": "预制人粮",
+    "pinyin": "yùzhì rénliáng",
+    "literal": "pre-made (as in 预制菜) + human feed (as in 猫粮/狗粮)",
+    "meaning": "Self-mocking name for DIY batch meal prep: chopped, blanched veg, carbs and protein frozen in bulk at the weekend, then scooped out, microwaved and sauced on weekdays. The joke is that the colourful frozen chunks look like freeze-dried pet food — 'kibble for humans'.",
+    "meaning_zh": "自嘲式说法，指自己动手批量备餐：周末把蔬菜、主食和肉切块焯水后冷冻，工作日铲一勺加热拌酱就能吃。笑点在于这些花花绿绿的冻块看起来像宠物冻干——给人吃的“粮”。",
+    "example": "周末花两小时做了一冰箱预制人粮，这周午饭不用点外卖了。",
+    "example_pinyin": "Zhōumò huā liǎng xiǎoshí zuòle yì bīngxiāng yùzhì rénliáng, zhè zhōu wǔfàn búyòng diǎn wàimài le.",
+    "example_translation": "Spent two hours at the weekend filling the freezer with human kibble — no takeaway lunches this week.",
+    "context": "A 2026 social-media trend with its own Xiaohongshu hashtag full of try-it posts, mostly from 减脂打工人 (office workers on a diet) tired of takeaway. 新周刊 (via 36氪, July 2026) describes it as 'DIY healthy meal prep': one supermarket run under ¥100 lasts a week, under ¥10 a portion. The name fuses 预制菜 (factory pre-made dishes, a byword for suspicious, overpriced food) with 宠物粮 — 'who'd have thought that while pets snub their kibble, young people would fall for human kibble'. The article's point: young people don't object to 预制 as such, only to paying for it.",
+    "category": "slang",
+    "date_added": "2026-11-29",
+    "sources": [
+      {
+        "url": "https://www.36kr.com/p/3876832833073409",
+        "note": "36氪/新周刊《减脂打工人，终于开始吃“预制人粮”了》(2026-07-01)",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "po-xian",
+    "hanzi": "坡县",
+    "pinyin": "Pōxiàn",
+    "literal": "Po (from 新加坡) + county",
+    "meaning": "Mildly loaded nickname for Singapore used on the Chinese internet: taking the 坡 of 新加坡 and calling it a 'county' jokingly shrinks the city-state to a county-level place in China. Mostly banter, but critics in Singapore call it condescending.",
+    "meaning_zh": "中文互联网上对新加坡的戏称：取“新加坡”的“坡”字加上“县”，把这个城市国家说成中国的一个县级地方。多为调侃，但新加坡有人认为带有轻视、贬低意味。",
+    "example": "下个月去坡县出差，听说那边的咖椰吐司很好吃。",
+    "example_pinyin": "Xià gè yuè qù Pōxiàn chūchāi, tīngshuō nàbiān de kāyē tǔsī hěn hǎochī.",
+    "example_translation": "I'm off to 'Po County' on a work trip next month — I hear the kaya toast is great.",
+    "context": "Used on Chinese social media by mainland netizens and by Chinese immigrants living in Singapore. In October 2023 language researcher 汪惠迪 argued in Lianhe Zaobao, Singapore's biggest Chinese-language paper, that it is derogatory — especially from Chinese people who live and work there — likening it to the 'little red dot' jibe and asking how Chinese users would feel about a similar label for China. The related Weibo hashtag passed 100 million views; many replies joked about upgrading it to 'Po village' or 'Po prefecture' and called him oversensitive, while some admitted a double standard. A tidy example of how a cute shortening carries a size-and-status jab.",
+    "category": "social",
+    "date_added": "2026-11-29",
+    "sources": [
+      {
+        "url": "https://www.whatsonweibo.com/wang-huidi-stop-referring-to-singapore-as-a-chinese-county-坡县/",
+        "note": "What's on Weibo (Manya Koetse, 2023-10-14): Wang Huidi on 'Po County' and Weibo reactions",
+        "lang": "en"
+      }
+    ]
   }
 ]
