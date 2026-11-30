@@ -10628,5 +10628,83 @@
         "lang": "en"
       }
     ]
+  },
+  {
+    "id": "fanxiang-daigou",
+    "hanzi": "反向代购",
+    "pinyin": "fǎnxiàng dàigòu",
+    "literal": "reverse + buying on someone's behalf",
+    "meaning": "'Reverse daigou': foreigners buying Chinese goods, whether as tourists stocking up in China or as sellers shipping Chinese products abroad. The mirror image of the old daigou trade, in which Chinese shoppers brought back luxury goods, cosmetics and baby formula from overseas.",
+    "meaning_zh": "外国人反过来“代购”中国商品：外国游客来华大量采购，或者有人把中国商品卖到海外。与过去中国人出国代购奢侈品、化妆品、奶粉的方向正好相反。",
+    "example": "以前是我们出国代购，现在老外来中国反向代购无人机。",
+    "example_pinyin": "Yǐqián shì wǒmen chūguó dàigòu, xiànzài lǎowài lái Zhōngguó fǎnxiàng dàigòu wúrénjī.",
+    "example_translation": "We used to go abroad to buy stuff for people back home; now foreigners come to China to reverse-daigou drones.",
+    "context": "代购 (buying abroad for clients at home) was a huge grey trade in the 2010s, with Chinese students and tourists hauling suitcases of foreign goods home. By 2025 the joke had flipped: China Daily (25 June 2025) reported that visa-free entry, instant tax refunds (即买即退) and China's manufacturing strength had fuelled foreigners' 反向代购 in China, and a Ministry of Commerce researcher noted the shopping list had moved from silk and tea to drones and smart wearables. Netizens use it with some pride and some irony, alongside China Haul videos and 'city不city' tourism. It was back on Baidu hot search on 30 Nov 2026 with a post-2005-born student in Yiwu who livestreams Chinese goods to overseas buyers ('05后女大学生反向代购月入6万多').",
+    "category": "slang",
+    "date_added": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://cn.chinadaily.com.cn/a/202506/26/WS685d1da0a31009d21e5bed1e.html",
+        "note": "中国日报网 2025-06-26：商务部研究院专家谈外国人在华消费与“反向代购”",
+        "lang": "zh"
+      },
+      {
+        "url": "https://top.baidu.com/board?tab=realtime",
+        "note": "百度热搜 2026-11-30：“05后女大学生反向代购月入6万多”",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "sanbengzi",
+    "hanzi": "三蹦子",
+    "pinyin": "sānbèngzi",
+    "literal": "three + hop/bounce + (noun suffix)",
+    "meaning": "Colloquial, affectionate name for a (now usually electric) three-wheeled tricycle, the humble runabout of Chinese villages and small towns. Online it has become a symbol of cheap, practical Chinese kit winning fans abroad.",
+    "meaning_zh": "对三轮车（如今多为电动三轮车）的俗称，带点土味和亲切感，是乡镇里最常见的代步工具。网上它成了“便宜又好用的中国货走红海外”的象征。",
+    "example": "美国老爷子开着三蹦子接孙子放学，倒车提示音一响，全网都笑了。",
+    "example_pinyin": "Měiguó lǎoyézi kāizhe sānbèngzi jiē sūnzi fàngxué, dàochē tíshìyīn yì xiǎng, quán wǎng dōu xiào le.",
+    "example_translation": "An American grandpa picks his grandson up from school on a sanbengzi, and the moment the reversing beeper goes off the whole internet is laughing.",
+    "context": "A homely regional word that went national as a meme. In early 2024 videos titled '国产三蹦子在美国小镇引发关注' went viral: an American family reverses a Chinese electric tricycle out of the backyard to its familiar Mandarin reversing alert, and the grandfather, who got it through his Chinese daughter-in-law, says it makes the school run much easier. Jiemian (14 Feb 2025) reported exports of about 600,000 units in 2023 and about 650,000 in 2024, selling for roughly US$3,000–4,000 in the US. 三蹦子出海 became a running proud-and-amused joke, and on 30 Nov 2026 Baidu hot search again carried '美国家长骑中国产三蹦子接孩子放学'.",
+    "category": "slang",
+    "date_added": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://www.jiemian.com/article/12349533.html",
+        "note": "界面新闻/华商韬略 2025-02-14：国产电动三轮车“三蹦子”走红海外与出口数据",
+        "lang": "zh"
+      },
+      {
+        "url": "https://top.baidu.com/board?tab=realtime",
+        "note": "百度热搜 2026-11-30：“美国家长骑中国产三蹦子接孩子放学”",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "xiaozuowen",
+    "hanzi": "小作文",
+    "pinyin": "xiǎo zuòwén",
+    "literal": "short + composition (a school essay task)",
+    "meaning": "A long, emotional online post (often with chat screenshots or edited clips) telling one's side of a story to win sympathy: a celebrity's tell-all, an influencer tearing into a rival, a break-up laid out for the internet to judge. Usually sneering, implying it is one-sided, embellished or manipulative. In stock-market talk it also means a planted rumour that moves prices.",
+    "meaning_zh": "指在社交媒体上用长文、聊天截图、剪辑音视频讲述个人经历、博取共情的帖子，如明星自曝、网红“手撕”同行、情感纠纷求网友评理。多含贬义，暗指内容片面、夸张甚至歪曲事实。在股市里也指影响行情的虚假传闻。",
+    "example": "又一篇分手小作文，看完我只想听听另一方怎么说。",
+    "example_pinyin": "Yòu yì piān fēnshǒu xiǎo zuòwén, kàn wán wǒ zhǐ xiǎng tīngting lìng yì fāng zěnme shuō.",
+    "example_translation": "Another break-up essay. Having read it, all I want is to hear the other side.",
+    "context": "Borrowed from school: 小作文 is the short writing task in Chinese and English exams, as opposed to the long 大作文. Online the irony is that these posts are anything but short, and they are composed with an exam-essay feel for rhetoric. The Paper (via Sohu, 3 Sep 2026) defines it as using long texts, chat screenshots and edited audio or video to recount personal experience, win empathy and get what you want, and notes that authors usually cast themselves as the weak party or the victim. '发小作文' is now the stock verb for a public statement in any celebrity or corporate row, and 写小作文 can be milder too: on 30 Nov 2026 Baidu hot search ran '外国游客为广州写了一篇小作文' for a Swedish blogger's gushing post about Guangzhou.",
+    "category": "slang",
+    "date_added": "2026-11-30",
+    "sources": [
+      {
+        "url": "https://www.sohu.com/a/1071241769_260616",
+        "note": "澎湃新闻（搜狐转载）2026-09-03：评“小作文”博取共情的网络现象，含定义",
+        "lang": "zh"
+      },
+      {
+        "url": "https://top.baidu.com/board?tab=realtime",
+        "note": "百度热搜 2026-11-30：“外国游客为广州写了一篇小作文”",
+        "lang": "zh"
+      }
+    ]
   }
 ]

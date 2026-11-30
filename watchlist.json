@@ -1,13 +1,5 @@
 [
   {
-    "hanzi": "刷题闯关",
-    "reason": "unverified",
-    "first_seen": "2026-11-02",
-    "last_seen": "2026-11-02",
-    "sightings": 1,
-    "note": "Job seekers' metaphor for endless layered online tests and AI interviews ('找工作怎么成了无尽的刷题闯关', Baidu hot search 2026-11-02). Only seen as a headline phrase; check whether it is used as a standalone label for the hiring grind."
-  },
-  {
     "hanzi": "糊综",
     "reason": "unverified",
     "first_seen": "2026-11-03",
@@ -243,9 +235,9 @@
     "hanzi": "暖到发紫",
     "reason": "too-new",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-27",
-    "sightings": 1,
-    "note": "Baidu hot search 2026-11-27 '大回暖来了 暖到发紫' (big warm spell from 30 Nov). Hyperbolic 'X到发紫' intensifier (cf. 红到发紫); check whether X到发紫 is a productive netizen formula with a real explainer."
+    "last_seen": "2026-11-30",
+    "sightings": 2,
+    "note": "Baidu hot search 2026-11-27 '大回暖来了 暖到发紫' (big warm spell from 30 Nov). Hyperbolic 'X到发紫' intensifier (cf. 红到发紫); check whether X到发紫 is a productive netizen formula with a real explainer. | 2026-11-30: Re-sighted 2026-11-30 as Baidu '暖到离谱 12月全国多地首次热上30℃' (X到离谱 rather than 发紫). Still weather-headline phrasing; no explainer for the formula."
   },
   {
     "hanzi": "融脸",
@@ -286,5 +278,13 @@
     "last_seen": "2026-11-29",
     "sightings": 1,
     "note": "'AI is job seekers' CK underpants' — you must wear it and let the waistband show, i.e. flaunt AI skills on the CV (36氪/酷玩实验室 2026-06-15, 36kr.com/p/3854150322050056). Only one author's phrase so far; check for independent use."
+  },
+  {
+    "hanzi": "小字成语",
+    "reason": "unverified",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-11-30",
+    "sightings": 1,
+    "note": "Swapping 大 for 小 in chengyu for a meek, 'out of moves' cuteness (小发雷霆, 小名鼎鼎, 心怀小志); 知著网 piece by 锡箔 via 虎嗅 2026-05-22 (m.huxiu.com/article/4860727.html), also on 腾讯新闻. 2026-11-30 search found no second source or current use."
   }
 ]
