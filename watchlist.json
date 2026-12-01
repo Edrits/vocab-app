@@ -1,13 +1,5 @@
 [
   {
-    "hanzi": "糊综",
-    "reason": "unverified",
-    "first_seen": "2026-11-03",
-    "last_seen": "2026-11-03",
-    "sightings": 1,
-    "note": "'Flop variety show' (糊 as in deck word 糊咖). Baidu hot search 2026-11-03 said Mango TV's fortunes improved thanks to 后会友期, the 许飞/厉娜 show once mocked as a 糊综. Check whether it is in wide use as a standalone label."
-  },
-  {
     "hanzi": "XX的天塌了",
     "reason": "unverified",
     "first_seen": "2026-11-04",
@@ -286,5 +278,29 @@
     "last_seen": "2026-11-30",
     "sightings": 1,
     "note": "Swapping 大 for 小 in chengyu for a meek, 'out of moves' cuteness (小发雷霆, 小名鼎鼎, 心怀小志); 知著网 piece by 锡箔 via 虎嗅 2026-05-22 (m.huxiu.com/article/4860727.html), also on 腾讯新闻. 2026-11-30 search found no second source or current use."
+  },
+  {
+    "hanzi": "覆面系",
+    "reason": "too-new",
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "sightings": 1,
+    "note": "Douyin hot list 2026-12-01 '张馨予的覆面系还是太权威了': a styling look with veils/masks/high collars hiding part of the face, stressing the eyes and a cool, mysterious air. Older sense is anonymous 'masked' singers (覆面系歌手, zh.wikipedia). Only Sina aggregator explainers tied to 张馨予 so far; add if it holds as a general style label."
+  },
+  {
+    "hanzi": "坏回暖",
+    "reason": "too-new",
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "sightings": 1,
+    "note": "Baidu hot search 2026-12-01 '多地气温超25℃ 为什么叫坏回暖': netizens' name for the freak early-December warm spell that will snap back to cold (experts say it is not a meteorological term). Weather headline phrasing so far; cf. watchlist 暖到发紫."
+  },
+  {
+    "hanzi": "精神离职",
+    "reason": "unverified",
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
+    "sightings": 1,
+    "note": "Spiritually resigned: at your desk but you have already quit in your head. Listed in 2026 workplace-slang round-ups (search summary 2026-12-01, alongside 含机量/班味入脑). Close to deck words 精神下班/假装上班; needs a real source and a distinct sense before adding."
   }
 ]
