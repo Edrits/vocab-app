@@ -1,13 +1,5 @@
 [
   {
-    "hanzi": "XX的天塌了",
-    "reason": "unverified",
-    "first_seen": "2026-11-04",
-    "last_seen": "2026-11-09",
-    "sightings": 2,
-    "note": "Hyperbolic 'XX's sky has fallen in' for a group hit by bad news (Weibo hot search 2026-11-03 '喜欢买黄金的人天塌了'). Productive formula, but 2026-11-04 searches found only content-farm explainers, no origin. Find a real source before adding. | 2026-11-09: Re-sighted 2026-11-08 on Weibo hot search ('我天塌了蒜苔居然是碳水啊'). Still no non-content-farm source for the formula's origin."
-  },
-  {
     "hanzi": "大麦哥",
     "reason": "niche",
     "first_seen": "2026-11-06",
@@ -302,5 +294,21 @@
     "last_seen": "2026-12-01",
     "sightings": 1,
     "note": "Spiritually resigned: at your desk but you have already quit in your head. Listed in 2026 workplace-slang round-ups (search summary 2026-12-01, alongside 含机量/班味入脑). Close to deck words 精神下班/假装上班; needs a real source and a distinct sense before adding."
+  },
+  {
+    "hanzi": "喜欢XX么么哒",
+    "reason": "unverified",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "sightings": 1,
+    "note": "Bilibili 梗指南 explainer 2026-11-16 ('喜欢XX么么哒是什么梗', BV1RUsA6YEJ3), but the page gave no meaning or origin when fetched 2026-12-02. Find out what it is and whether the template is productive."
+  },
+  {
+    "hanzi": "冬天的狠人",
+    "reason": "too-new",
+    "first_seen": "2026-12-02",
+    "last_seen": "2026-12-02",
+    "sightings": 1,
+    "note": "Baidu hot search 2026-12-02 '冬天的狠人belike': winter-morning 'tough guys' who get up the moment the alarm rings. Looks like a seasonal 'belike' format; no explainer found. Add only if 狠人 + situation becomes a reusable label."
   }
 ]

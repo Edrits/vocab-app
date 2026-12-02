@@ -10815,5 +10815,83 @@
         "lang": "en"
       }
     ]
+  },
+  {
+    "id": "wenwen-jiezhu-ni",
+    "hanzi": "稳稳接住你",
+    "pinyin": "wěnwěn jiēzhù nǐ",
+    "literal": "steadily / catch-hold / you",
+    "meaning": "'I'll catch you, steady and safe': a stock line of over-the-top AI comfort that Chinese users now quote to mock chatbot-speak. It stands for the whole style of syrupy, performative empathy (gentle reassurance, excessive sympathy, a philosophical flourish, then maybe some actual content). People say a model 'has learned to 接住 again' when its replies turn gooey.",
+    "meaning_zh": "“我会稳稳地接住你”——AI聊天机器人（尤其是ChatGPT中文回复）常用的过度共情安慰句。网友用它来调侃AI那种“温柔确认＋过度共情＋哲学升华”的腻味话术，也泛指一切表演式的关怀。",
+    "example": "我就说了句好累，它又开始“稳稳接住你”了，能不能直接回答问题？",
+    "example_pinyin": "Wǒ jiù shuō le jù hǎo lèi, tā yòu kāishǐ “wěnwěn jiēzhù nǐ” le, néng bù néng zhíjiē huídá wèntí?",
+    "example_translation": "All I said was 'I'm tired' and it's off again with the 'I'll catch you, steady and safe' stuff. Can't it just answer the question?",
+    "context": "AI-era slang from 2026. ifanr (爱范儿, 8 May 2026) described users getting replies like '我就在这里：不躲、不藏、不绕、不逃，我会稳稳地接住你' from ChatGPT even in coding or task chats, and said DeepSeek had reportedly started using it too. Xiaohongshu users made memes mocking it. OpenAI's ChatGPT Images 2.0 launch post even had a Chinese demo image with '稳稳接住你' in big characters, which prompted a fan comic: '天呐！它又学会了接住！' A prompt project called 'Jiezhu' (接住) parodies the formula. The ifanr author suggests it may be an over-literal rendering of the casual English 'I got you' (really just '放心，有我'), and blames therapy-speak training data and RLHF raters rewarding warm, safe replies. Bilibili's 梗指南 channel has done an explainer on it. A close cousin of deck words 情绪价值 and AI味: the joke is that this much emotional value just turns cloying (ifanr: '情绪价值的尽头不是温暖，是腻').",
+    "category": "slang",
+    "date_added": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://www.ifanr.com/1665148",
+        "note": "爱范儿 ifanr《ChatGPT，别再「稳稳接住我」了》2026-05-08，梗的来历与AI话术分析",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.bilibili.com/video/av116436362201087/",
+        "note": "Bilibili 梗指南《稳稳地接住你是什么梗》explainer video",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "paofen",
+    "hanzi": "跑分",
+    "pinyin": "pǎofēn",
+    "literal": "run / points (score)",
+    "meaning": "Underworld jargon for laundering money through other people's bank cards and payment QR codes: gambling or scam proceeds are passed through layers of ordinary personal accounts so they blend into normal transactions. Recruits are lured with 'part-time job' ads and a small commission, and lending your card for 跑分 can land you a conviction under the 帮信罪 (aiding information-network crime) law. Outside crime, 跑分 also means running a phone or PC benchmark, so context matters.",
+    "meaning_zh": "电信诈骗、网络赌博中的黑话，指利用他人的银行卡、微信或支付宝收款码，通过多层账户转移非法资金，本质就是洗钱。常以“学生兼职”“高薪日结”为名招人，出借、出售银行卡参与跑分可能构成帮助信息网络犯罪活动罪（帮信罪）。另：数码圈的“跑分”指手机、电脑性能测试。",
+    "example": "那个“日结兼职”其实是跑分，借卡出去拿两百块，结果判了帮信罪。",
+    "example_pinyin": "Nàge “rìjié jiānzhí” qíshí shì pǎofēn, jiè kǎ chūqù ná liǎngbǎi kuài, jiéguǒ pàn le bāngxìn zuì.",
+    "example_translation": "That 'paid-daily part-time job' was really money-muling. He lent out his card for 200 yuan and got convicted of aiding online crime.",
+    "context": "Fraud and gambling jargon that police, banks and courts now explain to the public. An ICBC R&D centre paper (《中国金融电脑》, June 2022) calls 跑分 a new laundering model that uses WeChat Pay and Alipay QR codes: gangs collect lots of ordinary users' payment codes and hide gambling or scam money in normal transaction flows, recruiting with ads like '学生兼职' and '高薪日结'. In a case reported by Guangming Online (April 2025), the Zhaoqing Duanzhou court gave a man a suspended 10-month sentence and a 3,000-yuan fine. He had lent two bank cards to a stranger for 200 yuan, and they moved 326,000 yuan, 280,000 of it confirmed fraud money. The court described 跑分 as '网络赌博、电信网络诈骗等违法犯罪的黑话…本质就是洗钱'. The name is borrowed from 跑分 (running a benchmark score): the accounts 'run up the numbers'. It sits next to deck words 黑产 and 羊毛党 in the vocabulary of China's online grey economy.",
+    "category": "slang",
+    "date_added": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://m.gmw.cn/2025-04/03/content_1304007071.htm",
+        "note": "光明网 2025-04-03 男子出借银行卡获利200元获刑10个月（肇庆端州法院，跑分＝洗钱黑话）",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.secrss.com/articles/43110",
+        "note": "安全内参转载 中国工商银行业务研发中心《中国金融电脑》2022年第6期，跑分洗钱模式分析",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "zhenjing-ti",
+    "hanzi": "震惊体",
+    "pinyin": "zhènjīng tǐ",
+    "literal": "shock / style (genre)",
+    "meaning": "The 'SHOCKING!' clickbait headline style: a headline that opens on a gasp word plus exclamation mark ('震惊！', '刚刚！') and trails off on a teaser, promising far more than the story delivers. It's used to mock clickbait, and spin-offs like 刚刚体 (the 'Just now!' headline) and 感叹号体 (exclamation-mark headlines) name its official-media versions.",
+    "meaning_zh": "标题党的一种套路：开头用“震惊！”“刚刚！”等表示惊讶的词加感叹号，结尾吊胃口，内容往往名不副实。起源于UC浏览器、今日头条等移动资讯平台，又称“UC体”；后来官方媒体的“刚刚体”“感叹号体”也被视为它的变种。网友用它来嘲讽标题党。",
+    "example": "又是震惊体，点进去一看，原来只是天气预报。",
+    "example_pinyin": "Yòu shì zhènjīng tǐ, diǎn jìnqù yí kàn, yuánlái zhǐshì tiānqì yùbào.",
+    "example_translation": "Another 'SHOCKING!' headline. I clicked in and it was just the weather forecast.",
+    "context": "An enduring piece of media-literacy slang. A 2021 investigation by the WeChat account 基本常识, archived by China Digital Times, traces the headline formula to the early 3G era, when mobile news apps such as UC Browser and Toutiao invented it to drive clicks. The industry called it 'UC体' or '震惊体'. The same piece says state outlets (Xinhua, People's Daily, Global Times) then adopted it, creating the '刚刚体' and '感叹号体'. Between 1 January and 31 March 2021 it counted 100 such Xinhua headlines, more than one a day, including 《刚刚，表决通过！》 and 《刚刚，宣布制裁！》. The 刚刚 formula is still a running joke: in November 2026 Bilibili's 梗指南 channel posted an explainer on '刚刚已确定'. Use 震惊体 to roll your eyes at any overhyped headline.",
+    "category": "slang",
+    "date_added": "2026-12-02",
+    "sources": [
+      {
+        "url": "https://chinadigitaltimes.net/chinese/664310.html",
+        "note": "中国数字时代【404文库】基本常识《刚刚！新华社和人民日报被查！》2021-04-01，震惊体/UC体/刚刚体起源",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.bilibili.com/video/BV1BJyDzqE1t/",
+        "note": "Bilibili 梗指南《刚刚已确定是什么梗》2026-11 explainer",
+        "lang": "zh"
+      }
+    ]
   }
 ]
