@@ -285,6 +285,70 @@
       padding: 8px; margin-top: 10px;
     }
 
+    /* the drop: new words since the last visit, told story-first */
+    .drop-hero {
+      text-align: center; border-color: color-mix(in srgb, var(--red) 45%, var(--line));
+      background: linear-gradient(160deg, color-mix(in srgb, var(--red) 11%, var(--card)), var(--card) 65%);
+      animation: fade .35s ease;
+    }
+    .drop-kicker { font-size: 11px; text-transform: uppercase; letter-spacing: 1.4px; color: var(--red); font-weight: 800; }
+    .drop-title { font-size: 21px; font-weight: 800; line-height: 1.25; margin: 6px 0 2px; }
+    .drop-sub { font-size: 13px; color: var(--muted); }
+    .drop-tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 14px 0 4px; }
+    .drop-tile {
+      font-size: 19px; font-weight: 700; padding: 8px 13px; border-radius: 12px;
+      background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow);
+      animation: fade .4s ease backwards;
+    }
+    .drop-tile.cat-chengyu { color: var(--gold); }
+    .drop-tease { font-size: 14px; line-height: 1.55; color: var(--ink); opacity: .82; margin: 12px 2px 0; text-align: left; }
+    .drop-tease b { color: var(--red); }
+    .shelf-item.tappable { cursor: pointer; }
+    .shelf-note { font-size: 12px; color: var(--muted); margin-top: 10px; line-height: 1.5; }
+
+    main.drop .wrap { min-height: 100%; display: flex; flex-direction: column; padding-bottom: 0; }
+    .drop-top { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .drop-segs { flex: 1; display: flex; gap: 4px; }
+    .drop-segs i { flex: 1; height: 4px; border-radius: 2px; background: var(--line); }
+    .drop-segs i.on { background: var(--red); }
+    .drop-close { border: none; background: none; color: var(--muted); font-size: 18px; padding: 4px 6px; cursor: pointer; }
+    .drop-card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow);
+      padding: 24px 22px 14px; position: relative; text-align: left;
+    }
+    .drop-card.from-r { animation: dropInR .25s ease; }
+    .drop-card.from-l { animation: dropInL .25s ease; }
+    @keyframes dropInR { from { opacity: 0; transform: translateX(26px); } }
+    @keyframes dropInL { from { opacity: 0; transform: translateX(-26px); } }
+    .drop-headword { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px; padding-bottom: 6px; }
+    .drop-date { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+    .drop-story { font-size: 16px; line-height: 1.6; }
+    .drop-more { border: none; background: none; color: var(--red); font-size: 14px; font-weight: 700; padding: 0 0 0 4px; cursor: pointer; font-family: inherit; }
+    .drop-guess {
+      width: 100%; border: 1px dashed color-mix(in srgb, var(--red) 55%, var(--line)); background: color-mix(in srgb, var(--red) 6%, transparent);
+      color: var(--red); border-radius: 14px; padding: 13px; font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit;
+    }
+    .drop-nav {
+      position: sticky; bottom: 0; display: flex; gap: 8px; margin-top: auto;
+      padding: 12px 0 10px; background: linear-gradient(transparent, var(--paper) 30%);
+    }
+    .drop-nav button { flex: 1; padding: 13px; font-size: 15px; }
+    .drop-nav .ghost { flex: 0 0 30%; border-radius: 12px; background: var(--paper); }
+    .drop-nav .ghost:disabled { opacity: .4; }
+    .drop-end { text-align: center; padding-bottom: 22px; }
+    .drop-end h2 { margin: 14px 0 6px; font-size: 21px; }
+    .drop-end p { font-size: 14px; line-height: 1.55; margin: 6px 0; }
+    .drop-end .list-left { text-align: left; margin: 14px 0 6px; }
+    .seal {
+      display: inline-block; font-size: 30px; font-weight: 800; letter-spacing: 4px; color: var(--red);
+      border: 3px solid var(--red); border-radius: 10px; padding: 8px 8px 8px 12px; transform: rotate(-8deg);
+      animation: stamp .45s cubic-bezier(.2, 1.4, .4, 1) .15s backwards;
+    }
+    @keyframes stamp { from { opacity: 0; transform: rotate(-22deg) scale(2.6); } }
+    @media (prefers-reduced-motion: reduce) {
+      .seal, .drop-card.from-r, .drop-card.from-l, .drop-tile, .drop-hero { animation: none; }
+    }
+
     /* toast + confetti */
     #toasts { position: fixed; bottom: 90px; left: 0; right: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; z-index: 50; pointer-events: none; }
     .toast {
@@ -447,8 +511,27 @@
 
     // ---------- meta: XP, streak, activity ----------
     const NEW_PER_DAY = 10; // ration: max new words introduced per day
-    let meta = loadJSON(META_KEY, { xp:0, activity:{}, doneBonusDate:null, newIntro:{} });
-    meta.newIntro = meta.newIntro || {};
+    let meta = normaliseMeta(loadJSON(META_KEY, { xp:0, activity:{}, doneBonusDate:null, newIntro:{} }));
+    // Fill in whatever a meta blob lacks — a fresh install, or an older blob
+    // arriving from the cloud or a backup that predates a key. `drop` tracks
+    // which newly fetched words have been read as stories (see "the drop"):
+    //   since — words added on or before this day never count as unread;
+    //   read  — { id: date_added } for words read in the drop but not yet studied.
+    // An existing learner starts from their last active day, so the first drop
+    // is "what landed while you were away"; a newcomer gets the past week.
+    // Nothing is saved here: writing on load would stamp lastSaved and let a
+    // stale device win the next sync.
+    function normaliseMeta(m){
+      m.activity = m.activity || {};
+      m.newIntro = m.newIntro || {};
+      if (!m.drop || typeof m.drop !== 'object'){
+        const last = Object.keys(m.activity).sort().pop();
+        m.drop = { since: last ? shiftDay(last, -1) : shiftDay(todayKey(), -8) };
+      }
+      if (typeof m.drop.since !== 'string') m.drop.since = shiftDay(todayKey(), -8);
+      if (!m.drop.read || typeof m.drop.read !== 'object') m.drop.read = {};
+      return m;
+    }
     function saveMeta(){ meta.lastSaved = Date.now(); store(META_KEY, meta); scheduleSync(); }
 
     // storage health check — some contexts (private browsing, embedded webviews) block it
@@ -468,6 +551,12 @@
     function todayKey(when = new Date()){
       const d = new Date(when.getTime() - ROLLOVER_HOUR*3600000);
       return d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+    }
+    // 'YYYY-MM-DD' moved by n days.
+    function shiftDay(key, n){
+      const [y, m, d] = key.split('-').map(Number);
+      const dt = new Date(y, m-1, d+n, 12);
+      return dt.getFullYear() + '-' + String(dt.getMonth()+1).padStart(2,'0') + '-' + String(dt.getDate()).padStart(2,'0');
     }
     const RANKS = [
       { xp:0,    hanzi:'萌新',       py:'méngxīn',            desc:'Fresh off the boat. Everyone starts somewhere.' },
@@ -663,8 +752,7 @@
         }
         if (remote && remote.srs && (remote.savedAt || 0) > localTs){
           state = remote.srs;
-          meta = remote.meta || meta;
-          meta.newIntro = meta.newIntro || {};
+          meta = normaliseMeta(remote.meta || meta);
           repairState(state);
           store(SRS_KEY, state);
           store(META_KEY, meta);
@@ -735,6 +823,207 @@
       }
     }
 
+    // ---------- the drop: new words, story first ----------
+    // The morning fetch adds a few words a day. Rather than leaving them to
+    // surface at the back of a review session, the dashboard greets you with
+    // whatever landed since you last looked, read as short stories (where the
+    // word comes from, then how it's used, then what it means). Reading one
+    // counts as having seen it and as showing up for the day, but never
+    // touches the review schedule: the word stays a new card until it's studied.
+    const DROP_WINDOW = 14; // days; older unread words just wait in Study
+    const DROP_SIZE = 6;    // words per sitting
+    const LEAD_NEW = 3;     // recent new cards that open a study session
+    const DROP_XP = 3;
+    let drop = null;        // { words, i, revealed:Set, expanded:Set, got, review, dir } — null = not reading
+    function dropWindowStart(){ return shiftDay(todayKey(), -DROP_WINDOW); }
+    function isUnread(c){
+      const d = meta.drop;
+      return !!c.date_added && c.date_added > d.since && c.date_added >= dropWindowStart() && !state[c.id] && !d.read[c.id];
+    }
+    function dropUnread(){ return deck.filter(isUnread).sort(sorters.new); }
+    function markRead(c){
+      if (!isUnread(c)) return;
+      const d = meta.drop, from = dropWindowStart();
+      d.read[c.id] = c.date_added;
+      for (const id of Object.keys(d.read)) if (d.read[id] < from) delete d.read[id]; // past the window — no longer needed
+      if (drop) drop.got++;
+      logActivity();
+      addXP(DROP_XP);
+    }
+    // The opening of a long passage, cut at a sentence end where there is one.
+    function lede(text, max = 230){
+      if (!text || text.length <= max + 40) return text || '';
+      const head = text.slice(0, max);
+      const stop = Math.max(head.lastIndexOf('. '), head.lastIndexOf('。'), head.lastIndexOf('? '), head.lastIndexOf('! '));
+      return stop > max * 0.4 ? head.slice(0, stop + 1) : head.slice(0, head.lastIndexOf(' ')) + '…';
+    }
+    function landedLabel(key){
+      if (!key) return '';
+      if (key >= todayKey()) return 'landed today';
+      if (key === shiftDay(todayKey(), -1)) return 'landed yesterday';
+      const [y, m, d] = key.split('-').map(Number);
+      return 'landed ' + new Date(y, m-1, d).toLocaleDateString('en-GB', { weekday:'short', day:'numeric', month:'short' });
+    }
+    // The fetch runs at 05:30 UTC and is live a little later; say when, locally.
+    function nextDropTime(){
+      const d = new Date(); d.setUTCHours(6, 0, 0, 0);
+      return d.toLocaleTimeString([], { hour:'2-digit', minute:'2-digit' });
+    }
+    function readTime(n){ const s = n * 25; return s < 50 ? 'under a minute' : 'about ' + Math.round(s/60) + ' min'; }
+    function openDrop(words, review, startAt){
+      if (!words.length) return;
+      drop = { words, i: startAt || 0, revealed: new Set(), expanded: new Set(), got: 0, review: !!review, dir: 'from-r' };
+      renderDrop();
+      document.getElementById('main').scrollTop = 0;
+    }
+    function closeDrop(){ drop = null; buildQueue(); renderStudy(); }
+    function dropStep(n){
+      if (!drop) return;
+      if (n > 0 && drop.i < drop.words.length) markRead(drop.words[drop.i]);
+      const to = drop.i + n;
+      if (to < 0 || to > drop.words.length) return;
+      drop.i = to; drop.dir = n > 0 ? 'from-r' : 'from-l';
+      renderDrop();
+      document.getElementById('main').scrollTop = 0;
+    }
+    function dropReveal(){
+      if (!drop || drop.i >= drop.words.length) return;
+      const c = drop.words[drop.i];
+      if (drop.revealed.has(c.id)) return;
+      drop.revealed.add(c.id); drop.dir = '';
+      markRead(c);
+      renderDrop();
+      const el = document.getElementById('dropMeaning');
+      if (el && el.scrollIntoView) el.scrollIntoView({ block:'nearest', behavior:'smooth' });
+    }
+    function bindSwipe(el, onLeft, onRight){
+      let x0 = null, y0 = 0;
+      el.addEventListener('touchstart', e => { const t = e.changedTouches[0]; x0 = t.clientX; y0 = t.clientY; }, { passive:true });
+      el.addEventListener('touchend', e => {
+        if (x0 === null) return;
+        const t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0; x0 = null;
+        if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) (dx < 0 ? onLeft : onRight)();
+      }, { passive:true });
+    }
+    function dropChrome(){
+      const main = document.getElementById('main');
+      main.className = 'drop';
+      document.getElementById('grades').classList.add('hidden');
+      document.getElementById('progressWrap').classList.add('hidden');
+      return main;
+    }
+    function dropTop(n, i){
+      return `<div class="drop-top"><div class="drop-segs">${
+        Array.from({ length:n }, (_, j) => `<i class="${j <= i ? 'on' : ''}"></i>`).join('')
+      }</div><button class="drop-close" id="dropClose" aria-label="Close">✕</button></div>`;
+    }
+    function renderDrop(){
+      if (drop.i >= drop.words.length) return renderDropEnd();
+      const main = dropChrome();
+      const c = drop.words[drop.i], n = drop.words.length;
+      const open = drop.revealed.has(c.id);
+      const short = lede(c.context);
+      const full = drop.expanded.has(c.id) || short === c.context;
+      main.innerHTML = `<div class="wrap">
+        ${dropTop(n, drop.i)}
+        <div class="drop-card ${drop.dir}" id="dropCard">
+          ${speakBtn(c.hanzi + '。' + c.example)}
+          <div class="drop-headword">
+            <span class="cat cat-${c.category}">${catLabel[c.category]||c.category}</span>
+            <div class="hanzi">${c.hanzi}</div>
+            <div class="pinyin">${tonePinyin(c.pinyin)}</div>
+            <div class="literal">lit. ${c.literal}</div>
+            <div class="drop-date">${landedLabel(c.date_added)} · ${drop.i+1} of ${n}</div>
+          </div>
+          <div class="divider"></div>
+          <div class="row"><div class="label">The story</div><div class="drop-story">${full ? c.context : short}${full ? '' : '<button class="drop-more" id="dropMore">read on ›</button>'}</div></div>
+          <div class="row"><div class="label">In the wild</div><div class="ex-zh">${c.example}${speakBtn(c.example, true)}</div><div class="ex-py">${tonePinyin(c.example_pinyin)}</div><div class="ex-en">${c.example_translation}</div></div>
+          <div class="row" id="dropMeaning">${open
+            ? `<div class="label">So it means</div><div class="meaning">${c.meaning}</div>${c.meaning_zh?`<div class="meaning-zh">${c.meaning_zh}</div>`:''}`
+            : `<button class="drop-guess" id="dropGuess">猜到了吗？ Got a guess? Tap for the meaning</button>`}</div>
+        </div>
+        <div class="drop-nav">
+          <button class="ghost" id="dropPrev" ${drop.i ? '' : 'disabled'}>‹ Back</button>
+          <button class="primary" id="dropNext">${drop.i === n-1 ? 'Finish ✓' : 'Next word ›'}</button>
+        </div>
+      </div>`;
+      document.getElementById('dropClose').addEventListener('click', closeDrop);
+      document.getElementById('dropPrev').addEventListener('click', () => dropStep(-1));
+      document.getElementById('dropNext').addEventListener('click', () => dropStep(1));
+      const g = document.getElementById('dropGuess'); if (g) g.addEventListener('click', dropReveal);
+      const m = document.getElementById('dropMore');
+      if (m) m.addEventListener('click', () => { drop.expanded.add(c.id); drop.dir = ''; renderDrop(); });
+      bindSwipe(document.getElementById('dropCard'), () => dropStep(1), () => dropStep(-1));
+      document.getElementById('footer').textContent = c.hanzi + ' · ' + c.pinyin;
+      updateStats();
+    }
+    function renderDropEnd(){
+      const main = dropChrome();
+      const n = drop.words.length, left = dropUnread().length;
+      buildQueue();
+      const lead = Math.min(LEAD_NEW, queue.filter(c => !state[c.id] && meta.drop.read[c.id]).length);
+      const recap = drop.words.map(c => `<div class="shelf-item"><span class="shelf-hanzi">${c.hanzi}</span><span>${tonePinyin(c.pinyin)}</span><span class="shelf-gloss">${c.meaning}</span></div>`).join('');
+      main.innerHTML = `<div class="wrap">
+        ${dropTop(n, n)}
+        <div class="drop-card drop-end from-r" id="dropCard">
+          <div class="seal">已阅</div>
+          <h2>${left ? '这一批看完了 · Batch done' : '都看完了 · All caught up'}</h2>
+          <p>${drop.review ? `${n} stor${n===1?'y':'ies'} re-read.`
+            : `${n} new word${n===1?'':'s'} met${drop.got ? ` · +${drop.got*DROP_XP} XP` : ''}. That counts as showing up today 🔥`}</p>
+          <div class="list-left">${recap}</div>
+          <p style="color:var(--muted);font-size:13px">${left
+            ? `${left} more from earlier days ${left===1?'is':'are'} still waiting.`
+            : `明天见 — the next drop lands around ${nextDropTime()} tomorrow morning.`}</p>
+          <div class="q-actions" style="margin-top:14px;flex-wrap:wrap">
+            ${left ? `<button class="primary" id="dropMoreBatch">Next batch (${Math.min(left, DROP_SIZE)})</button>` : ''}
+            ${!left && lead ? `<button class="primary" id="dropStudy">Make them stick · ${lead} card${lead===1?'':'s'} first up</button>` : ''}
+            <button class="ghost" id="dropDone">${left || lead ? 'Done for now' : 'Back to Today'}</button>
+          </div>
+        </div>
+      </div>`;
+      document.getElementById('dropClose').addEventListener('click', closeDrop);
+      document.getElementById('dropDone').addEventListener('click', closeDrop);
+      const more = document.getElementById('dropMoreBatch');
+      if (more) more.addEventListener('click', () => openDrop(dropUnread().slice(0, DROP_SIZE)));
+      const study = document.getElementById('dropStudy');
+      if (study) study.addEventListener('click', () => { drop = null; startSession(); });
+      bindSwipe(document.getElementById('dropCard'), () => {}, () => dropStep(-1));
+      document.getElementById('footer').textContent = `${deck.length} words in your deck`;
+      updateStats();
+    }
+    // Dashboard greeting: the waiting drop, or (once caught up) the latest
+    // arrivals to re-read plus when the next ones land.
+    function dropPanel(){
+      const unread = dropUnread();
+      if (!unread.length){
+        const latest = [...deck].sort(sorters.new).slice(0, 5);
+        if (!latest.length) return '';
+        return `<div class="panel"><h3>最近到货 · Latest arrivals</h3>${
+          latest.map((c, i) => `<div class="shelf-item tappable" data-latest="${i}"><span class="shelf-hanzi">${c.hanzi}</span><span>${tonePinyin(c.pinyin)}</span><span class="shelf-gloss">${c.meaning}</span></div>`).join('')
+        }<div class="shelf-note">✓ You’ve read everything new. Tap a word for its story — the next drop lands around ${nextDropTime()} each morning.</div></div>`;
+      }
+      const batch = unread.slice(0, DROP_SIZE), n = unread.length;
+      const days = new Set(unread.map(c => c.date_added)).size;
+      const recent = unread.every(c => c.date_added >= todayKey());
+      const title = recent ? `${n} new word${n===1?'':'s'} landed this morning`
+        : `${n} new word${n===1?'':'s'} since you were last here`;
+      const sub = recent ? '' : `<div class="drop-sub">${days} day${days===1?'':'s'} of drops${n > batch.length ? ` · freshest ${batch.length} first` : ''}</div>`;
+      const top = batch[0];
+      return `<div class="panel drop-hero">
+        <div class="drop-kicker">新词到货 · ${recent ? 'Today’s drop' : 'While you were away'}</div>
+        <div class="drop-title">${title}</div>${sub}
+        <div class="drop-tiles">${batch.map((c, i) => `<span class="drop-tile cat-${c.category}" style="animation-delay:${i*70}ms">${c.hanzi}</span>`).join('')}</div>
+        <div class="drop-tease"><b>${top.hanzi}</b> — ${lede(top.context, 120)}</div>
+        <button class="primary start-btn" id="dropOpen">Read the stories · ${readTime(batch.length)}</button>
+      </div>`;
+    }
+    function bindDropPanel(){
+      const b = document.getElementById('dropOpen');
+      if (b) b.addEventListener('click', () => openDrop(dropUnread().slice(0, DROP_SIZE)));
+      document.querySelectorAll('[data-latest]').forEach(el => el.addEventListener('click', () =>
+        openDrop([...deck].sort(sorters.new).slice(0, 5), true, parseInt(el.dataset.latest, 10))));
+    }
+
     // ---------- study queue (rationed) ----------
     function quotaLeft(){ return Math.max(0, NEW_PER_DAY - (meta.newIntro[todayKey()] || 0)); }
     function dueCards(){ const t = now(); return deck.filter(c => { const s = state[c.id]; return s && s.due <= t; }); }
@@ -747,11 +1036,16 @@
       const learning = deck.filter(c => { const s=state[c.id]; return s && s.due<=t && (s.relearning || (s.reps===0 && s.lapses>0)); });
       const due = deck.filter(c => { const s=state[c.id]; return s && s.due<=t && s.reps>0 && !s.relearning; });
       const fresh = freshCards().slice(0, quotaLeft());
+      // The newest arrivals open the session, ahead of the review backlog, so
+      // a short visit still meets them. Order only — scheduling is untouched.
+      const from = dropWindowStart();
+      const lead = fresh.filter(c => (c.date_added||'') >= from).slice(0, LEAD_NEW);
+      const rest = fresh.filter(c => !lead.includes(c));
       // Cards just marked Again are due a minute later; keep them at the back of
       // the session so it can't end (or pay the done bonus) before they're relearnt.
       const pending = deck.filter(c => { const s=state[c.id]; return s && s.relearning && s.due>t; })
         .sort((a,b) => state[a.id].due - state[b.id].due);
-      queue = [...learning, ...due, ...fresh, ...pending];
+      queue = [...learning, ...lead, ...due, ...rest, ...pending];
     }
     function updateStats(){
       const ri = rankIndex(meta.xp);
@@ -775,7 +1069,7 @@
 
     let session = null; // {size, reviewed, introduced} — null = show dashboard
 
-    function renderStudy(){ session ? renderSession() : renderDashboard(); }
+    function renderStudy(){ drop ? renderDrop() : session ? renderSession() : renderDashboard(); }
 
     function renderPinGate(){
       const main = document.getElementById('main');
@@ -823,11 +1117,9 @@
       const due = dueCards().length;
       const newAvail = Math.min(freshCards().length, quotaLeft());
       const sessionSize = due + newAvail;
-      const today = todayKey();
-      const freshToday = deck.filter(c => c.date_added === today);
-      const shelf = freshToday.length ? `<div class="panel"><h3>今日新词 · Fresh from this morning's fetch</h3>${
-        freshToday.map(c => `<div class="shelf-item"><span class="shelf-hanzi">${c.hanzi}</span><span>${tonePinyin(c.pinyin)}</span><span class="shelf-gloss">${c.meaning}</span></div>`).join('')
-      }</div>` : '';
+      // An unread drop leads the page; once read, the latest arrivals sit below Today.
+      const waiting = dropUnread().length > 0;
+      const dropHTML = dropPanel();
       const storageWarn = storageOK ? '' :
         `<div class="warn-banner">⚠️ This browser is blocking storage — progress will NOT save here. See the Me tab.</div>`;
       const syncNudge = (SYNC_URL && !syncPin()) ?
@@ -835,6 +1127,7 @@
 
       main.innerHTML = `<div class="wrap">
         ${storageWarn}${syncNudge}
+        ${waiting ? dropHTML : ''}
         <div class="panel" style="text-align:center">
           <h3>今日 · Today</h3>
           <div class="dash-counts">
@@ -843,14 +1136,15 @@
             <div class="dash-count"><b style="color:var(--hard)">${streak()}</b>🔥 streak</div>
           </div>
           ${sessionSize
-            ? `<button class="primary start-btn" id="startBtn">开始 · Start today's session (${sessionSize})</button>`
+            ? `<button class="${waiting ? 'ghost' : 'primary'} start-btn" id="startBtn">开始 · Start today's session (${sessionSize})</button>`
             : `<p style="padding:14px 0 4px;color:var(--muted)">🎉 Nothing due — you're done for today.<br>Come back tomorrow, or test yourself in Quiz.</p>`}
         </div>
-        ${shelf}
+        ${waiting ? '' : dropHTML}
         ${inboxPanel()}
       </div>`;
       const b = document.getElementById('startBtn');
       if (b) b.addEventListener('click', startSession);
+      bindDropPanel();
       bindInbox();
       document.getElementById('footer').textContent = `${deck.length} words in your deck`;
       updateStats();
@@ -1456,6 +1750,7 @@
       document.getElementById('moreBtn').classList.toggle('active', !!REF_MODES[m]);
       if (m === 'study'){ buildQueue(); }
       if (m !== 'quiz') quiz = null;
+      drop = null; // leaving (or re-tapping Study) closes the story reader
       refSearch = ''; // each mode opens on a fresh, unfiltered list
       render();
     }
@@ -1478,7 +1773,12 @@
       const btn = e.target.closest('.grade'); if (btn) doGrade(parseInt(btn.dataset.q,10));
     });
     document.addEventListener('keydown', e => {
-      if (mode === 'study' && session){
+      if (mode === 'study' && drop){
+        if (e.key === 'ArrowRight') dropStep(1);
+        else if (e.key === 'ArrowLeft') dropStep(-1);
+        else if (e.code === 'Space'){ e.preventDefault(); dropReveal(); }
+        else if (e.key === 'Escape') closeDrop();
+      } else if (mode === 'study' && session){
         if (e.code === 'Space'){ e.preventDefault(); flip(); }
         if (['1','2','3','4'].includes(e.key) && showingBack) doGrade(parseInt(e.key,10)-1);
       } else if (mode === 'quiz' && quiz && !quiz.done && ['1','2','3','4'].includes(e.key)){
