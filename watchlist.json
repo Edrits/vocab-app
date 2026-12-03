@@ -192,14 +192,6 @@
     "note": "Weibo hot search 2026-11-23 '健身房老板这是义母啊' — jokey 'adoptive mother' for a doting older woman/boss figure. Meaning and origin not confirmed 2026-11-24."
   },
   {
-    "hanzi": "中式DNA觉醒",
-    "reason": "unverified",
-    "first_seen": "2026-11-25",
-    "last_seen": "2026-11-25",
-    "sightings": 1,
-    "note": "Habits only Chinese people relate to, e.g. seeing bare soil and wanting to plant vegetables (Digitaling 2026 H1 top 30, digitaling.com/articles/1561293.html). 2026-11-25 searches found the older 'DNA动了' / 种菜基因 framing but no origin or second source for the exact phrase."
-  },
-  {
     "hanzi": "AI脑雾",
     "reason": "unverified",
     "first_seen": "2026-11-25",
@@ -310,5 +302,21 @@
     "last_seen": "2026-12-02",
     "sightings": 1,
     "note": "Baidu hot search 2026-12-02 '冬天的狠人belike': winter-morning 'tough guys' who get up the moment the alarm rings. Looks like a seasonal 'belike' format; no explainer found. Add only if 狠人 + situation becomes a reusable label."
+  },
+  {
+    "hanzi": "少了尊重",
+    "reason": "niche",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "sightings": 1,
+    "note": "From 陈瑶's elimination in the 《乘风2026》 finale (June 2026); used to mock unfair results or being undervalued (波普辞典 entry, 2026-08-12). 2026-12-03 search found Sina coverage of the fan outcry but no independent source using the phrase. Add if it detaches from the show."
+  },
+  {
+    "hanzi": "全网最尊重大眼",
+    "reason": "niche",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "sightings": 1,
+    "note": "Riff on 许飞 claiming fan red envelopes then unfollowing (Nov 2026), part of the 许飞/厉娜 后会友期 meme cluster (deck has 厉娜, 画地为牢). No explainer found 2026-12-03; probably a one-off."
   }
 ]

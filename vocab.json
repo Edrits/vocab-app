@@ -10893,5 +10893,88 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "da-jieguo",
+    "hanzi": "大结果",
+    "pinyin": "dà jiéguǒ",
+    "literal": "big + result / outcome",
+    "meaning": "A 'big result': hitting the jackpot through a shortcut, especially landing a rich partner or a well-connected patron. Born as unashamedly transactional slang, it is now mostly used ironically: people announce a 大结果 for tiny wins like a delivery discount or getting home safe, mocking the get-rich-by-attachment success story. Somewhat loaded, since it carries the gold-digger framing.",
+    "meaning_zh": "“大结果”指靠捷径（尤其是攀上有钱的伴侣或贵人）拿到人生大回报，原本是赤裸裸的功利说法。如今多被网友反讽使用：领到外卖优惠、平安到家都说“拿到大结果了”，以此解构这套“成功学”。带一定争议色彩。",
+    "example": "今天外卖满减叠了红包，九块钱吃上了猪脚饭，拿到大结果了。",
+    "example_pinyin": "Jīntiān wàimài mǎnjiǎn dié le hóngbāo, jiǔ kuài qián chī shàng le zhūjiǎofàn, ná dào dà jiéguǒ le.",
+    "example_translation": "Stacked a delivery discount with a voucher today and got pork-trotter rice for nine yuan. Big result secured.",
+    "context": "According to a 娱乐硬糖 essay reposted on 虎嗅 (17 Aug 2026), the phrase began in nightclubs, where closing a huge sale or earning enough to leave the trade was 'getting the big result'; ex-club workers who moved into grey-market work or influencer careers carried the jargon online. Dating and matchmaking bloggers such as 曲曲 and 鳌烨 popularised it as a name for marrying rich, and study-abroad blogger 困困韬's videos about students cosying up to wealthy classmates spawned 大结果文学 riffs ('Yuki回来吧，你当初要的大结果，我现在给得起了'). On 1 Dec 2026 《咬文嚼字》 put it on its ten buzzwords of the year, noting that what made it break out was young people applying it to small wins, deconstructing the success narrative. It even turned up in Baidu hot search on 3 Dec 2026 ('《两京十五日》拿到大结果了') for a drama's strong ratings.",
+    "category": "slang",
+    "date_added": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://m.huxiu.com/article/4883489.html",
+        "note": "虎嗅（转载娱乐硬糖）《人人想拿大结果》，2026-08-17，词源与传播",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.bjd.com.cn/2026/12/01/12050486.shtml",
+        "note": "京报网：《咬文嚼字》2026年十大流行语，含“大结果”释义",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "zhongshi-dna-juexing",
+    "hanzi": "中式DNA觉醒",
+    "pinyin": "zhōngshì DNA juéxǐng",
+    "literal": "Chinese-style + DNA + awakens",
+    "meaning": "'My Chinese DNA has awakened': a playful line for when someone suddenly takes to Chinese things they used to ignore (goji-berry tea, gold and jade jewellery, hanfu), or catches themselves doing something instinctively, collectively Chinese, like seeing a patch of bare soil and wanting to grow vegetables in it.",
+    "meaning_zh": "调侃一个人突然喜欢上以前不感兴趣的中式事物（泡枸杞、戴金饰玉镯、穿汉服等），或者做出只有中国人才懂的本能举动（比如看到一块空地就想种菜），就说他“中式DNA觉醒了”。",
+    "example": "以前笑我妈保温杯泡枸杞，现在我自己天天泡，中式DNA觉醒了。",
+    "example_pinyin": "Yǐqián xiào wǒ mā bǎowēnbēi pào gǒuqǐ, xiànzài wǒ zìjǐ tiāntiān pào, zhōngshì DNA juéxǐng le.",
+    "example_translation": "I used to laugh at my mum's goji berries in a flask; now I brew them every day myself. My Chinese DNA has awakened.",
+    "context": "A self-mocking way to explain behaviour as if it were hard-wired. 数英's 2026 first-half top-30 buzzwords (Aug 2026) defined it as habits, instincts and collective memories only Chinese people relate to, with the stock example of wanting to plant vegetables on any bare soil. By year's end the sense had widened to people (often young ones) discovering a taste for 'Chinese' things they once found old-fashioned, and on 1 Dec 2026 《咬文嚼字》 included it in its ten buzzwords of 2026, citing goji tea, gold and jade jewellery and hanfu. It sits alongside the 国潮 and new-Chinese-style consumer trends but is used lightly, as a joke on oneself.",
+    "category": "slang",
+    "date_added": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://news.bjd.com.cn/2026/12/01/12050486.shtml",
+        "note": "京报网：《咬文嚼字》2026年十大流行语，含“中式DNA觉醒”释义",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.digitaling.com/articles/1561293.html",
+        "note": "数英《2026上半年网络热词TOP30》，2026-08-21",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "dou-nei",
+    "hanzi": "抖内 / 斗内",
+    "pinyin": "dǒu nèi",
+    "literal": "sound-borrowing of English 'donate'",
+    "meaning": "To tip a livestreamer or VTuber with money or virtual gifts, or more broadly to sponsor a creator online. Taiwanese internet slang; the mainland equivalents are 打赏 or 刷礼物. 求抖内 = 'please donate'.",
+    "meaning_zh": "台湾网络用语，英文 donate 的音译，指观众在直播中给主播、VTuber 打赏或赞助，也泛指在网上资助创作者。相当于大陆说的“打赏”“刷礼物”。",
+    "example": "他直播太搞笑了，观众纷纷抖内他。",
+    "example_pinyin": "Tā zhíbō tài gǎoxiào le, guānzhòng fēnfēn dǒu nèi tā.",
+    "example_translation": "His streams are so funny that viewers keep tipping him.",
+    "context": "Taiwanese gamers took the 'Donate' button on streaming platforms and turned it into a sound-alike, written either 抖內 or 斗內. It has spread well beyond gaming streams: a 2019 Newtalk headline asks whether 抖內 on livestream dating apps can buy true love, and a 2025 National Taiwan University thesis studies 斗內 as an economic and emotional bond between streamers and audiences. Mainland viewers say 打赏, so 抖内 marks a Taiwanese or VTuber-community speaker; it shows up in cross-strait streaming and VTuber circles, and 波普辞典 logged it in October 2026.",
+    "category": "slang",
+    "date_added": "2026-12-03",
+    "sources": [
+      {
+        "url": "https://popcidian.com/entry/%E6%8A%96%E5%86%85",
+        "note": "波普辞典「抖内」词条（2026-10-04），台湾直播用语，源自 donate",
+        "lang": "zh"
+      },
+      {
+        "url": "https://tdr.lib.ntu.edu.tw/handle/123456789/101134",
+        "note": "台大硕士论文《直播平台的斗內：主播與觀眾的經濟和情感關係》（2025）",
+        "lang": "zh"
+      },
+      {
+        "url": "https://newtalk.tw/news/view/2019-06-11/258159",
+        "note": "Newtalk新聞 2019-06-11「抖內也能抖出真愛？」直播平台报道",
+        "lang": "zh"
+      }
+    ]
   }
 ]
