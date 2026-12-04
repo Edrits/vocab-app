@@ -10976,5 +10976,88 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "rensheng-shi-kuangye",
+    "hanzi": "人生是旷野",
+    "pinyin": "rénshēng shì kuàngyě",
+    "literal": "人生 life + 是 is + 旷野 open wilderness",
+    "meaning": "'Life is a wilderness (not a track)': a catchphrase for ditching the set path of exams, career and marriage to roam freely. It's used sincerely as a travel or quit-your-job caption, and just as often mocked as privileged posturing ('you need money to go wild').",
+    "meaning_zh": "“人生是旷野，不是轨道”的简称，意思是人生不必按社会预设的路线走，可以自由探索。常被配在旅行、辞职的照片上；也常被反讽，认为这是有钱人才玩得起的“旷野”。",
+    "example": "他把工作辞了去新疆自驾，朋友圈只写了一句：人生是旷野。",
+    "example_pinyin": "Tā bǎ gōngzuò cí le qù Xīnjiāng zìjià, péngyouquān zhǐ xiě le yí jù: rénshēng shì kuàngyě.",
+    "example_translation": "He quit his job to drive round Xinjiang, and his only WeChat Moments post said: life is a wilderness.",
+    "context": "The full line is 人生是旷野，不是轨道 (‘life is a wilderness, not a track’). It is often attributed to the 2012 film Prometheus, but one Sina explainer checked that and the book usually credited and found the line in neither; its true origin is unclear. Moegirlpedia dates its online life to May 2022, when Bilibili uploader 摸鱼事务所 used it in a toy-assembly video. In October 2022 the Weibo account 伯恩山犬bot posted a Bernese mountain dog on an open plain at sunset, captioned 没错妈妈，人生是旷野. That 'Mum, life is a wilderness' version took off, and on Xiaohongshu people captioned chiikawa plushies in fields with it. Overuse brought a backlash. Parodies such as 旷野，人是妈生的 scrambled the words, and critics called it a new humblebrag for the well-off. It hasn't gone away. A Huxiu essay from 27 November 2026 says the phrase has narrowed into a tag for travel and quitting jobs, and quotes netizen comebacks like 没矿怎么野 (‘no family mine, no going wild’) and the pun 人生不止旷野，还有旷工 (‘life isn't just wilderness, it's also skiving off work’).",
+    "category": "slang",
+    "date_added": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://moegirl.icu/%E4%BA%BA%E7%94%9F%E6%98%AF%E6%97%B7%E9%87%8E",
+        "note": "萌娘百科「人生是旷野」词条：出处、2022年B站与微博伯恩山犬bot传播、衍生与争议",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.sina.cn/news/detail/5023465744630066.html",
+        "note": "新浪 #这是什么梗# 2024-04-15：原句出处存疑、伯恩山、小红书chiikawa配图与“旷野，人是妈生的”等谐改",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.huxiu.com/article/4908826.html",
+        "note": "虎嗅 2026-11-27（转自徒步中国）：“人生是旷野”被窄化为旅行与辞职标签，网友回怼“没矿怎么野”",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "ling-jidan",
+    "hanzi": "领鸡蛋",
+    "pinyin": "lǐng jīdàn",
+    "literal": "领 collect (a freebie) + 鸡蛋 eggs",
+    "meaning": "Collecting free eggs, which now stands for the classic bait aimed at older people: a free handout gets them into a shop, WeChat group or 'health lecture', where they are sold overpriced supplements. By extension, 送鸡蛋 ('giving out eggs') is shorthand for any cheap giveaway used to reel customers into a hard sell.",
+    "meaning_zh": "本指免费领鸡蛋，现多指专坑老年人的引流套路：用鸡蛋、红包等小礼品把老人拉进门店、微信群或“健康讲座”，再推销夸大功效的保健品。引申开来，“送鸡蛋”泛指用小恩小惠引流、再推销高价产品的营销手法。",
+    "example": "我妈天天早上去超市领鸡蛋，结果领回来三千块的保健品。",
+    "example_pinyin": "Wǒ mā tiāntiān zǎoshang qù chāoshì lǐng jīdàn, jiéguǒ lǐng huílai sānqiān kuài de bǎojiànpǐn.",
+    "example_translation": "My mum went to the supermarket every morning for her free eggs, and came home with three thousand yuan of health supplements.",
+    "context": "Queues of retirees waiting for free eggs are a familiar sight outside pop-up shops. Regulators and state media keep exposing what comes next. A CCTV 每周质量报告 investigation (September 2025) followed one private-livestream chain whose Beijing stores offered free gifts and red packets but let only over-55s into their WeChat groups. Members were paid small red packets to 'attend lectures', then pitched ordinary foods as health cures in password-protected livestreams; an expert said the operators were selling anxiety and emotional value. Announcing its first batch of cases on 10 November 2026, Sichuan's market regulator described the standard pattern as free eggs and small gifts to draw people in, then health talks and sales sessions (会销), then ordinary foods hyped as miracle drugs. The egg has become shorthand for the whole bait. When 21世纪经济报道 (3 December 2026) covered luxury hotels selling cheap stays on condition that guests sit through a two-hour timeshare pitch (听课房), it headlined the story 酒店也开始“送鸡蛋”引流了, and the line was on Baidu's hot-search list on 4 December.",
+    "category": "slang",
+    "date_added": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://www.chinanews.com.cn/sh/2025/09-21/10486290.shtml",
+        "note": "中新网转央视《每周质量报告》2025-09-21：起底专坑老年人的私域直播间——听课免费领鸡蛋，55岁以上才能进群",
+        "lang": "zh"
+      },
+      {
+        "url": "https://cbgc.scol.com.cn/news/8131744",
+        "note": "川观新闻 2026-11-10：四川省市场监管局首批典型案例，“免费鸡蛋等小礼品引流+健康讲座、会销洗脑+把普通食品或保健食品吹成‘神药’”",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.21jingji.com/article/20261203/herald/508f2af62ab0e51ccb992e5520196176.html",
+        "note": "21世纪经济报道 2026-12-03《酒店也开始“送鸡蛋”引流了？》：听课房与度假会推销",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "zhao-san-mu-si",
+    "hanzi": "朝三暮四",
+    "pinyin": "zhāo sān mù sì",
+    "literal": "朝 morning + 三 three + 暮 evening + 四 four",
+    "meaning": "Fickle; always changing your mind or your affections. It is mostly aimed at flaky partners or wavering plans. The original sense was a trick that fools people with a change of form while the substance stays the same.",
+    "meaning_zh": "原指用花招欺骗人、只变形式不变实质；现在多比喻反复无常、用情不专。",
+    "example": "他朝三暮四惯了，你别指望他这次能认真。",
+    "example_pinyin": "Tā zhāo sān mù sì guàn le, nǐ bié zhǐwàng tā zhè cì néng rènzhēn.",
+    "example_translation": "He's always been fickle, so don't expect him to be serious this time.",
+    "context": "From a parable in the Zhuangzi (《齐物论》, roughly 3rd–2nd century BCE) that also appears in the Liezi. A monkey keeper tells his monkeys they'll get three chestnuts in the morning and four in the evening, and they're furious. He offers four in the morning and three in the evening instead, and they're delighted, though the total hasn't changed. Zhuangzi's point was that their joy and anger came from appearances, not substance. Modern Chinese has drifted from that. The 'deceive with a trick' sense is now listed as obsolete, and the everyday meaning is fickle or capricious, as in 'a cheat who keeps switching partners'. The drift makes it worth knowing both senses. In use today it is the stock jab at a flaky boyfriend or a boss who keeps changing the plan, but the original parable maps neatly onto any deal that reshuffles the numbers without changing the total. Japanese and Korean (조삼모사) kept the old sense, so it is a false friend between the languages.",
+    "category": "chengyu",
+    "date_added": "2026-12-04",
+    "sources": [
+      {
+        "url": "https://en.wiktionary.org/wiki/%E6%9C%9D%E4%B8%89%E6%9A%AE%E5%9B%9B",
+        "note": "Wiktionary: 朝三暮四 — Zhuangzi/Liezi parable, original (obsolete) and modern senses, Japanese false friend",
+        "lang": "en"
+      }
+    ]
   }
 ]
