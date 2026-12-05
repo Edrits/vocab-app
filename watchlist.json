@@ -312,14 +312,6 @@
     "note": "Riff on 许飞 claiming fan red envelopes then unfollowing (Nov 2026), part of the 许飞/厉娜 后会友期 meme cluster (deck has 厉娜, 画地为牢). No explainer found 2026-12-03; probably a one-off."
   },
   {
-    "hanzi": "家里有矿",
-    "reason": "backfill",
-    "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
-    "sightings": 1,
-    "note": "'There's a mine in the family': quip for someone rich enough to splurge; inverted as 家里没矿 / 没矿怎么野 (Huxiu 2026-11-27 on 人生是旷野). Established slang missing from the deck; needs a proper explainer source (search found only a Taiwanese finance blog, uptogo.com.tw)."
-  },
-  {
     "hanzi": "人生只是支线",
     "reason": "unverified",
     "first_seen": "2026-12-04",
@@ -334,5 +326,21 @@
     "last_seen": "2026-12-04",
     "sightings": 1,
     "note": "Baidu hot search 2026-12-04 '币圈“量子末日”有多危险' and 'AI引爆“千年虫2.0”': fear that AI/quantum will break encryption, hitting crypto and stocks. News-lane candidate only if it becomes a lasting handle; no source opened."
+  },
+  {
+    "hanzi": "新大众XX",
+    "reason": "niche",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "sightings": 1,
+    "note": "《咬文嚼字》2026 top-ten 流行语 (announced 2026-12-01, m.gmw.cn/2026-12/01/content_1304591061.htm): from the official phrase 新大众文艺 (15th Five-Year Plan proposal, 2026 government work report), spawning 新大众学术/历史/教育. An official/policy coinage so far; add if netizens use it as a joking template rather than only in media."
+  },
+  {
+    "hanzi": "短剧改名",
+    "reason": "too-new",
+    "first_seen": "2026-12-05",
+    "last_seen": "2026-12-05",
+    "sightings": 1,
+    "note": "Baidu hot search 2026-12-05 '短剧进入大改名时代': 红果短剧 renaming posters and titles under new review rules, replacing sensitive words (an earlier wave in early 2025 swapped 总裁/战神 for 老公/夫人 and poetic titles, 36kr.com/p/3131129809049857). Censorship-lane candidate if a named term or a list of the substitutions emerges."
   }
 ]

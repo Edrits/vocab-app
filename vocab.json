@@ -11059,5 +11059,83 @@
         "lang": "en"
       }
     ]
+  },
+  {
+    "id": "gu-fa-bian-cheng",
+    "hanzi": "古法编程",
+    "pinyin": "gǔfǎ biānchéng",
+    "literal": "古法 ancient method / traditional recipe + 编程 programming",
+    "meaning": "'Old-school' or 'artisanal' coding: writing code by hand, line by line, without AI assistants or agents. A tongue-in-cheek label that treats ordinary pre-AI programming as a heritage craft; programmers who still work this way are joked about as 古法程序员.",
+    "meaning_zh": "程序员圈的调侃说法，指不借助AI工具、不靠大模型补全或智能体，自己一行一行手写代码的传统编程方式；这样写代码的人被戏称为“古法程序员”。",
+    "example": "公司Token额度用完了，这周只能古法编程了。",
+    "example_pinyin": "Gōngsī Token édù yòngwán le, zhè zhōu zhǐ néng gǔfǎ biānchéng le.",
+    "example_translation": "The company's token allowance has run out, so it's old-school hand-coding for me this week.",
+    "context": "古法 is marketing language for heritage food and crafts: 古法酿造 (traditionally brewed), 古法红糖, wood-fired 柴火灶 cooking. As AI coding tools such as Cursor and agents took over developers' day-to-day work, Chinese programmers began applying it to their own job. A V2EX thread headed '新词：古法程序员' (first posted 9 January 2026) defined it as a coder who writes everything by hand without Cursor or agent tools, and replies riffed on it: 'turn off autocomplete, turn off highlighting, grep + editor for everything', and '古法编程，非遗传承人' ('a bearer of intangible cultural heritage'). A Huxiu essay of 24 August 2026 opened by saying 古法编程 had become a popular phrase in programmer circles. It noted that the joke is the same rhetoric as 古法酿造, and that work that was simply normal yesterday is now labelled traditional, hand-made, even 'ancient'. The joke has a sharp edge. It marks how fast the baseline moved, and it is quietly anxious about what that means for the job. The term sits beside deck words 手搓 (hand-made rather than AI-made) and 烧Token (burning through AI credits).",
+    "category": "slang",
+    "date_added": "2026-12-05",
+    "sources": [
+      {
+        "url": "https://www.huxiu.com/article/4885552.html",
+        "note": "虎嗅 Havenlon Labs《当亲手写代码开始被叫作“古法编程”》(2026-08-24)：程序员圈流行词，与“古法酿造”同一修辞",
+        "lang": "zh"
+      },
+      {
+        "url": "https://v2ex.com/t/1184262",
+        "note": "V2EX 帖子《新词：古法程序员 ~ 纯手写不用 cursor 等智能体工具的程序员》及回复中的“古法编程”用例",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "gua-ren",
+    "hanzi": "挂人",
+    "pinyin": "guà rén",
+    "literal": "挂 hang up / post publicly + 人 person",
+    "meaning": "To 'hang someone up' online: publicly post a person's screenshots, messages, name or details so the crowd can judge and pile on. Usually done to vent a grievance or shame someone. It is loaded. Defenders call it a call-out, and critics (and courts) call it cyberbullying. 被挂 = to be called out like this.",
+    "meaning_zh": "在网上把某人的聊天截图、言行或个人信息公开发出来，让网友围观、评判甚至围攻，多用于泄愤或曝光；被这样曝光叫“被挂”。严重时与“开盒”结合，构成网络暴力。",
+    "example": "有矛盾私下解决，别动不动就上网挂人。",
+    "example_pinyin": "Yǒu máodùn sīxià jiějué, bié dòngbudòng jiù shàngwǎng guà rén.",
+    "example_translation": "Sort out disagreements in private. Don't go posting people online at the drop of a hat.",
+    "context": "挂 means 'to hang', as in a notice pinned to a public board. In forum and Weibo usage it became the verb for putting someone up for public judgement: you post their chat log, rude email or bad review and wait for the comments. It has long been part of everyday internet life, from 'I'm going to 挂 this scammer' to whole accounts that collect anonymous call-out screenshots. It turned serious when paired with doxxing. In March 2025 CCTV ran an exposé of '开盒挂人' (doxxing and posting someone, see deck word 开盒), calling it a new form of illegal online violence that some people run as a traffic business. Courts now treat plain 挂人 as actionable too. On 2 November 2026 Guangming Online reported a Xiangyang court ruling against someone who had tried to 'get an explanation' from a rival by 挂人 online, and found it infringed the other party's right to reputation. The word keeps surfacing in hot searches. On 5 December 2026 Baidu's board carried an apology from Vogue China's editor 刘冲 over a '编辑挂人事件', in which an editor had publicly posted a student's job-application email. Use it to recognise the accusation; whether a given post is a fair call-out or an attack is exactly what people argue about.",
+    "category": "social",
+    "date_added": "2026-12-05",
+    "sources": [
+      {
+        "url": "https://m.gmw.cn/2026-11/02/content_1304581981.htm",
+        "note": "光明网《在网上“挂人”泄愤？襄阳一法院判了！》(2026-11-02)：网络“挂人”被判名誉权侵权",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_30453396",
+        "note": "澎湃新闻转央视《央媒起底“开盒挂人”：把网暴变成生意，赚流量博眼球》(2025-03-21)",
+        "lang": "zh"
+      },
+      {
+        "url": "https://top.baidu.com/board?tab=realtime",
+        "note": "百度热搜 2026-12-05：“刘冲就《VOGUE》编辑挂人事件道歉”（编辑公开学生求职邮件）",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "jia-li-you-kuang",
+    "hanzi": "家里有矿",
+    "pinyin": "jiālǐ yǒu kuàng",
+    "literal": "家里 at home / in the family + 有 has + 矿 a mine",
+    "meaning": "'Got a mine in the family?': a teasing jab at someone who spends money freely, as if their family owned a mine. Full form: 啥家庭啊，家里有矿啊？ Also used self-mockingly in the negative: 我家里又没矿 ('it's not like my family owns a mine') = I can't afford to be reckless.",
+    "meaning_zh": "调侃别人花钱大手大脚、像家里很有钱一样，全句是“啥家庭啊，家里有矿啊？”；也常反过来自嘲“我家里又没矿”，表示自己没有任性挥霍或冒险的资本。",
+    "example": "一个月换一部手机？啥家庭啊，家里有矿啊？",
+    "example_pinyin": "Yí ge yuè huàn yí bù shǒujī? Shá jiātíng a, jiālǐ yǒu kuàng a?",
+    "example_translation": "A new phone every month? What kind of family are you from? Got a mine at home or something?",
+    "context": "The line began as a reaction image of the comedian 赵本山, captioned with his line from the sitcom 《马大帅》: '啥家庭啊，家里有矿啊？' ('What kind of family is this? Does it own a mine?'). Minnan Net explained it in July 2018 as meaning someone is very rich and spends lavishly, like a 土豪. It has outlived the meme and is now a stock teasing phrase for any splurge, from an extravagant purchase to quitting a job on a whim. The negative is just as common and fits the more modern mood. 家里没矿 is how people explain why they can't afford to take risks, and it is the standard retort to breezy advice like 人生是旷野 ('life is an open field', see that deck word): easy to say if your family owns a mine.",
+    "category": "slang",
+    "date_added": "2026-12-05",
+    "sources": [
+      {
+        "url": "http://www.mnw.cn/keji/internet/2027929.html",
+        "note": "闽南网《家里有矿啊什么意思什么梗？原梗出处介绍》(2018-07-10)：意思是家里非常有钱、花钱厉害；源自赵本山《马大帅》表情包",
+        "lang": "zh"
+      }
+    ]
   }
 ]
