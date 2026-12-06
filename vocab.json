@@ -11137,5 +11137,93 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "bai-pai",
+    "hanzi": "摆拍",
+    "pinyin": "bǎipāi",
+    "literal": "摆 arrange / pose + 拍 shoot (film)",
+    "meaning": "A staged video or photo passed off as real, candid footage: a set-up 'heartwarming' or 'outrageous' clip scripted for views. Netizens use it to call out viral videos ('这是摆拍吧'), often paired with 剧本 (script) — 摆拍剧本, 'a staged script'.",
+    "meaning_zh": "指事先安排、表演好的视频或照片，却伪装成真实偶然拍到的画面，用来博流量。网友常用“摆拍”“剧本”来质疑爆火的暖心或冲突视频是假的，如“这是摆拍吧”“摆拍剧本”。",
+    "example": "又是一个摆拍剧本，评论区早就有人扒出去年一模一样的视频了。",
+    "example_pinyin": "Yòu shì yí gè bǎipāi jùběn, pínglùnqū zǎo jiù yǒu rén bā chū qùnián yìmú-yíyàng de shìpín le.",
+    "example_translation": "Another staged script — someone in the comments already dug up an identical video from last year.",
+    "context": "In early December 2026 a viral clip of a grandfather hand-writing a 1,000-character 'return request' for clothes bought by his grandchild hit the hot-search boards — then turned out to be staged. Reporters found a 2025 video with near-identical props, a near-identical letter and the same signature, '刘重八'; that earlier blogger called it 'just a skit', and by 3 December the 2026 video could no longer be viewed. Commentators at 新京报 called it part of a 'production line' of 剧本扮真事 ('scripts dressed up as real events'), noting that such clips exploit goodwill or anxiety — help for the vulnerable, consumer disputes — and are shot to look like surveillance or bystander footage. Regulators have responded: the Cyberspace Administration requires short videos with fictional dramatised content to carry a 虚构演绎 label, and a 清朗 campaign launched in late September 2026 targets fake personas and staged conflict. 摆拍 is the everyday word commenters reach for whenever a too-perfect clip goes viral.",
+    "category": "slang",
+    "date_added": "2026-12-06",
+    "sources": [
+      {
+        "url": "https://www.bjnews.com.cn/detail/1796287998168937.html",
+        "note": "新京报评论 2026-12-03：“爷爷手写退货申请书”与“剧本扮真事”、摆拍剧本及监管",
+        "lang": "zh"
+      },
+      {
+        "url": "https://cj.sina.com.cn/articles/view/1700648435/655dd5f302001ohjx",
+        "note": "新浪财经：“爷爷手写1000字退货申请书”疑为剧本，去年已有雷同视频",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.gmw.cn/2026-10/03/content_1304571344.htm",
+        "note": "光明网 2026-10-03：“实名举报老板不放假”被责令下架，警惕摆拍背后的流量剧本",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "dian-zi-mu-yu",
+    "hanzi": "电子木鱼",
+    "pinyin": "diànzǐ mùyú",
+    "literal": "电子 electronic + 木鱼 wooden fish (Buddhist temple block)",
+    "meaning": "A 'cyber wooden fish': a phone app (or effect) you tap like a temple block, each tap flashing '功德+1' (merit +1). Used jokingly for stress relief and mock piety — tapping it to calm down, 'earn merit' or ward off bad luck, and as shorthand for 赛博礼佛, young people's tongue-in-cheek online Buddhism.",
+    "meaning_zh": "手机上的“木鱼”应用或特效，点一下屏幕就“敲”一下，并弹出“功德+1”。年轻人用它解压、自嘲式“攒功德”，也代指“赛博礼佛”这类半开玩笑的线上求佛行为。",
+    "example": "被老板骂完，我默默打开电子木鱼敲了两百下，功德+200，烦恼-200。",
+    "example_pinyin": "Bèi lǎobǎn mà wán, wǒ mòmò dǎkāi diànzǐ mùyú qiāo le liǎngbǎi xià, gōngdé jiā liǎngbǎi, fánnǎo jiǎn liǎngbǎi.",
+    "example_translation": "After my boss told me off, I quietly opened my cyber wooden fish and tapped it two hundred times: merit +200, worries −200.",
+    "context": "The craze began with a minimalist app simply called 「木鱼」 by developer nier wong, which in October 2022 climbed to No. 2 on China's App Store free chart and No. 1 for music, staying in the top ten for eight days (白鲸出海 via 36氪). You tap the screen to strike the block; '功德+1' is the default caption, but users customised it to things like '功德+999999', '财富+9999999' or '烦恼-999999'. The same developer also released a '手机烧香' (phone incense) app. On Douyin #木鱼 passed 1.1 billion plays and the '功德+1' effect was used by 191,000 people. Commentators read it as 'lightweight venting' for stressed students and workers rather than real religiosity; 虎嗅 tied its popularity to guilt over 地狱笑话 (dark jokes) — tap the fish to atone. A January 2023 澎湃 piece framed it as part of 赛博礼佛 (cyber-Buddhism, alongside e-incense) and noted one Douban user who said they were targeted by a 杀猪盘 scam after tapping. '功德+1' has outlived the app as a stock caption for doing a good deed or surviving something annoying.",
+    "category": "slang",
+    "date_added": "2026-12-06",
+    "sources": [
+      {
+        "url": "https://www.36kr.com/p/1957633019468931",
+        "note": "36氪（白鲸出海）：年轻人，正在线上敲「木鱼」——榜单、功德+1玩法、抖音数据",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.huxiu.com/article/696588.html",
+        "note": "虎嗅 2022-10-27：“木鱼”App 走红报道",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.thepaper.cn/newsDetail_forward_21742405",
+        "note": "澎湃新闻：赛博礼佛的年轻人攒到功德了吗？有人敲电子木鱼遇杀猪盘",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "zhu-zai",
+    "hanzi": "猪仔",
+    "pinyin": "zhūzǎi",
+    "literal": "猪 pig + 仔 young one — 'piglet'",
+    "meaning": "Scam-compound jargon for a person trafficked or lured abroad (typically to Myanmar) and sold into a fraud park, where they are forced to run scams. 'Piglets' are bought, resold between compounds and ransomed back to their families — the bottom of the food chain. A grim, dehumanising label from inside the trade, used in reporting and online discussion of 电诈园区.",
+    "meaning_zh": "电诈园区的黑话，指被骗或被拐到境外（多为缅甸）园区、被当作商品买卖并被迫从事诈骗的人。“猪仔”可在园区之间转卖，也会被园区向家属索要赎金，处于整个链条的最底层。带有强烈的物化、贬低意味。",
+    "example": "他以为是去泰国高薪上班，结果一过境就被当成猪仔卖进了园区。",
+    "example_pinyin": "Tā yǐwéi shì qù Tàiguó gāoxīn shàngbān, jiéguǒ yí guòjìng jiù bèi dàngchéng zhūzǎi mài jìn le yuánqū.",
+    "example_translation": "He thought he was going to Thailand for a well-paid job, but as soon as he crossed the border he was sold into a compound like a 'piglet'.",
+    "context": "A loaded term from the world of Southeast Asian scam compounds (电诈园区). A January 2025 冷杉RECORD feature republished on 虎嗅 (recounted by 花总) describes how it works: newly bought 猪仔 are traded at places such as the Apollo compound in Myawaddy, where compound bosses or 'HR' come to pick people as if at a market; a worker who earns well may be bought by another compound for more, one who cannot produce scam revenue is passed down to other buyers, and if nobody will pay, the compound demands a ransom from the family. The feature puts 猪仔 'at the bottom of the food chain'. The word treats victims as stock to be bought and sold, which is why it appears in scare quotes in Chinese reporting.",
+    "category": "social",
+    "date_added": "2026-12-06",
+    "sources": [
+      {
+        "url": "https://www.huxiu.com/article/3914071.html",
+        "note": "虎嗅/冷杉RECORD 2025-01-17：一个记录者眼中，真实的缅甸电诈、危险与人性（“猪仔”买卖、转卖、赎金）",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.ifeng.com/c/8gBuN9ZZM9R",
+        "note": "凤凰网转载：一个记录者眼中，真实的缅甸电诈、危险与人性",
+        "lang": "zh"
+      }
+    ]
   }
 ]

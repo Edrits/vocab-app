@@ -1,13 +1,5 @@
 [
   {
-    "hanzi": "前额叶文学",
-    "reason": "unverified",
-    "first_seen": "2026-11-08",
-    "last_seen": "2026-11-08",
-    "sightings": 1,
-    "note": "Search summary (36氪/虎嗅, 2026) says 前额叶受损 spawned '前额叶文学'; no page opened confirms what it is. Sibling of deck words 前额叶受损/友好/富养前额叶."
-  },
-  {
     "hanzi": "友无能",
     "reason": "too-new",
     "first_seen": "2026-11-09",
@@ -342,5 +334,21 @@
     "last_seen": "2026-12-05",
     "sightings": 1,
     "note": "Baidu hot search 2026-12-05 '短剧进入大改名时代': 红果短剧 renaming posters and titles under new review rules, replacing sensitive words (an earlier wave in early 2025 swapped 总裁/战神 for 老公/夫人 and poetic titles, 36kr.com/p/3131129809049857). Censorship-lane candidate if a named term or a list of the substitutions emerges."
+  },
+  {
+    "hanzi": "善意剧本",
+    "reason": "too-new",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "sightings": 1,
+    "note": "光明网 2026-12-04 headline '如何杜绝“善意剧本”收割流量' on the staged '爷爷手写退货申请书' video (deck word 摆拍 added 2026-12-06); 新京报 uses '剧本扮真事'. Media phrasing so far — add if netizens adopt 善意剧本 as a label for staged feel-good clips."
+  },
+  {
+    "hanzi": "杀猪盘",
+    "reason": "backfill",
+    "first_seen": "2026-12-06",
+    "last_seen": "2026-12-06",
+    "sightings": 1,
+    "note": "Romance/investment scam where the victim is the 'pig' fattened then slaughtered; seen 2026-12-06 in 澎湃 2023 piece on 电子木鱼 (thepaper.cn newsDetail_forward_21742405) without definition. Fairly well known ('pig butchering' in English) — add with a defining source if the batch has room; pairs with deck words 猪仔/跑分."
   }
 ]
