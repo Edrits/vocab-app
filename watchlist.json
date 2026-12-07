@@ -1,29 +1,5 @@
 [
   {
-    "hanzi": "友无能",
-    "reason": "too-new",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-11-20",
-    "sightings": 3,
-    "note": "'Friend-incapable' (cf. 爱无能): having many contacts but no close friend to confide in. Netizen label for actor 马天宇 after he said on Mango TV's 后会友期 he has zero close friends and talks to AI when low; Baidu hot search 2026-11-09 '更能共情\"友无能\"的马天宇'. Only Weibo aggregation explainers so far — add if it spreads beyond him with a real source. | 2026-11-11: Re-sighted 2026-11-11: 虎嗅 article (huxiu.com/article/4903891.html) uses 友无能 and coins 友贫困 in essay on 后会友期. Still tied to the show; add if it detaches. | 2026-11-20: 2026-11-20: 马天宇 back on Baidu hot search ('难怪马天宇选择和张萌断联'). Term still tied to him and 后会友期."
-  },
-  {
-    "hanzi": "标记参考文献",
-    "reason": "unverified",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-11-09",
-    "sightings": 1,
-    "note": "Mock-academic 'cite your references' reply used to needle posts (digitaling 2026 H1 top 30 notes some call it a form of online bullying). 2026-11-09 search found no origin or second source."
-  },
-  {
-    "hanzi": "进城办事",
-    "reason": "niche",
-    "first_seen": "2026-11-09",
-    "last_seen": "2026-11-09",
-    "sightings": 1,
-    "note": "From an adidas jacket listing that literally translated 'errands around town'; adidas made a T-shirt, spawning '穿adi办das' (digitaling 2026 H1 top 30). Looks like a brand meme rather than vocabulary — add only if 进城办事 is used independently."
-  },
-  {
     "hanzi": "数字痴呆",
     "reason": "unverified",
     "first_seen": "2026-11-10",
@@ -344,11 +320,11 @@
     "note": "光明网 2026-12-04 headline '如何杜绝“善意剧本”收割流量' on the staged '爷爷手写退货申请书' video (deck word 摆拍 added 2026-12-06); 新京报 uses '剧本扮真事'. Media phrasing so far — add if netizens adopt 善意剧本 as a label for staged feel-good clips."
   },
   {
-    "hanzi": "杀猪盘",
+    "hanzi": "神豪",
     "reason": "backfill",
-    "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
     "sightings": 1,
-    "note": "Romance/investment scam where the victim is the 'pig' fattened then slaughtered; seen 2026-12-06 in 澎湃 2023 piece on 电子木鱼 (thepaper.cn newsDetail_forward_21742405) without definition. Fairly well known ('pig butchering' in English) — add with a defining source if the batch has room; pairs with deck words 猪仔/跑分."
+    "note": "Livestream/gaming label for a big spender who out-spends even a 土豪 ('比土豪更土豪的人', 虎嗅 2021-12-07 huxiu.com/article/479364.html). Pairs with 榜一大哥 (added 2026-12-07); add when the batch has room, with a second source showing current use."
   }
 ]

@@ -11225,5 +11225,93 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "san-er-yi-shang-lian-jie",
+    "hanzi": "321上链接",
+    "pinyin": "sān èr yī shàng liànjiē",
+    "literal": "3, 2, 1 – put up the (product) link",
+    "meaning": "The livestream seller's countdown before the buy link goes live ('3, 2, 1, link's up!'). Viewers find it a tired sales routine, and netizens now shout it as a joke at anything they want to buy straight away, or whenever someone turns up looking ready to splash out.",
+    "meaning_zh": "直播带货主播上架商品前的倒数话术：“3、2、1，上链接！”网友对这套套路早已审美疲劳，现在常拿它来调侃：看到想马上买的东西，或者有人一副要大手笔采购的样子，就在评论区喊一句“321上链接”。",
+    "example": "这件外套也太好看了吧，主播321上链接！",
+    "example_pinyin": "Zhè jiàn wàitào yě tài hǎokàn le ba, zhǔbō sān èr yī shàng liànjiē!",
+    "example_translation": "This coat is gorgeous. Streamer, 3-2-1, put the link up!",
+    "context": "Comes from Chinese livestream e-commerce (直播带货) on Douyin, Taobao Live and Kuaishou, where hosts hype a product, count down and then release the purchase link so viewers pile in at once. A 2024 新榜 piece (republished on 36氪) lists 321上链接 alongside 憋单 (holding back stock to build pressure) and 全网最低价 ('lowest price online') as the patter viewers had grown tired of. Because everyone recognises the routine, it has become a comment-section joke. On 7 December 2026, during the Zhuhai air show, a Baidu hot-search item read '沙特代表入场航展 网友：321上链接！': as the Saudi delegation walked in, netizens joked that the shopping could start, treating a known big buyer of Chinese arms like a livestream customer (see also 榜一大哥).",
+    "category": "slang",
+    "date_added": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://www.36kr.com/p/2967905281888262",
+        "note": "36氪 / 新榜（松露）2024-09-27《一句话不说就爆卖250万元？原始人也逃不过直播带货》：网友对“321上链接”、憋单、全网最低价等话术逐渐审美疲劳",
+        "lang": "zh"
+      },
+      {
+        "url": "https://top.baidu.com/board?tab=realtime",
+        "note": "百度热搜 2026-12-07：“沙特代表入场航展 网友：321上链接！”",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "bang-yi-da-ge",
+    "hanzi": "榜一大哥",
+    "pinyin": "bǎng yī dàgē",
+    "literal": "leaderboard-number-one big brother",
+    "meaning": "The top tipper on a livestreamer's gift leaderboard: the free-spending fan the host keeps thanking by name (a woman is 榜一大姐). By extension, a joking label for whoever is the biggest spender or best customer in any situation, including a country that buys a lot from China.",
+    "meaning_zh": "直播间打赏排行榜上排名第一的用户，出手阔绰、被主播反复点名感谢（女性称“榜一大姐”）。引申为调侃用语，泛指某个场合里最舍得花钱的人或最大的买家，连某个大量采购中国产品的国家也会被网友称为“榜一大哥”。",
+    "example": "沙特又来航展扫货了，不愧是榜一大哥。",
+    "example_pinyin": "Shātè yòu lái hángzhǎn sǎohuò le, bùkuì shì bǎng yī dàgē.",
+    "example_translation": "Saudi Arabia's at the air show stocking up again. Truly our top tipper.",
+    "context": "Born in Chinese live-streaming, where viewers buy virtual gifts for hosts and a public leaderboard (榜) ranks the spenders. Hosts lavish attention on the 榜一, and 虎嗅's 2021 feature 《花几百万成为榜一大哥后》 describes these fans by one trait, 舍得花钱 (happy to splash out), alongside the label 神豪 for people who out-spend even a 土豪. The term soon moved beyond streaming: in November 2024 Hong Kong outlet HK01 reported that netizens called Saudi Arabia, one of the biggest buyers of Chinese weapons, China's arms 榜一大哥 at the Zhuhai air show, and the same jokes returned with the 2026 show (see 321上链接). The literal leaderboards are fading: 界面新闻 reports that 2026 rules ban public tipping rankings, but the nickname lives on.",
+    "category": "slang",
+    "date_added": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://www.huxiu.com/article/479364.html",
+        "note": "虎嗅 2021-12-07《花几百万成为榜一大哥后》：榜一大哥的共同特点是舍得花钱；神豪意为比土豪更土豪的人",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.hk01.com/即時中國/1075942/珠海航展-沙特成中國武器-榜一大哥-外國軍官佇立引網民感慨",
+        "note": "香港01 2024-11-14：珠海航展｜沙特成中國武器「榜一大哥」",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.jiemian.com/article/14333771.html",
+        "note": "界面新闻《榜一消失了，“大哥”的需求还在？》：2026年新规禁止打赏榜单排行",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "sha-zhu-pan",
+    "hanzi": "杀猪盘",
+    "pinyin": "shā zhū pán",
+    "literal": "kill-pig scheme",
+    "meaning": "'Pig-butchering': a romance-plus-investment scam. The fraudster builds an online relationship, 'fattens the pig' with trust and small paper gains on a fake investment or gambling platform, then 'slaughters' it by taking everything once the victim has put in big sums. Common police and news vocabulary as well as everyday talk.",
+    "meaning_zh": "一种网恋加投资的诈骗：骗子先通过网聊、恋爱交友获取受害人好感和信任（“养猪”），再引导其在虚假的投资、理财、博彩平台充值，前期允许小额提现制造盈利假象，等对方投入大笔资金后关闭提现、卷款消失（“杀猪”）。",
+    "example": "他说带你投资稳赚不赔？醒醒吧，这是杀猪盘。",
+    "example_pinyin": "Tā shuō dài nǐ tóuzī wěn zhuàn bù péi? Xǐngxing ba, zhè shì shā zhū pán.",
+    "example_translation": "He says he'll get you into a sure-fire investment? Wake up, it's a pig-butchering scam.",
+    "context": "Scammers' own jargon (黑话) that police turned into a public warning. In 2023 the Ministry of Public Security's website explained it as '养肥猪而杀之' (fatten the pig, then kill it) and set it beside sister terms: 杀鸟盘 (targets 'caged birds', such as students and stay-at-home mothers, with fake part-time 'brushing' jobs), 杀鱼盘 (casting a wide net with fake messages and waiting for a bite) and 杀熟盘 (posing as someone the victim knows). Chinese embassies abroad warn about it too, and it reached English as 'pig butchering'. In December 2024 INTERPOL urged dropping that English label for 'romance baiting', arguing that it shames victims and deters them from reporting.",
+    "category": "slang",
+    "date_added": "2026-12-07",
+    "sources": [
+      {
+        "url": "https://m.gmw.cn/2023-11/25/content_1303582343.htm",
+        "note": "光明网 2023-11-25《杀猪！杀鸟！杀鱼！杀熟……公安部官网揭秘“黑话”》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202210/t20221010_10780292.html",
+        "note": "外交部领事服务网：驻阿德莱德总领馆防范电信诈骗系列提醒之二：“杀猪盘”诈骗",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.interpol.int/en/News-and-Events/News/2024/INTERPOL-urges-end-to-Pig-Butchering-term-cites-harm-to-online-victims",
+        "note": "INTERPOL news release (Dec 2024): urges end to 'Pig Butchering' term, proposes 'romance baiting'",
+        "lang": "en"
+      }
+    ]
   }
 ]
