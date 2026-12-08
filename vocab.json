@@ -11313,5 +11313,109 @@
         "lang": "en"
       }
     ]
+  },
+  {
+    "id": "da-rou-qian",
+    "hanzi": "大肉签",
+    "pinyin": "dà ròu qiān",
+    "literal": "big + meat + (lottery) slip",
+    "meaning": "Stock-market slang for a new-share allocation that turns out to be a jackpot: an IPO whose first-day price soars far above the issue price, so each winning lot (签) in the subscription lottery is worth a fat profit. 'Meat' is the investor's word for juicy gains.",
+    "meaning_zh": "股民口语，指打新中签后上市首日大涨、一签能赚很多钱的新股，即收益丰厚的中签配号。“肉”指可观的收益。",
+    "example": "这只新股首日涨了三倍，中一签赚七万，妥妥的大肉签。",
+    "example_pinyin": "Zhè zhī xīngǔ shǒurì zhǎngle sān bèi, zhòng yī qiān zhuàn qīwàn, tuǒtuǒ de dà ròu qiān.",
+    "example_translation": "This new listing tripled on day one — one winning lot made 70,000 yuan. A proper jackpot allocation.",
+    "context": "In China's A-share market, retail investors 'play the IPO lottery' (打新): you apply for new shares and only a tiny fraction of applications win a lot (中签). Because first-day prices are set by trading and can diverge wildly from the issue price, a lucky lot can be worth tens or even hundreds of thousands of yuan — hence 大肉签, 'a big meaty lot'. Financial media use the phrase constantly: 同花顺 headlined 'A股再现“大肉签”' when STAR Market listing 钶锐锶 opened 298.94% up on 10 November 2026 (about 70,000 yuan per lot), and on 8 December 2026 'A股再现“大肉签”！中1签最多赚20万' was on Baidu hot search. The opposite risk is 破发 — a new listing falling below its issue price.",
+    "category": "slang",
+    "date_added": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://stock.10jqka.com.cn/20261110/c681644096.shtml",
+        "note": "同花顺 2026-11-10：中一签赚7万 A股再现“大肉签”（钶锐锶开盘涨298.94%）",
+        "lang": "zh"
+      },
+      {
+        "url": "https://finance.ifeng.com/c/8yQetYfo7oS",
+        "note": "凤凰网财经：11月有新股首日大涨398%！A股还有哪些“大肉签”？",
+        "lang": "zh"
+      },
+      {
+        "url": "https://top.baidu.com/board?tab=realtime",
+        "note": "百度热搜 2026-12-08：A股再现“大肉签”！中1签最多赚20万",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "shen-hao",
+    "hanzi": "神豪",
+    "pinyin": "shén háo",
+    "literal": "god + tycoon (豪 as in 土豪)",
+    "meaning": "A 'god-tier big spender': someone who splashes even more money than a 土豪, especially a livestream viewer who showers streamers with expensive virtual gifts. Also the name of a web-novel genre (神豪文) about a hero who suddenly gets limitless money to spend.",
+    "meaning_zh": "比土豪更土豪的人，尤指在直播间大额打赏、出手阔绰的用户；也指一类网文题材（神豪文），主角突然获得巨额财富、靠花钱逆袭。",
+    "example": "直播间来了个神豪，一晚上刷了十几个嘉年华。",
+    "example_pinyin": "Zhíbōjiān láile gè shénháo, yī wǎnshang shuāle shí jǐ gè jiāniánhuá.",
+    "example_translation": "A mega-spender turned up in the stream and sent a dozen-odd top-tier gifts in one night.",
+    "context": "Built on 土豪 (the flashy nouveau riche), with 神 'god' pushing it a level higher. It grew up in livestreaming, where the biggest gift-givers top the leaderboard as 榜一大哥: 虎嗅 (reposted 2021-12-07) described 蒋爷, a top spender in 辛巴's stream who reportedly gave 500,000 yuan in a night, as 'called 神豪 by netizens — someone even more tuhao than a tuhao' — before he was arrested over an investment scheme. The word then gave its name to a booming web-fiction genre on platforms like 番茄小说, where a down-and-out hero gets a 'system' that rewards him for spending (titles like 《神豪：开局暴击一个亿》). Used admiringly, ironically, or for anyone who spends big ('今天我当一回神豪').",
+    "category": "slang",
+    "date_added": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://m.huxiu.com/article/479364.html",
+        "note": "虎嗅 2021-12-07：辛巴直播间榜一“蒋爷”被网友称为“神豪”，意为比土豪更土豪的人",
+        "lang": "zh"
+      },
+      {
+        "url": "https://fanqienovel.com/keyword/7364669073365682217",
+        "note": "番茄小说：《神豪：开局暴击一个亿》，标签“神豪”“系统”，神豪文题材示例",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "ka-nong",
+    "hanzi": "卡农",
+    "pinyin": "kǎ nóng",
+    "literal": "card + farmer",
+    "meaning": "Fraud-ring jargon for a 'card farmer': someone who buys up (or rents out) other people's bank cards and phone cards so scam gangs can move stolen money through them. Selling or lending your card this way can land you a criminal conviction.",
+    "meaning_zh": "电信诈骗黑话，指到处收购、出租或出借银行卡、电话卡，供诈骗团伙转移赃款的人。出售、出借银行卡可能构成帮助信息网络犯罪活动罪（帮信罪）。",
+    "example": "有人出五百块收你的银行卡？那是卡农，千万别卖。",
+    "example_pinyin": "Yǒu rén chū wǔbǎi kuài shōu nǐ de yínhángkǎ? Nà shì kǎnóng, qiānwàn bié mài.",
+    "example_translation": "Someone's offering 500 yuan for your bank card? That's a card farmer — don't sell it whatever you do.",
+    "context": "Part of the division of labour in China's telecom-fraud underworld, alongside 话务员 (the callers), 车手 (cash withdrawers) and 水房 (money launderers). Before a scam runs, 卡农 gather bank cards from people all over the country; when the stolen money lands, it is split across these strangers' accounts in a laundering run called 跑分 until it is clean. Police launched the nationwide 断卡行动 ('cut the cards' campaign) in October 2020, and selling or lending a card is now commonly prosecuted as 帮信罪. The term spread to the general public through anti-fraud explainers and the TV drama 《天下无诈》, and keeps turning up in police warnings aimed at students and job-seekers tempted by easy money.",
+    "category": "slang",
+    "date_added": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://tech.ifeng.com/c/87s81klbhqB",
+        "note": "凤凰网科技（差评）2021-07-14：卖卡就得坐牢，“帮信罪”——卡农、水房、跑分、断卡行动释义",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.thepaper.cn/baijiahao_19930157",
+        "note": "澎湃 2022-09-16：卡农指给犯罪分子提供大量资金流转用的银行卡的人（附车手、水房）",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "ji-quan-sheng-tian",
+    "hanzi": "鸡犬升天",
+    "pinyin": "jī quǎn shēng tiān",
+    "literal": "chickens + dogs + ascend + heaven",
+    "meaning": "When one person rises to power or wealth, everyone around them — relatives, cronies, hangers-on — rises with them. Usually sneering: used for nepotism and people riding someone else's coat-tails. Full form 一人得道，鸡犬升天.",
+    "meaning_zh": "比喻一个人得势或发达后，亲友、依附者也跟着沾光、得到好处。多含贬义，常用来讽刺裙带关系。全称“一人得道，鸡犬升天”。",
+    "example": "他一当上领导，七大姑八大姨全进了公司，真是一人得道，鸡犬升天。",
+    "example_pinyin": "Tā yī dāngshàng lǐngdǎo, qī dà gū bā dà yí quán jìnle gōngsī, zhēn shì yī rén dé dào, jī quǎn shēng tiān.",
+    "example_translation": "The moment he became boss, every aunt and cousin got a job at the firm — when one man reaches heaven, even his chickens and dogs follow.",
+    "context": "From the legend of 刘安, the Western Han Prince of Huainan and a devotee of Daoist alchemy: when he achieved immortality and ascended to heaven, he was so attached to his household's chickens and dogs that the immortals took them up with him. As historian 张鸣 notes, later users bent the story: the idiom now describes officials or the newly rich whose whole family and entourage 'get a share' of their good fortune. Online it is the go-to jab in threads about 关系户 (people hired through connections), celebrity relatives cashing in and nepotism scandals, often shortened to just 鸡犬升天.",
+    "category": "chengyu",
+    "date_added": "2026-12-08",
+    "sources": [
+      {
+        "url": "https://www.aisixiang.com/data/7910.html",
+        "note": "爱思想·张鸣《鸡犬升天之后的故事》：刘安升天传说及“做官发财，家人亲戚统统沾光”的用法",
+        "lang": "zh"
+      }
+    ]
   }
 ]

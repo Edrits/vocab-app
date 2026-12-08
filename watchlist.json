@@ -1,21 +1,5 @@
 [
   {
-    "hanzi": "数字痴呆",
-    "reason": "unverified",
-    "first_seen": "2026-11-10",
-    "last_seen": "2026-11-10",
-    "sightings": 1,
-    "note": "'Digital dementia': What's on Weibo's 2026-11-08 Trend Watch says Chinese netizens are discussing it, but the Chinese term wasn't confirmed (数字痴呆? 电子痴呆?) and no Chinese source was opened. Check the hanzi, and whether it's a joking self-label or only a health-scare headline."
-  },
-  {
-    "hanzi": "沉睡艺人",
-    "reason": "niche",
-    "first_seen": "2026-11-10",
-    "last_seen": "2026-11-10",
-    "sightings": 1,
-    "note": "Baidu hot search 2026-11-10 '“沉睡艺人”拿“大芒果”翻红': dormant celebrities revived by Mango TV's 后会友期. Overlaps deck word 翻红 and the same show as 厉娜/画地为牢; add only if it becomes a general label."
-  },
-  {
     "hanzi": "结婚化债",
     "reason": "unverified",
     "first_seen": "2026-11-11",
@@ -320,11 +304,19 @@
     "note": "光明网 2026-12-04 headline '如何杜绝“善意剧本”收割流量' on the staged '爷爷手写退货申请书' video (deck word 摆拍 added 2026-12-06); 新京报 uses '剧本扮真事'. Media phrasing so far — add if netizens adopt 善意剧本 as a label for staged feel-good clips."
   },
   {
-    "hanzi": "神豪",
-    "reason": "backfill",
-    "first_seen": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "hanzi": "笔电男大",
+    "reason": "unverified",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
     "sightings": 1,
-    "note": "Livestream/gaming label for a big spender who out-spends even a 土豪 ('比土豪更土豪的人', 虎嗅 2021-12-07 huxiu.com/article/479364.html). Pairs with 榜一大哥 (added 2026-12-07); add when the batch has room, with a second source showing current use."
+    "note": "2026 stereotype meme (Zhihu answer seen in a 2026-12-08 search summary): male college students who were kept from games/social life in high school and now hold forth on everything online from a gaming laptop. No page opened; find a real explainer and check it's spreading."
+  },
+  {
+    "hanzi": "云景房",
+    "reason": "too-new",
+    "first_seen": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "sightings": 1,
+    "note": "Baidu hot search 2026-12-08 '四川一住20楼网友家推窗即是云海' — flats with a sea-of-clouds view, framed as 云景房 (cf. 江景房/海景房). One viral clip so far; add if it becomes a recurring property/lifestyle label."
   }
 ]
