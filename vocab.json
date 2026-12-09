@@ -11417,5 +11417,93 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "you-wu-neng",
+    "hanzi": "友无能",
+    "pinyin": "yǒu wú néng",
+    "literal": "友 friend(ship) + 无能 incapable",
+    "meaning": "'Friendship-incapable': someone who keeps friends at a safe, predictable distance — happy to share a laugh, but never letting anyone into their inner world, and so with nobody to turn to when things go wrong. Used of others and, more often, as a rueful self-diagnosis.",
+    "meaning_zh": "指把朋友关系维持在可预知、可控的安全距离内：可以一起分享快乐，却不让对方深入自己的内心世界，遇到低谷时找不到可以倾诉的人。常用来形容他人，也常被年轻人拿来自嘲。",
+    "example": "朋友不少，难过时却一个都不想找，我大概就是友无能吧。",
+    "example_pinyin": "Péngyou bù shǎo, nánguò shí què yí gè dōu bù xiǎng zhǎo, wǒ dàgài jiù shì yǒu wú néng ba.",
+    "example_translation": "I've plenty of friends, but when I'm down I don't want to reach out to any of them — I suppose I'm just friendship-incapable.",
+    "context": "From the autumn 2026 friendship variety show 《后会友期》 (the same show behind deck words 厉娜 and 画地为牢). Asked to write down how many close friends he had, actor 马天宇 wrote '0', and said that twice when he was low he scrolled through his social apps and found no one to confide in. A 新周刊 essay (reposted on 虎嗅, 8 Nov 2026) named the state 友无能 — friendships kept in a controlled 'safe zone', resting on the pessimistic belief that nobody can ever really understand you — and argued that enough individual 友无能 adds up to a collective 友贫困 ('friendship poverty'). The label stuck to him and spread as a self-description; it appears among the autumn 2026 terms in the 梗吧词典 2026 yearbook.",
+    "category": "slang",
+    "date_added": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://www.huxiu.com/article/4903891.html",
+        "note": "虎嗅 / 新周刊《嗑爽许飞厉娜后，我更共情“友无能”的马天宇》（2026-11-08），定义友无能与友贫困",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.bjnews.com.cn/detail/1796603450189679.html",
+        "note": "新京报（转千龙网）《当我拿着这两本书看〈后会友期〉》（2026-12-07）：马天宇密友人数写下“0”",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.geng8.com/yearbook/2026/",
+        "note": "梗吧词典 2026年度热词：友无能（秋季综艺《后会友期》）",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "yi-tuo-da-bian",
+    "hanzi": "依托答辩",
+    "pinyin": "yī tuō dá biàn",
+    "literal": "依托 rely on + 答辩 (thesis) defence — a sound-alike for 一坨大便 'a pile of crap'",
+    "meaning": "Crude, filter-dodging put-down: 'a load of crap'. Respectable-sounding on the surface, it's a near-homophone of 一坨大便 and is left under low-effort, cobbled-together videos, articles, games or code. 答辩 alone can stand for 'crap', and the variant 凉拖答辩 (两坨, 'two piles') ups the insult.",
+    "meaning_zh": "“一坨大便”的谐音，表面看起来很正经，用来规避屏蔽，嘲讽粗制滥造、东拼西凑、毫无营养的视频、文章或作品。“答辩”也可单用指代“大便”，衍生说法“凉拖答辩”即“两坨大便”。",
+    "example": "这剧情纯纯依托答辩，我看了十分钟就关了。",
+    "example_pinyin": "Zhè jùqíng chúnchún yī tuō dá biàn, wǒ kàn le shí fēnzhōng jiù guān le.",
+    "example_translation": "This plot is a total load of crap — I switched it off after ten minutes.",
+    "context": "Born in the comment sections of 鬼畜 (remix) videos: an uploader, 文梧凤, churned out remixes of League of Legends streamer otto (电棍) so often that viewers took to commenting '答辩' on them. When people later remixed the cringey 'positive-energy' clips of 昊京 (a Wu Jing body double), the comments became '依托答辩'. Because typing the real word gets comments filtered, the polite-sounding pun spread as the go-to dismissal of shoddy content, and spawned 凉拖答辩, 凉拖构史 and similar.",
+    "category": "slang",
+    "date_added": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://www.maigoo.com/goomai/284104.html",
+        "note": "买购网 梗百科：依托答辩是什么梗（含义、出处、凉拖答辩等衍生）",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.douyin.com/shipin/7339062086661589018",
+        "note": "抖音 依托答辩 释义视频合集：谐音规避屏蔽，形容质量低下的视频",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "qing-x-xiu-y",
+    "hanzi": "请X休Y",
+    "pinyin": "qǐng X xiū Y",
+    "literal": "请 request (leave for) X days, 休 rest Y days",
+    "meaning": "The leave-hacking formula of 拼假 ('stitching holidays together'): take X days of annual leave in the gap between public holidays and weekends to get Y consecutive days off — 请3休13, 请4休9, 请3休8. Shorthand for a clever bridge, and a running joke about whether the boss will actually sign it off.",
+    "meaning_zh": "“拼假”的公式化说法：利用调休和年假，把法定假日与周末之间的几个工作日请掉，请X天假换来连续Y天的假期，如“请3休13”“请4休9”“请3休8”。打工人常用来晒拼假攻略，也调侃请假能否获批。",
+    "example": "明年清明请4休9，我已经开始盯年假余额了。",
+    "example_pinyin": "Míngnián Qīngmíng qǐng sì xiū jiǔ, wǒ yǐjīng kāishǐ dīng niánjià yú'é le.",
+    "example_translation": "Next Qingming it's 'take 4, get 9' — I'm already eyeing my remaining annual leave.",
+    "context": "China's public holidays come with make-up working days (调休), which leaves short gaps that clever leave-taking can bridge. In 2026 the Mid-Autumn Festival (25–27 Sept) and National Day (1–7 Oct) were separated by just three working days, so '请3天假休13天' went viral and 工人日报 profiled office workers going on 拼假游. The same template is used for every holiday — 请4休9 for Qingming or Dragon Boat, 请3休8 for New Year's Day — and on 9 Dec 2026 '“请4休9”拼假模式走红' was on Baidu hot search.",
+    "category": "slang",
+    "date_added": "2026-12-09",
+    "sources": [
+      {
+        "url": "https://www.chinanews.com/sh/2026/09-27/10704310.shtml",
+        "note": "中新网（转工人日报）《“请3休13”，一些职场人“拼假游”“拼”出新体验》（2026-09-27）",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.bjnews.com.cn/detail/1788404923169773.html",
+        "note": "新京报：今年中秋、国庆只隔3天，“请3天假休13天”的拼假方案走红",
+        "lang": "zh"
+      },
+      {
+        "url": "https://top.baidu.com/board?tab=realtime",
+        "note": "百度热搜 2026-12-09：“请4休9”拼假模式走红",
+        "lang": "zh"
+      }
+    ]
   }
 ]

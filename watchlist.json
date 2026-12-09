@@ -1,13 +1,5 @@
 [
   {
-    "hanzi": "结婚化债",
-    "reason": "unverified",
-    "first_seen": "2026-11-11",
-    "last_seen": "2026-11-11",
-    "sightings": 1,
-    "note": "'Marrying to resolve debt': What's on Weibo phrase of the week (2025-07-03, paywalled). 2026-11-11 Chinese searches found only debt-and-marriage stories and AI-generated pieces, not the term itself in use."
-  },
-  {
     "hanzi": "神之八秒",
     "reason": "niche",
     "first_seen": "2026-11-12",
@@ -211,9 +203,9 @@
     "hanzi": "覆面系",
     "reason": "too-new",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-01",
-    "sightings": 1,
-    "note": "Douyin hot list 2026-12-01 '张馨予的覆面系还是太权威了': a styling look with veils/masks/high collars hiding part of the face, stressing the eyes and a cool, mysterious air. Older sense is anonymous 'masked' singers (覆面系歌手, zh.wikipedia). Only Sina aggregator explainers tied to 张馨予 so far; add if it holds as a general style label."
+    "last_seen": "2026-12-09",
+    "sightings": 2,
+    "note": "Douyin hot list 2026-12-01 '张馨予的覆面系还是太权威了': a styling look with veils/masks/high collars hiding part of the face, stressing the eyes and a cool, mysterious air. Older sense is anonymous 'masked' singers (覆面系歌手, zh.wikipedia). Only Sina aggregator explainers tied to 张馨予 so far; add if it holds as a general style label. | 2026-12-09: 2026-12-09: Re-sighted on Baidu hot search '南天门计划覆面系战甲火了' — label now applied beyond 张馨予 styling to sci-fi armour design. No explainer opened; signs it is becoming a general style label."
   },
   {
     "hanzi": "坏回暖",
@@ -318,5 +310,21 @@
     "last_seen": "2026-12-08",
     "sightings": 1,
     "note": "Baidu hot search 2026-12-08 '四川一住20楼网友家推窗即是云海' — flats with a sea-of-clouds view, framed as 云景房 (cf. 江景房/海景房). One viral clip so far; add if it becomes a recurring property/lifestyle label."
+  },
+  {
+    "hanzi": "冷都风",
+    "reason": "unverified",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "sightings": 1,
+    "note": "梗吧词典 2026 yearbook (geng8.com/yearbook/2026/): 'cold urban' look, full name 冷都女风, restrained K-drama-style all-black styling popularised by 赵露思, autumn/winter 2026. 2026-12-09 search found no page using the phrase; need a real explainer."
+  },
+  {
+    "hanzi": "狼想开了就是狗",
+    "reason": "unverified",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "sightings": 1,
+    "note": "Cited in a 2026 meme round-up search summary as the meme that 'flooded feeds in August 2026'. 2026-12-09 search found no explainer or origin."
   }
 ]
