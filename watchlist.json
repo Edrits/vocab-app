@@ -1,21 +1,5 @@
 [
   {
-    "hanzi": "神之八秒",
-    "reason": "niche",
-    "first_seen": "2026-11-12",
-    "last_seen": "2026-11-12",
-    "sightings": 1,
-    "note": "A trainee's 8-second wordless dance moment praised by fans; now used for any brief striking moment, with variants 神之六秒/神之九秒 (白鹿 red carpet)/魔之八秒. Digitaling Oct 2026 hot-words list (digitaling.com/articles/1609089.html). Still fan-circle; add if the 神之X秒 formula is used generally."
-  },
-  {
-    "hanzi": "沙县爱情文学",
-    "reason": "too-new",
-    "first_seen": "2026-11-12",
-    "last_seen": "2026-11-12",
-    "sightings": 1,
-    "note": "Fictional chat screenshots dramatising a romance between a 沙县小吃 owner and a regular; remixed widely and by brands (Digitaling Oct 2026 hot-words list). Watch whether it lasts as an X文学 format."
-  },
-  {
     "hanzi": "自嬷",
     "reason": "unverified",
     "first_seen": "2026-11-13",
@@ -203,9 +187,9 @@
     "hanzi": "覆面系",
     "reason": "too-new",
     "first_seen": "2026-12-01",
-    "last_seen": "2026-12-09",
-    "sightings": 2,
-    "note": "Douyin hot list 2026-12-01 '张馨予的覆面系还是太权威了': a styling look with veils/masks/high collars hiding part of the face, stressing the eyes and a cool, mysterious air. Older sense is anonymous 'masked' singers (覆面系歌手, zh.wikipedia). Only Sina aggregator explainers tied to 张馨予 so far; add if it holds as a general style label. | 2026-12-09: 2026-12-09: Re-sighted on Baidu hot search '南天门计划覆面系战甲火了' — label now applied beyond 张馨予 styling to sci-fi armour design. No explainer opened; signs it is becoming a general style label."
+    "last_seen": "2026-12-10",
+    "sightings": 3,
+    "note": "Douyin hot list 2026-12-01 '张馨予的覆面系还是太权威了': a styling look with veils/masks/high collars hiding part of the face, stressing the eyes and a cool, mysterious air. Older sense is anonymous 'masked' singers (覆面系歌手, zh.wikipedia). Only Sina aggregator explainers tied to 张馨予 so far; add if it holds as a general style label. | 2026-12-09: 2026-12-09: Re-sighted on Baidu hot search '南天门计划覆面系战甲火了' — label now applied beyond 张馨予 styling to sci-fi armour design. No explainer opened; signs it is becoming a general style label. | 2026-12-10: 2026-12-10: Moegirl has an ACG entry (characters who keep their faces covered by masks/veils/helmets; appeal is mystery and distance, zh.moegirl.org.cn/覆面系), but no source yet for the real-world styling sense used for 张馨予 / 南天门 armour."
   },
   {
     "hanzi": "坏回暖",
@@ -326,5 +310,13 @@
     "last_seen": "2026-12-09",
     "sightings": 1,
     "note": "Cited in a 2026 meme round-up search summary as the meme that 'flooded feeds in August 2026'. 2026-12-09 search found no explainer or origin."
+  },
+  {
+    "hanzi": "梭哈",
+    "reason": "backfill",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "sightings": 1,
+    "note": "From Cantonese 'show hand' (five-card stud); online = go all-in, stake everything. Back in the news Dec 2026 via 财商 influencer '梭哈哥' 周文强, detained by Guangzhou Zengcheng police (bjnews 2026-12-01). Wiktionary/kaikki gives only the poker sense — find an explainer of the slang sense and his '梭哈' slogan before adding."
   }
 ]

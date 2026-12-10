@@ -11505,5 +11505,62 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "shaxian-lianai-wuyu",
+    "hanzi": "沙县恋爱物语",
+    "pinyin": "Shāxiàn liàn'ài wùyǔ",
+    "literal": "Shaxian (snack chain) + romance + tale (物语, borrowed from Japanese monogatari)",
+    "meaning": "Meme (Oct 2026): a made-up serial told in fake WeChat chats and Moments screenshots, in which the owner of a 沙县小吃 snack bar behaves like a jilted lover towards a long-time regular. Also called 沙县娇老板文学 ('tsundere Shaxian boss' writing). People share it as a joke about how a cheap daily eatery can feel like a relationship.",
+    "meaning_zh": "2026年10月刷屏的网络热梗：用虚构的聊天记录和朋友圈截图，演绎沙县小吃老板和老顾客之间的“恋爱”剧情——老板傲娇、吃醋、被“背叛”后冷淡。也叫“沙县娇老板文学”。网友借此调侃天天光顾的平价小店和顾客之间也会处出“感情”。",
+    "example": "刷到沙县恋爱物语我笑疯了，楼下老板今天问我“还是老样子吗”，我都不敢说想换口味。",
+    "example_pinyin": "Shuā dào Shāxiàn liàn'ài wùyǔ wǒ xiào fēng le, lóuxià lǎobǎn jīntiān wèn wǒ “hái shì lǎo yàngzi ma”, wǒ dōu bù gǎn shuō xiǎng huàn kǒuwèi.",
+    "example_translation": "I laughed myself silly at the Shaxian romance saga — today when the owner downstairs asked 'the usual?', I didn't dare say I fancied something different.",
+    "context": "Spread in October 2026 as a run of screenshot 'episodes'. In one version a regular who has eaten hundreds of duck-leg rice meals answers the owner's '今天还是老样子吗？' with '不用了老板，我有点吃腻了' ('I'm a bit sick of it') — and the owner, feeling betrayed, turns cold ('菜单在墙上，自己看'), stops rounding down the bill and puts the shop up for transfer. In another, the owner treats the regular and their new partner to a free meal, then sulks: no more 'the usual', no free pickled radish, smaller duck legs, a row over 50 fen in change, and finally a rival 隆江猪脚饭 owner gloating like a new boyfriend. The chats are obviously invented ('图一乐'); netizens' tongue-in-cheek moral was '对老客冷淡，对新客热情'. Huxiu (16 Oct 2026) read it as proof that even cheap fast food builds real emotional bonds, and contrasted it with the 不烧心 meme (honest ingredients) as the two routes for small restaurants. 沙县小吃 is a ubiquitous budget chain from Shaxian, Fujian — which is why everyone has a 'usual' there.",
+    "category": "meme",
+    "date_added": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://www.digitaling.com/articles/1613877.html",
+        "note": "数英网 2026-10-31 转载公众号“厨房人类”：《看了最近刷屏的「沙县恋爱物语」，我彻底绷不住了》，梳理剧情",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.huxiu.com/article/4898108.html",
+        "note": "虎嗅 2026-10-16：谈“沙县娇老板文学”，与“不烧心”对比",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "jiehun-huazhai",
+    "hanzi": "结婚化债",
+    "pinyin": "jiéhūn huàzhài",
+    "literal": "marry + resolve/dissolve debt",
+    "meaning": "Loaded, cynical label for marrying to get out of debt — above all the claim that heavily indebted people (in the usual telling, women with online loans) use the bride price or a spouse's income to clear what they owe. Mostly used in suspicious or mocking posts about matchmaking and bride prices; productive as X化债 (彩礼化债, 同居化债, jokey 医保化债).",
+    "meaning_zh": "带有讽刺和警惕色彩的网络说法，指借结婚来还清个人债务，常见说法是负债者（多被描述为背网贷的女性）靠彩礼或配偶收入“上岸”。多出现在讨论相亲、彩礼的帖子里，用来提防或嘲讽；也衍生出“彩礼化债”“同居化债”等说法。带有性别对立色彩。",
+    "example": "相亲前先查征信，免得被人当成结婚化债的对象。",
+    "example_pinyin": "Xiāngqīn qián xiān chá zhēngxìn, miǎnde bèi rén dàngchéng jiéhūn huàzhài de duìxiàng.",
+    "example_translation": "Check their credit report before the blind date, so you don't end up as somebody's way of marrying their debts away.",
+    "context": "A recurring term on Chinese social media by mid-2025, when What's on Weibo made it a phrase of the week (3 July 2025), tying it to rising personal debt. It sits squarely in the bride-price (彩礼) and gender-war debates: in a November 2025 V2EX thread asking '大家听说过“彩礼化债”吗？', posters described indebted women who say '结个婚就好了', named it as one reason for 恐婚 (fear of marriage), and spun off 债化彩礼, 同居化债, 合租化债 and a sarcastic 医保化债 — while others argued the posts were being pushed to make bride prices look suspect. A Huxiu piece (June 2026) rebutted the underlying idea that marriage is a safety net for debts: courts rule '谁借的谁还', and some families now swap credit reports before registering a marriage. Note it as loaded: the stories are often unverified and aimed at women.",
+    "category": "social",
+    "date_added": "2026-12-10",
+    "sources": [
+      {
+        "url": "https://www.whatsonweibo.com/jiehun-huazhai-结婚化债-getting-married-to-pay-off-debts",
+        "note": "What's on Weibo, 3 July 2025: phrase of the week, 'marriage as debt resolution'",
+        "lang": "en"
+      },
+      {
+        "url": "https://v2ex.com/t/1175602",
+        "note": "V2EX 帖子（2025-11-28）《大家听说过“彩礼化债”吗？》及回复中的结婚化债、同居化债等用法",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.huxiu.com/article/4864314.html",
+        "note": "虎嗅 2026-06-04（转自“每天学点经济学”）：婚姻不是债务兜底，“谁借的谁还”",
+        "lang": "zh"
+      }
+    ]
   }
 ]
