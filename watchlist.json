@@ -1,21 +1,5 @@
 [
   {
-    "hanzi": "凑AI",
-    "reason": "unverified",
-    "first_seen": "2026-11-14",
-    "last_seen": "2026-11-15",
-    "sightings": 2,
-    "note": "Office workers padding work with token AI use to hit AI-usage targets ('各显神通地凑AI'), alongside 表演AI提效 and AI含量. Seen in one 蓝鲸财经/定焦One feature (2026-10-26, lanjinger.com/d/1792811350126390123). Check for independent use; may overlap watchlist 含机量. | 2026-11-15: Re-sighted 2026-11-15: 36氪 2026-06-24 and 虎嗅 describe workers faking AI use for KPIs (burning tokens, relabelling own work as AI-generated), but the phrase 凑AI itself still only in the 蓝鲸财经/定焦One piece."
-  },
-  {
-    "hanzi": "零开机",
-    "reason": "too-new",
-    "first_seen": "2026-11-14",
-    "last_seen": "2026-11-14",
-    "sightings": 1,
-    "note": "Baidu hot search 2026-11-14 '内娱 零开机时代': an industry blogger says mainland long-form drama shoots may collapse under AI漫剧 and copycat content. News-lane candidate only if 零开机 becomes a lasting handle for the drama slump; no source opened beyond the board."
-  },
-  {
     "hanzi": "冷门绝学",
     "reason": "niche",
     "first_seen": "2026-11-16",
@@ -99,9 +83,9 @@
     "hanzi": "AI脑雾",
     "reason": "unverified",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-25",
-    "sightings": 1,
-    "note": "'AI brain fog': foggy thinking and poor focus from leaning on AI (36氪 2026-05-11, reposted from 经济观察报, alongside 前额叶损伤 and 空心人). Cf. English 'AI brain fry' (HBR/BCG 2026). Check whether netizens use it as a joking self-label rather than only as a media term."
+    "last_seen": "2026-12-12",
+    "sightings": 2,
+    "note": "'AI brain fog': foggy thinking and poor focus from leaning on AI (36氪 2026-05-11, reposted from 经济观察报, alongside 前额叶损伤 and 空心人). Cf. English 'AI brain fry' (HBR/BCG 2026). Check whether netizens use it as a joking self-label rather than only as a media term. | 2026-12-12: 2026-12-12: Re-sighted in search: 投资界 (2026-09) and others discuss 'AI脑雾' with programmers' self-descriptions of foggy thinking after leaning on AI; still mostly media framing, no clear netizen self-label explainer."
   },
   {
     "hanzi": "蒸蚌",
@@ -310,5 +294,13 @@
     "last_seen": "2026-12-11",
     "sightings": 1,
     "note": "'Straight men have delicate feelings too' — 2026 emotional-trend phrase in the same 虎嗅/娱乐硬糖 2026-12-05 piece (viral DQ ice-cream video, ~900k likes). One commentary source only; add if it becomes a reusable label."
+  },
+  {
+    "hanzi": "又蠢还勤奋",
+    "reason": "too-new",
+    "first_seen": "2026-12-12",
+    "last_seen": "2026-12-12",
+    "sightings": 1,
+    "note": "Baidu hot search 2026-12-12 '“又蠢还勤奋”戳中了什么': a TV-drama line sparking workplace debate about effective vs. busy effort (cf. the old 聪明勤奋/愚蠢懒惰 officer matrix). Single show line so far; add if it becomes a label for a type of colleague."
   }
 ]

@@ -11655,5 +11655,88 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "gongxiang-ernv",
+    "hanzi": "共享儿女",
+    "pinyin": "gòngxiǎng érnǚ",
+    "literal": "shared + sons and daughters",
+    "meaning": "'Shared children': young people paid to visit and keep company with elderly people whose own children live far away — chatting, going along to hospital appointments, paying bills, setting up video calls. Usually booked and paid for by the absent son or daughter, so the word carries the uneasy question of whether filial duty can be outsourced.",
+    "meaning_zh": "指有偿上门陪伴独居或空巢老人的年轻人：陪聊、陪诊、代缴水电费、帮老人调试视频通话等，通常由在外地工作的子女下单付费。带有“代子女尽孝”的意味，也引发“孝心能不能外包”的争议。",
+    "example": "我妈不肯来上海住，我只好在本地约了个共享儿女，每周去陪她两小时。",
+    "example_pinyin": "Wǒ mā bù kěn lái Shànghǎi zhù, wǒ zhǐhǎo zài běndì yuē le gè gòngxiǎng érnǚ, měi zhōu qù péi tā liǎng xiǎoshí.",
+    "example_translation": "My mum won't move to Shanghai, so I booked a 'shared child' where she lives to keep her company two hours a week.",
+    "context": "Built on the 共享 ('sharing economy') pattern — 共享单车, 共享充电宝 — and applied to the most personal thing of all. China has over 320 million people aged 60+, and the services spread in 2026 as adult children working in other cities looked for someone to drop in on their parents. Pricing ranges from free community mutual aid to around 30–100 yuan an hour for freelancers and up to 300 yuan for in-demand helpers; a Zhejiang University postgraduate's start-up, 时光伴客, charges 120 yuan an hour. 新京报 (Aug 2026) noted the overlapping labels 共享儿女 / 外包儿女 / 社区儿女; 中国青年报 (Nov 2026) reported a flood of new social-media accounts using the name with AI-generated avatars, and helpers who visit posing as 'a friend of your daughter' so the parent doesn't feel 'outsourced'. Netizens split between 暖心 and accusing it of 亲情外包 / 雇人尽孝, and the topic hit Baidu hot search again on 12 Dec 2026 as '滴滴代孝' (120 yuan an hour). 36氪 dubbed it 赛博尽孝, 'cyber filial piety'.",
+    "category": "social",
+    "date_added": "2026-12-12",
+    "sources": [
+      {
+        "url": "https://m.gmw.cn/toutiao/2026-11/10/content_39093734.htm",
+        "note": "光明网转载中国青年报《“共享儿女”走红，孝心能不能“外包”》，2026-11-10",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.bjnews.com.cn/detail/1785736745189980.html",
+        "note": "新京报评论《“共享儿女”模式能走多远》，2026-08-03（共享儿女/外包儿女/社区儿女）",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.36kr.com/p/4035122103358339",
+        "note": "36氪（金融八卦女）《赛博尽孝走红，300块就能下单一个儿子上门》，2026-10-21，价格与下单者",
+        "lang": "zh"
+      },
+      {
+        "url": "https://top.baidu.com/board?tab=realtime",
+        "note": "百度热搜 2026-12-12：“滴滴代孝”120元/小时 创业者发声",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "shoujikou",
+    "hanzi": "手机口",
+    "pinyin": "shǒujī kǒu",
+    "literal": "mobile phone + port/outlet",
+    "meaning": "Fraud jargon for a two-phone relay that makes an overseas scam call show up as an ordinary local number: one phone takes the scammer's call over an internet app, the other, with a domestic SIM, rings the victim, and the voice is passed between them. Also the name for the side gig of setting one up — which is a crime.",
+    "meaning_zh": "电信诈骗黑话，指用两部手机做语音中转的窝点：一部手机通过网络软件连通境外诈骗分子，另一部插国内本地电话卡拨打受害人，让境外诈骗电话在对方屏幕上显示为本地正常号码。架设“手机口”可能构成帮信罪。",
+    "example": "什么“两部手机日结佣金”的兼职，说白了就是让你架手机口，千万别碰。",
+    "example_pinyin": "Shénme “liǎng bù shǒujī rìjié yōngjīn” de jiānzhí, shuō bái le jiù shì ràng nǐ jià shǒujī kǒu, qiānwàn bié pèng.",
+    "example_translation": "That 'two phones, paid daily' side job? Plainly put, they want you to run a phone relay for scammers — don't touch it.",
+    "context": "As Chinese carriers got better at flagging and blocking calls from abroad, scam rings in South-East Asia moved the last hop onshore. A 手机口 needs only two old phones and a SIM card, so gangs recruit ordinary people online with bait like '只需两部手机拨号日结佣金' and use them as 工具人 while operating remotely; bigger set-ups use GoIP/VoIP boxes to run many lines at once. In June 2026 the Ministry of Public Security publicised a case in which two men who set one up were convicted of 帮助信息网络犯罪活动罪 (帮信罪) after it was linked to three fraud cases, and police warned that a local number on the screen no longer proves a call is local. Sits in the deck's scam-economy family with 跑分, 卡农, 猪仔 and 杀猪盘.",
+    "category": "slang",
+    "date_added": "2026-12-12",
+    "sources": [
+      {
+        "url": "https://www.news.cn/20260623/676e6f3114044fa0bb6bb65be578631f/c.html",
+        "note": "新华网《“手机口”藏猫腻 本地来电也可能是电诈号码》，2026-06-23，公安部典型案例",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.gmw.cn/2026-06/28/content_1304512647.htm",
+        "note": "光明网《别被骗了：本地来电也可能是境外电诈》，2026-06-28",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "wang-yang-bu-lao",
+    "hanzi": "亡羊补牢",
+    "pinyin": "wáng yáng bǔ láo",
+    "literal": "lose + sheep + mend + pen",
+    "meaning": "To mend the pen after the sheep have gone: fixing something only after the damage is done. Used both kindly (it's still worth fixing — 亡羊补牢，为时未晚) and pointedly, of a belated apology, recall or rule change that should have come before.",
+    "meaning_zh": "丢了羊再去修补羊圈。比喻出了问题以后及时补救，免得再受损失；也常用来调侃事后才想起补救、早干嘛去了。常说“亡羊补牢，为时未晚”。",
+    "example": "出事了才发通知整改，亡羊补牢吧，总比不补强。",
+    "example_pinyin": "Chūshì le cái fā tōngzhī zhěnggǎi, wáng yáng bǔ láo ba, zǒng bǐ bù bǔ qiáng.",
+    "example_translation": "Only announcing fixes after something went wrong — closing the stable door after the horse has bolted, but better than not closing it at all.",
+    "context": "From the 战国策 (Strategies of the Warring States): '见兔而顾犬，未为晚也；亡羊而补牢，未为迟也' — turning to your hounds once you've spotted the hare isn't too late, and mending the pen after losing a sheep isn't too slow either. So the original line was encouraging: act now and you can still save the rest of the flock. Modern usage keeps that sense in the stock pairing 亡羊补牢，为时未晚, but in comment sections it is just as often the wry verdict on an official notice, recall or rule change that arrives only after things went wrong — the English equivalent being 'shutting the stable door after the horse has bolted'. The same passage gives a sister idiom, 见兔顾犬.",
+    "category": "chengyu",
+    "date_added": "2026-12-12",
+    "sources": [
+      {
+        "url": "https://en.wiktionary.org/wiki/亡羊補牢",
+        "note": "Wiktionary entry for 亡羊補牢: definition and Zhan Guo Ce origin text",
+        "lang": "en"
+      }
+    ]
   }
 ]
