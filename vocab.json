@@ -11738,5 +11738,103 @@
         "lang": "en"
       }
     ]
+  },
+  {
+    "id": "goutou-baoming",
+    "hanzi": "狗头保命",
+    "pinyin": "gǒutóu bǎomìng",
+    "literal": "dog head (the doge emoji) + preserve life",
+    "meaning": "Tacking the smirking dog-head emoji onto a remark so it can't be taken at face value: it marks the line as a joke, sarcasm or 'just my opinion', and shields the poster from a pile-on. Also said aloud or typed as '（狗头）' when there's no emoji to hand.",
+    "meaning_zh": "在一句话后面加上“狗头”表情（doge），表示这话是开玩笑、反讽或只是个人看法，别当真，借此避免被较真、被骂或引发争吵；没有表情时也会直接打“（狗头）”。",
+    "example": "我觉得白面馒头天下第一，不接受反驳[狗头]——狗头保命，别骂我。",
+    "example_pinyin": "Wǒ juéde báimiàn mántou tiānxià dì-yī, bù jiēshòu fǎnbó [gǒutóu] — gǒutóu bǎomìng, bié mà wǒ.",
+    "example_translation": "Plain steamed buns are the best food in the world, no arguments [doge] — dog head to save my skin, don't flame me.",
+    "context": "The dog head is the Chinese descendant of the 'doge' meme: a 2010 photo of Kabosu, a Japanese Shiba Inu, that went global around 2013. Weibo's 2014 emoji redesign (version 3.6) included a yellow Shiba face, and Chinese users gave it a job of its own: written as '[doge]（狗头保命）', it turns a strong opinion or a barbed joke into something nobody can quite hold against you. ifanr notes it gradually replaced the older explicit tag '我在反讽' (I'm being sarcastic) as the standard irony marker; QQ, Bilibili, Douyin and WeChat (whose version, [旺柴], arrived in January 2020) all followed with their own. The Paper's 2024 piece on Kabosu's death lists its uses: hedging hot takes, flagging teasing as friendly, sarcasm ('真是个大聪明[doge]'), polite brush-offs ('下次一定[狗头]'), and filler when you have nothing to say. Some users find it dismissive or slippery — which is rather the point. A 2026 新周刊 essay still lists '收到' + 狗头 as a stock move in work group chats.",
+    "category": "slang",
+    "date_added": "2026-12-13",
+    "sources": [
+      {
+        "url": "https://m.thepaper.cn/newsDetail_forward_27971509",
+        "note": "澎湃新闻·思想市场（2024-07-10）《柴犬Kabosu去世：那些发狗头表情的人，他们在说什么？》——狗头起源、“狗头保命”及各种用法",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.ifanr.com/app/1413693",
+        "note": "爱范儿（2021-04-28）《狗头，这可能是人类历史上最有价值的表情包》——微博2014年表情改版、“狗头保命”与“正话反说”",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.huxiu.com/article/4904504.html",
+        "note": "虎嗅转载新周刊（2026-11-10）谈笑的文章——工作群里“收到”+狗头的常见搭配",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "ba-ding-xia",
+    "hanzi": "拔钉侠",
+    "pinyin": "bá dīng xiá",
+    "literal": "pull + nail + knight-errant (hero)",
+    "meaning": "'Nail-pulling heroes': ordinary people who take angle grinders and hammers to the stubs of steel pipe and leftover bolts sticking out of pavements, filming it for short-video platforms. A 2026 label for DIY civic fixing — praised online, uneasily received by city officials.",
+    "meaning_zh": "指自带工具上街、义务拔除或切平人行道上残留地钉、断管等“绊脚石”并拍成短视频的普通网友。2026年走红，网友点赞，官方则提醒应通过12345等渠道上报、不宜自行处理。",
+    "example": "我们小区门口那排地钉绊倒好几个老人了，再没人管我也要当一回拔钉侠。",
+    "example_pinyin": "Wǒmen xiǎoqū ménkǒu nà pái dìdīng bàndǎo hǎo jǐ gè lǎorén le, zài méi rén guǎn wǒ yě yào dāng yì huí bá dīng xiá.",
+    "example_translation": "That row of bolt stubs outside our estate has tripped up several old people — if nobody deals with it I'll go and be a nail-pulling hero myself.",
+    "context": "When bollards, railings or speed bumps are removed, the cut-off pipes and nails are often left a few centimetres proud of the pavement — 'hidden stumbling blocks' (隐蔽的绊脚石) that trip pedestrians and puncture tyres. In 2026 clearance videos by people who had been tripped themselves went viral on Douyin and WeChat Channels; Beijing Daily (2026-04-08) found the same stubs at Beijing metro exits and bus stops, and a Peking University accessibility researcher, Li Dihua, blamed rough construction and lax oversight. By August the volunteers had a name: People's Daily ran a commentary headlined '“拔钉侠”火了' arguing cities must be able to 'catch' (接得住) what citizens flag rather than rely on them patching gaps bare-handed, and in Xinxiang, Henan, a blogger was stopped mid-job on dust-control grounds before the district apologised. Sixth Tone covered the trend as 'guerrilla urbanism' in December 2026. A snapshot of 2026: civic frustration channelled into a short-video genre.",
+    "category": "news",
+    "date_added": "2026-12-13",
+    "sources": [
+      {
+        "url": "https://m.gmw.cn/2026-08/18/content_1304550085.htm",
+        "note": "光明网转载人民日报（2026-08-18）评论《“拔钉侠”火了，城市治理要接得住群众参与》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.bjd.com.cn/2026/04/08/11676036.shtml",
+        "note": "京报网（2026-04-08）《网友自带工具上街拔钉子，这类障碍物真不少，北京也有……》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.gmw.cn/2026-08/29/content_1304556017.htm",
+        "note": "光明网（2026-08-29）博主街头除钉“因扬尘影响环保”被叫停，河南新乡通报",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.sixthtone.com/",
+        "note": "Sixth Tone homepage, 2026-12-04 feature 'Guerrilla Urbanism: The ‘Bolt-Pulling Brothers’ Tackling China’s Sidewalk Safety'",
+        "lang": "en"
+      }
+    ]
+  },
+  {
+    "id": "zhong-kou-shuo-jin",
+    "hanzi": "众口铄金",
+    "pinyin": "zhòng kǒu shuò jīn",
+    "literal": "many + mouths + melt + metal",
+    "meaning": "Enough voices can melt metal: collective talk is powerful enough to bury the truth, and a rumour repeated by the crowd can destroy someone. Often paired with 积毁销骨 ('accumulated slander dissolves bone').",
+    "meaning_zh": "众人的言论能熔化金属，比喻舆论力量极大，众口一词足以混淆是非、毁掉一个人；常与“积毁销骨”连用。",
+    "example": "他明明什么都没做，可评论区一边倒地骂，众口铄金，最后只能销号了。",
+    "example_pinyin": "Tā míngmíng shénme dōu méi zuò, kě pínglùnqū yìbiāndǎo de mà, zhòng kǒu shuò jīn, zuìhòu zhǐ néng xiāo hào le.",
+    "example_translation": "He hadn't actually done anything, but the comments were all against him — enough voices melt metal — and in the end he had to delete his account.",
+    "context": "From the Records of the Grand Historian (《史记·张仪列传》): the strategist Zhang Yi, persuading the King of Wei, says '积羽沉舟，群轻折轴，众口铄金，积毁销骨' — feathers piled high sink a boat, light loads together snap an axle, many mouths melt metal, accumulated slander dissolves bone. Two thousand years on it is the ready-made classical name for the dynamic Chinese media now call 网暴: as an October 2026 Workers' Daily commentary put it, no single comment seems serious, but stacked together they bury the person at the centre. Learners will meet it in discussions of rumour, pile-ons and 'post-truth' outrage.",
+    "category": "chengyu",
+    "date_added": "2026-12-13",
+    "sources": [
+      {
+        "url": "https://zh.wikisource.org/zh-hans/%E5%B0%9A%E5%8F%B2_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B7079",
+        "note": "维基文库《尚史》卷七十九·张仪（录自《史记》）——“积羽沉舟，群轻折轴，众口铄金，积毁销骨”原文",
+        "lang": "zh"
+      },
+      {
+        "url": "https://ntireader.org/words/161240.html",
+        "note": "NTI Reader dictionary entry: 众口铄金 — public opinion powerful enough to melt metal; clamour can obscure the truth",
+        "lang": "en"
+      },
+      {
+        "url": "https://m.thepaper.cn/newsDetail_forward_34210175",
+        "note": "澎湃新闻转载工人日报（2026-10-08）《别让网络暴力“躲”在评论区伤人》——单条评论不严重、叠加后形成巨大舆论压力",
+        "lang": "zh"
+      }
+    ]
   }
 ]
