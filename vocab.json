@@ -11836,5 +11836,52 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "yi-laoshi-qiu-fangguo",
+    "hanzi": "已老实，求放过",
+    "pinyin": "yǐ lǎoshi, qiú fàngguò",
+    "literal": "already (已) + well-behaved/humbled (老实), + beg (求) + let off (放过)",
+    "meaning": "\"I've learnt my lesson, please spare me\": a mock-surrender used when life (exams, overtime, price rises, a roasting from friends) has beaten you and you're waving the white flag. Self-mocking rather than sincere; the first half 已老实 also works alone as a tag.",
+    "meaning_zh": "“我已经老实了，求你放过我”的缩略说法。被现实毒打、破防后用来自嘲认输、表示妥协求饶，常用于期末周、加班、涨价等无力改变的场合；“已老实”也可单独当后缀用。",
+    "example": "连续加班第五天，老板又发来新需求……已老实，求放过。",
+    "example_pinyin": "Liánxù jiābān dì-wǔ tiān, lǎobǎn yòu fālái xīn xūqiú…… yǐ lǎoshi, qiú fàngguò.",
+    "example_translation": "Fifth day of overtime in a row and the boss has sent over yet another request... I've learnt my lesson, please spare me.",
+    "context": "Grew out of the older taunt pattern 'XX就老实了' (\"a bit of X and they'll soon behave\"). One account traces it to the jibe '给你加个准时宝就老实了', 准时宝 being a delivery platform's on-time scheme that penalises late riders. The pattern then moved to price rises ('冰红茶涨一块就老实了', '利群涨两块就老实了'); when the price really did go up, fans flipped it into '已老实，求降价', and it settled as '已老实，求放过' with its own reaction stickers. In 2024 it spread with those stickers and landed on the year's buzzword lists: students used it for exam week and fitness tests, 打工人 for overwork, and netizens even put it in the mouth of a bullfrog that police 'detained' for croaking outside a gaokao exam hall. Commentators called it a white flag raised after a beating from reality, a surrender that is half self-mocking resistance. Spin-offs include '已老实，求下雨' and the Xiaohongshu relationship jibe '爱来爱去的，上两天班就老实了'.",
+    "category": "slang",
+    "date_added": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://baike.baidu.com/item/%E5%B7%B2%E8%80%81%E5%AE%9E%E6%B1%82%E6%94%BE%E8%BF%87/64547946",
+        "note": "百度百科「已老实求放过」词条：释义、“XX就老实了”演变、2024年流行",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20240706A07UE000",
+        "note": "知著网/腾讯新闻 2024-07-06《“已老实，求放过”：以妥协之名，让静默生花》：准时宝来源说、牛蛙例、大学生与打工人用法",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "zhi-sang-ma-huai",
+    "hanzi": "指桑骂槐",
+    "pinyin": "zhǐ sāng mà huái",
+    "literal": "point at (指) the mulberry (桑), curse (骂) the locust tree (槐)",
+    "meaning": "To scold one person while really aiming at another; to make pointed remarks by innuendo instead of naming your target. The classic word for a subtweet or a pointed 'I'm not talking about anyone in particular' post.",
+    "meaning_zh": "指着桑树骂槐树。比喻表面上骂这个人，实际上是在骂那个人；不直接点名，借题发挥、旁敲侧击地数落别人。",
+    "example": "你有话直说，不要指桑骂槐。",
+    "example_pinyin": "Nǐ yǒu huà zhí shuō, bú yào zhǐ sāng mà huái.",
+    "example_translation": "If you've got something to say, say it straight. Don't have a go at me by talking about someone else.",
+    "context": "A classic chengyu, listed as the 26th of the Thirty-Six Stratagems (三十六计): rebuke a stand-in so the real target gets the message without a direct confrontation. The textbook illustration is domestic: a mother-in-law who criticises a friend's daughter-in-law in front of her own, meaning her own. It is still the everyday comeback when someone feels obliquely got at: '有话直说，别指桑骂槐'. That makes it a natural fit for online comment culture, where a vague post 'about nobody in particular' is read as a dig at someone, and for deck words like 阴阳怪气 (snide, sarcastic tone) and 蛐蛐 (talking about someone behind their back).",
+    "category": "chengyu",
+    "date_added": "2026-12-14",
+    "sources": [
+      {
+        "url": "https://www.chinesetolearn.com/?p=2142",
+        "note": "Chinese To Learn: 指桑骂槐 explainer (literal meaning, 26th of the Thirty-Six Stratagems, example '你有话直说，不要指桑骂槐')",
+        "lang": "en"
+      }
+    ]
   }
 ]
