@@ -11883,5 +11883,93 @@
         "lang": "en"
       }
     ]
+  },
+  {
+    "id": "ai-xu-xie",
+    "hanzi": "AI续写",
+    "pinyin": "AI xùxiě",
+    "literal": "AI + 续 continue + 写 write",
+    "meaning": "Fan-made AI 'sequels' to classic TV shows: new episodes generated with AI that bring back the original characters, faces and voices. In December 2026 an AI continuation of the 1993 sitcom 《我爱我家》 went viral and set off a copyright row. The media label for the genre is 情怀续写 ('nostalgia sequels').",
+    "meaning_zh": "用AI给经典老剧“续集”：网友借助AI生成新剧集，让原班角色的形象和声音“回归”。2026年12月，AI续写的《我爱我家》在B站走红，随即引发侵权争议。媒体把这类作品称为“情怀续写”。",
+    "example": "AI续写的《我爱我家》看着挺亲切，可没授权就发，迟早要被下架。",
+    "example_pinyin": "AI xùxiě de 《Wǒ Ài Wǒ Jiā》 kànzhe tǐng qīnqiè, kě méi shòuquán jiù fā, chízǎo yào bèi xiàjià.",
+    "example_translation": "The AI sequel to 'I Love My Family' feels lovely and familiar, but posting it without permission means it'll get taken down sooner or later.",
+    "context": "Of the moment, December 2026. Bilibili uploader 吐嚎影院 posted AI-made 'episodes 121 and 122' of 《我爱我家》, the much-loved 1993 Beijing sitcom, imagined as if filmed in 2026 and labelled 含AI生成内容. By 7 December it had passed 1.45 million views, with 29,000 likes. Fans (家迷) asked for more in the comments, while others complained that the AI dialogue lacked the wit of the original writer 梁左, and danmaku warned '侵权了吧' (surely that's infringement). It wasn't the first: an AI 《爱情公寓》 wedding episode by Nero_闪灵 drew 15.4 million views and praise from the original director 韦正. Lawyers pointed out that labelling a video as AI doesn't make it legal, since the show's copyright and the actors' likeness and voice rights still apply. On 15 December '被要求即刻下架' (ordered to be taken down at once) topped Baidu's hot search. Worth knowing as the moment AI fan fiction moved from text to full video of real actors, and the rights fight that came with it.",
+    "category": "news",
+    "date_added": "2026-12-15",
+    "sources": [
+      {
+        "url": "https://m.gmw.cn/2026-12/09/content_39145408.htm",
+        "note": "光明网（转北京晚报）2026-12-09：AI续写《我爱我家》视频走红，播放量、“情怀续写”、律师意见",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.bjd.com.cn/2026/12/08/12058865.shtml",
+        "note": "北京日报客户端 2026-12-08：AI续写《我爱我家》短视频走红，经典老剧“情怀续写”成影视二创新赛道",
+        "lang": "zh"
+      },
+      {
+        "url": "https://top.baidu.com/board?tab=realtime",
+        "note": "百度热搜 2026-12-15：“AI《我爱我家》续集被要求即刻下架”",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "wo-de-dao-dun",
+    "hanzi": "我的刀盾",
+    "pinyin": "wǒ de dāo dùn",
+    "literal": "我的 my + 刀 sword + 盾 shield",
+    "meaning": "A baffled reaction, roughly 'what on earth?', said when something makes no sense. It is a 空耳 (misheard-lyric) rendering of the English 'What the dog doin'?' and has nothing to do with swords or shields.",
+    "meaning_zh": "表示莫名其妙、看不懂的反应，相当于“这是在干嘛？”。它是英文 “What the dog doin'?” 的空耳，和刀、盾本身毫无关系。",
+    "example": "他凌晨三点在群里发了一张土豆的照片，我的刀盾？",
+    "example_pinyin": "Tā língchén sān diǎn zài qún lǐ fāle yì zhāng tǔdòu de zhàopiàn, wǒ de dāo dùn?",
+    "example_translation": "He posted a photo of a potato in the group chat at 3 a.m. What the dog doin'?",
+    "context": "A classic 空耳 (kōng'ěr, 'hearing it as Chinese') meme: the English 'What the dog doin'?' sounds to Chinese ears like 我的刀盾, 'my sword and shield'. The nonsense phrase stuck as a reaction to anything baffling, and SmartShanghai's August 2026 guide lists it among the slang terms to know in 2026. It belongs to the same family as other sound-alike borrowings, where the joke lies in a perfectly grammatical Chinese phrase that means nothing in context.",
+    "category": "slang",
+    "date_added": "2026-12-15",
+    "sources": [
+      {
+        "url": "https://www.smartshanghai.com/articles/shanghai-life/20-chinese-internet-slang-terms-you-need-to-know-in-2026",
+        "note": "SmartShanghai, '22 Chinese Internet Slang Terms You Need to Know in 2026' (2026-08-26): 我的刀盾 as a 空耳 of 'What the dog doin'?', a reaction to something baffling",
+        "lang": "en"
+      }
+    ]
+  },
+  {
+    "id": "jiu-zhan-que-chao",
+    "hanzi": "鸠占鹊巢",
+    "pinyin": "jiū zhàn què cháo",
+    "literal": "鸠 dove + 占 occupy + 鹊 magpie + 巢 nest",
+    "meaning": "The dove takes over the magpie's nest: someone moves into a place or position someone else built up and acts as if it's theirs, or enjoys the fruits of another's work. Disapproving. Online it covers squatting relatives, in-laws who take over the home and colleagues who take credit, and headline writers love using it literally whenever a bird nests somewhere odd.",
+    "meaning_zh": "斑鸠不会筑巢，占了喜鹊的窝。比喻强占别人的住处、位置或成果，坐享其成，带贬义。网上常用来吐槽赖着不走的亲戚、反客为主的人，或抢功的同事；遇到鸟在奇怪的地方筑巢，新闻标题也爱照字面用它。",
+    "example": "表哥说来借住一周，结果住了半年还把主卧占了，真是鸠占鹊巢。",
+    "example_pinyin": "Biǎogē shuō lái jièzhù yì zhōu, jiéguǒ zhùle bàn nián hái bǎ zhǔwò zhàn le, zhēn shì jiū zhàn què cháo.",
+    "example_translation": "My cousin said he'd stay for a week, then stayed six months and took the master bedroom. Talk about the dove taking the magpie's nest.",
+    "context": "From the 《诗经·召南·鹊巢》 ode, whose stanzas open 维鹊有巢，维鸠居之: 'the magpie has a nest, the dove dwells in it'. In the original, Zdic notes, it describes a bride coming to live in her husband's home. Only later did it come to mean seizing someone else's house, land or spouse, and today mostly enjoying what someone else built (variants 鹊巢鸠占, 鸠居鹊巢). It is still a stock phrase in comment sections and headlines. A light-hearted November 2026 case: on 26 November a turtle dove (斑鸠) built a nest in a pair of jeans drying on a girls' dorm balcony in Danyang, Jiangsu, and 光明网 ran the story as 女生宿舍上演'鸠占鹊巢'. When a phrase reads both literally and figuratively like that, netizens reach for it.",
+    "category": "chengyu",
+    "date_added": "2026-12-15",
+    "sources": [
+      {
+        "url": "https://www.zdic.net/hans/鵲巢鳩占",
+        "note": "汉典：鹊巢鸠占——古义喻女子出嫁住在夫家，后喻强占别人的房屋、土地、妻室等",
+        "lang": "zh"
+      },
+      {
+        "url": "https://ctext.org/book-of-poetry/odes-of-shao-and-the-south/ens",
+        "note": "Chinese Text Project: 《诗经·召南·鹊巢》 '维鹊有巢，维鸠居之' with Legge translation",
+        "lang": "en"
+      },
+      {
+        "url": "https://chengyu.wanjuanguoxue.com/chengyu/1a5ce6f7e8.html",
+        "note": "万卷国学成语词典：鸠占鹊巢释义（比喻坐享其成，贬义）及异体",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.gmw.cn/2026-11/28/content_1304590043.htm",
+        "note": "光明网 2026-11-28：江苏丹阳女生宿舍上演“鸠占鹊巢”，斑鸠在晾晒的牛仔裤上筑巢",
+        "lang": "zh"
+      }
+    ]
   }
 ]
