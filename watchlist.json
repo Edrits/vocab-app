@@ -1,13 +1,5 @@
 [
   {
-    "hanzi": "排面",
-    "reason": "unverified",
-    "first_seen": "2026-11-18",
-    "last_seen": "2026-11-18",
-    "sightings": 1,
-    "note": "Face/prestige, showy treatment ('有排面', '排面拉满', '给足排面'). Baidu hot search 2026-11-18 '中国排面成新晋落地签' (Thai travellers joking during APEC Shenzhen). Established slang missing from deck, but searches found no source defining it or giving an origin — find one (dictionary entry, explainer) before adding."
-  },
-  {
     "hanzi": "CJ生活",
     "reason": "niche",
     "first_seen": "2026-11-19",
@@ -336,14 +328,6 @@
     "note": "To diss or cut someone down with a sharp, snide comeback (嘴 as a verb; Douban 2020 thread glosses 嘴一下 as diss/吐槽, and notes 嘴人 = 骂人 in Taiwan). Spread in July 2026 via the Weibo hot search '不会嘴人去于正评论区找灵感' (于正's comment section as a 'library of comebacks'). On 2026-12-14 the Sina articles about it had been deleted and Jikipedia (jikipedia.com/definition/914296196) returned a 503. Find a live explainer before adding."
   },
   {
-    "hanzi": "丈育",
-    "reason": "unverified",
-    "first_seen": "2026-12-14",
-    "last_seen": "2026-12-14",
-    "sightings": 1,
-    "note": "Visual twist on 文盲 ('illiterate'), a teasing label for blunt or inarticulate speakers; Digitaling 2026-12-01 November hot-words piece (digitaling.com/articles/1632203.html) uses it for 《后会友期》 guests (文青 vs 丈育). Moegirl's 文盲 entry reportedly gives streamer origin stories (SCBOYS 黄旭东/孙一峰 misreading 文盲 danmaku as 丈育, or 德云色's 文育色 → 丈育色), but the page wouldn't load on 2026-12-14. Established term worth adding once an origin source opens."
-  },
-  {
     "hanzi": "前途一片红果",
     "reason": "unverified",
     "first_seen": "2026-12-15",
@@ -374,5 +358,13 @@
     "last_seen": "2026-12-15",
     "sightings": 1,
     "note": "SmartShanghai 2026-08 slang guide: a jokey admission that someone is far better at something, said to come from a Resident Evil meme format. A 2026-12-15 search found no Chinese explainer or origin."
+  },
+  {
+    "hanzi": "严肃XX",
+    "reason": "unverified",
+    "first_seen": "2026-12-16",
+    "last_seen": "2026-12-16",
+    "sightings": 1,
+    "note": "《语言文字周报》2026 top-ten 网络流行语 (Sina/解放日报 2026-12-10, finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrwsp5476717.shtml): from a netizen's eating video summed up po-faced as '已严肃品鉴，不烧心', spawning 严肃学习/严肃出片 — mock-solemn 严肃 for trivial daily things. 2026-12-16 search found no second source for 严肃品鉴; find one before adding."
   }
 ]

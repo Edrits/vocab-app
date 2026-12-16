@@ -11971,5 +11971,93 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "xingfuzhe-tuirang",
+    "hanzi": "幸福者退让",
+    "pinyin": "xìngfúzhě tuìràng",
+    "literal": "幸福者 the happy one + 退让 steps back, yields",
+    "meaning": "'The happy one backs down': the internet 'principle' that if your life is good and people are waiting for you at home, you should walk away from a stranger's provocation rather than get drawn in, because a fight costs you time, emotion and possibly your safety, whoever 'wins'. Also stretched to mean keeping your good fortune low-key, e.g. not flaunting it on social media. Widely quoted and widely argued over.",
+    "meaning_zh": "网络流行的“处世原则”：生活幸福、家里有人等你的人，遇到外界挑衅时应当避让，不与对方纠缠，因为一旦卷入冲突，无论输赢都要付出情绪、时间乃至安全和法律上的代价。也被引申为把幸福“藏一藏”，比如少在朋友圈晒。支持者视为处世智慧，批评者认为以偏概全、近乎“受害者有罪论”。",
+    "example": "有人在地铁上故意撞我，我想了想，幸福者退让，换了个车厢。",
+    "example_pinyin": "Yǒu rén zài dìtiě shang gùyì zhuàng wǒ, wǒ xiǎng le xiǎng, xìngfúzhě tuìràng, huàn le ge chēxiāng.",
+    "example_translation": "Someone barged into me on purpose on the Tube. I thought about it — the happy one backs down — and moved to another carriage.",
+    "context": "Spread through short videos as a bit of 'internet philosophy' (the 《语言文字周报》 list stresses it isn't a mainstream psychological idea). It is often said to come from the law professor 罗翔 — 'someone at home is waiting for you to come back safe' — but a widely shared 2024 commentary reposted by China Digital Times notes nobody could find the original video. It resurfaces after random-violence incidents, and that commentary traces it to old sayings like 退一步海阔天空 and 君子不立于危墙之下. Critics call it cowardice dressed up as wisdom, or victim-blaming; defenders call it sensible boundary-keeping. In December 2026 it made 《语言文字周报》's top ten 网络流行语, and 光明网 (3 Dec 2026) reported young people applying it to WeChat Moments: posting holidays and food but never new flats, cars or luxury buys, so as not to sting friends who are struggling.",
+    "category": "social",
+    "date_added": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrwsp5476717.shtml",
+        "note": "新浪财经（转解放日报）：《语言文字周报》2026十大网络流行语，含“幸福者退让”释义与争议",
+        "lang": "zh"
+      },
+      {
+        "url": "https://chinadigitaltimes.net/chinese/?p=713428",
+        "note": "中国数字时代转载 魏英杰（冰川思享号）评论，2024-11-24：据说出自罗翔，作者未找到原视频",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.gmw.cn/2026-12/03/content_39137515.htm",
+        "note": "光明网 2026-12-03：年轻人发朋友圈晒快乐为何多了一层顾虑（幸福者退让原则用于晒朋友圈）",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "bu-chi-yali",
+    "hanzi": "不吃压力",
+    "pinyin": "bù chī yālì",
+    "literal": "不 not + 吃 eat, take in + 压力 pressure",
+    "meaning": "To refuse to 'swallow' pressure: staying unbothered when others try to stress, needle or embarrass you, and not soaking up other people's moods or worrying about things that haven't happened. Used admiringly of someone who shrugs off a jab or a tricky situation with ease, and as a self-care motto.",
+    "meaning_zh": "不把压力“吃”进去：面对压力、尴尬、刁难或争议时保持冷静，轻松化解或回击；也指不把别人的情绪、未知的焦虑和未必会发生的事背到自己身上。常用来夸人心态松弛、不内耗。",
+    "example": "领导在群里阴阳怪气，她回了个“收到”就去吃饭了，真是不吃压力。",
+    "example_pinyin": "Lǐngdǎo zài qún lǐ yīnyáng-guàiqì, tā huí le ge “shōudào” jiù qù chīfàn le, zhēn shì bù chī yālì.",
+    "example_translation": "The boss was being snide in the group chat; she replied 'Noted' and went to lunch. She just doesn't take on pressure.",
+    "context": "Built on the pattern of 不吃这套 ('not buying it') and 不吃亏, with pressure imagined as food you can choose not to swallow. Beijing Daily's July 2026 column was already calling it a hot word, describing 吃压力 as rehearsing the worst outcome 'eight hundred times' or ending up more upset than the friend who vented to you, and framing 不吃压力 as giving your mind room to breathe rather than running away. Netizens crowned the folk trickster Afanti (阿凡提), who always outwits the landlord 巴依老爷, the 'first-generation person who doesn't take pressure' (初代不吃压力之人). It made 《语言文字周报》's 2026 top ten 网络流行语 (December 2026). A sibling of deck words 松弛感 and 内耗; some worry it can become an excuse for dodging real problems.",
+    "category": "slang",
+    "date_added": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrwsp5476717.shtml",
+        "note": "新浪财经（转解放日报）：《语言文字周报》2026十大网络流行语，“不吃压力”释义，阿凡提为“初代不吃压力之人”",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.bjd.com.cn/2026/07/30/11893678.shtml",
+        "note": "北京日报客户端 2026-07-30《重新养自己，从“不吃压力”开始》",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "zhangyu",
+    "hanzi": "丈育",
+    "pinyin": "zhàngyù",
+    "literal": "a misreading of 文盲 (illiterate): 文 looks like 丈, 盲 like 育",
+    "meaning": "Teasing stand-in for 文盲 ('illiterate'): someone who's hopeless with words, mangles idioms, or says things bluntly and clumsily. Mock-insulting rather than truly harsh, and often used as self-deprecation (我是丈育).",
+    "meaning_zh": "“文盲”的变形写法（字形相近），调侃没文化、用错词、表达很直白或词不达意的人；也常用来自嘲。",
+    "example": "他把“差强人意”理解成“很差”，真是丈育本育。",
+    "example_pinyin": "Tā bǎ “chāqiáng-rényì” lǐjiě chéng “hěn chà”, zhēn shì zhàngyù běn yù.",
+    "example_translation": "He thought 差强人意 meant 'really bad' — an absolute 丈育.",
+    "context": "The story usually told: during a game livestream a streamer misspoke, the danmaku filled with 文盲 ('illiterate!'), and another streamer, misreading the scrolling text, asked what 丈育 meant — so the misreading itself became the new word for illiterate. Explainers credit the Douyu duo SCBOYS (黄旭东 and 孙一峰), the StarCraft commentators. It is old esports-stream slang that never went fully mainstream, but it got a fresh airing in November 2026, when viewers of the Hunan TV reality show 《后会友期》 sorted its guests into 文青 (artsy, indirect talkers like 许飞) and 丈育 (blunt, inarticulate ones like 青稚) (Digitaling's November hot-words round-up). Cf. deck words 厉娜 and 画地为牢 from the same show.",
+    "category": "slang",
+    "date_added": "2026-12-16",
+    "sources": [
+      {
+        "url": "https://www.digitaling.com/articles/1632203.html",
+        "note": "数英网 2026-12-01 十一月热词盘点：《后会友期》嘉宾被分为文青和丈育（文盲的变形）",
+        "lang": "zh"
+      },
+      {
+        "url": "https://zhidao.baidu.com/question/1841120319685519140.html",
+        "note": "百度知道：丈育的意思是文盲，源自游戏直播弹幕被看错",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.wogif.com/geng/13959.html",
+        "note": "我想网 梗解释：丈育=文盲，斗鱼主播SCBOYS（黄旭东、孙一峰）直播造的梗",
+        "lang": "zh"
+      }
+    ]
   }
 ]
