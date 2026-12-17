@@ -12059,5 +12059,62 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "hou-shi",
+    "hanzi": "猴市",
+    "pinyin": "hóu shì",
+    "literal": "猴 monkey + 市 market (modelled on 牛市 bull market / 熊市 bear market)",
+    "meaning": "A 'monkey market': a choppy, directionless market that leaps up and down with no clear trend, neither bull nor bear. Said jokingly of stocks, gold or crypto when prices swing wildly and anyone chasing them gets jerked around 'like a monkey'.",
+    "meaning_zh": "“猴市”指既不是牛市也不是熊市、没有明确方向、像猴子一样上蹿下跳的震荡行情。股民常用来调侃股票、黄金等价格忽涨忽跌，追涨杀跌的人被耍得团团转。",
+    "example": "金价最近上蹿下跳，标准的猴市，别追高了。",
+    "example_pinyin": "Jīnjià zuìjìn shàng cuān xià tiào, biāozhǔn de hóu shì, bié zhuī gāo le.",
+    "example_translation": "Gold's been leaping all over the place lately — a textbook monkey market, so don't chase the highs.",
+    "context": "Investor slang that slots a third animal in beside 牛市 (bull) and 熊市 (bear): the monkey, which 上蹿下跳 — jumps up and scrambles down. It had a big 2026. In May, 新京报 wrote that gold's violent swings had the market jokingly calling it a 猴市. In July it became a pun: lab-monkey prices doubled, CRO stocks such as 昭衍新药 surged, and 虎嗅 noted that 猴市 now meant both the traditional 'trendless, up-and-down market' and the literal market for laboratory monkeys. By 17 December 2026 it was on Baidu hot search as '黄金价格上蹿下跳进入猴市', with spot gold more than 30% below its high for the year. Handy whenever a price chart looks like a monkey's been at it.",
+    "category": "slang",
+    "date_added": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://finance.eastmoney.com/a/202605133735835515.html",
+        "note": "东方财富转载新京报《黄金“猴市” 谁主沉浮？》(2026-05-13)：金价剧烈震荡，被市场戏称为“猴市”",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.huxiu.com/article/4875888.html",
+        "note": "虎嗅/妙投《科技牛变成医药猴？》(2026-07-16)：传统意义上“猴市”指行情上蹿下跳、无趋势；当下双关实验猴市场",
+        "lang": "zh"
+      },
+      {
+        "url": "https://top.baidu.com/board?tab=realtime",
+        "note": "百度热搜 2026-12-17：“黄金价格上蹿下跳进入‘猴市’”",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "tun-token",
+    "hanzi": "囤Token",
+    "pinyin": "tún Token",
+    "literal": "囤 stockpile / hoard + Token (词元, the unit AI models are billed in)",
+    "meaning": "Stockpiling AI tokens: bulk-buying AI model credits, quota cards and memberships in a sale the way you'd stock up on loo roll. The 2026 Double 11 talking point, half genuine bargain-hunting, half mocked as hype.",
+    "meaning_zh": "“囤Token”指像囤日用品一样，趁促销大量购买AI大模型的词元额度、充值券或会员卡。是2026年双十一的热门话题，有人真囤，也有业内人士认为是噱头、没必要。",
+    "example": "双十一别人囤纸巾，我在囤Token。",
+    "example_pinyin": "Shuāng Shíyī biérén tún zhǐjīn, wǒ zài tún Token.",
+    "example_translation": "Everyone else stocks up on tissues for Double 11 — I'm stockpiling tokens.",
+    "context": "Of the moment, autumn 2026. Tmall opened a Token recharge centre on 3 September, and DeepSeek, Alibaba Cloud, Zhipu, Kimi and MiniMax all set up shop. On 20 October, the first day of the Double 11 sale, Token-category sales jumped 450% (Xinhua), and one livestream sold 100,000 AI monthly memberships in half an hour, roughly 2 trillion tokens (澎湃). People bragged that they had 囤 (hoarded) tokens, as they would household staples. Industry figures pushed back: 'stocking memberships is fine; stocking tokens is really unnecessary', and the livestream sales were 'possibly a gimmick'. Warnings followed about opaque pricing and dodgy resale 'relay sites'. It caps a year when 词元 (token) topped 《咬文嚼字》's buzzword list and compute became something ordinary people shop for. See also 烧Token and 词元.",
+    "category": "news",
+    "date_added": "2026-12-17",
+    "sources": [
+      {
+        "url": "https://m.gmw.cn/2026-11/02/content_1304581852.htm",
+        "note": "光明网转载新华社《今年“双十一”，可以“囤” Token 了》(2026-11-02)：天猫Token充值中心、开售首日成交环比增450%",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.gmw.cn/2026-11/05/content_1304583053.htm",
+        "note": "光明网转载澎湃新闻(2026-11-05)：直播间半小时卖出10万份AI月卡；业内称“囤Token很没必要”",
+        "lang": "zh"
+      }
+    ]
   }
 ]
