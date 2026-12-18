@@ -12116,5 +12116,78 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "shuma-chidai-zheng",
+    "hanzi": "数码痴呆症",
+    "pinyin": "shùmǎ chīdāi zhèng",
+    "literal": "digital + dementia + illness",
+    "meaning": "'Digital dementia': forgetfulness, losing your train of thought and poor focus blamed on hours of phone and screen use — the brain 'going lazy' from leaning on devices, not real dementia. Also called 手机痴呆症. Used half-seriously as a self-diagnosis when you forget what you came into the room for.",
+    "meaning_zh": "指长期过度依赖手机等数码产品，导致记忆力下降、说话忘词、注意力不集中等现象，是大脑“变懒”，并非真正的痴呆。也叫“手机痴呆症”。网友常拿来自嘲：刚看完就忘，话到嘴边说不出来。",
+    "example": "刷了一天短视频，老板刚交代的事转头就忘，我怕是得了数码痴呆症。",
+    "example_pinyin": "Shuā le yī tiān duǎn shìpín, lǎobǎn gāng jiāodài de shì zhuǎntóu jiù wàng, wǒ pà shì dé le shùmǎ chīdāi zhèng.",
+    "example_translation": "I've been scrolling short videos all day and forgot what the boss told me the second I turned round — I think I've got digital dementia.",
+    "context": "The idea is older — the article credits German neuroscientist Manfred Spitzer's 2012 book with popularising it, after Korean clinical observations around 2007 — but it hit Chinese feeds in November 2026. Fuzhou media reported a 25-year-old online-sales worker, on her phone 10+ hours a day for work, short videos and dramas, who after about six months was forgetting her boss's instructions moments later, losing words mid-sentence and even which floor she lived on; doctors called it 数码痴呆症 (Guangming Online repost, 4 Nov 2026). What's on Weibo's 8 Nov China Trend Watch led with why Chinese netizens were talking about 'digital dementia'. It sits beside 2026's other brain-worry vocabulary — deck words 前额叶受损 and 富养前额叶.",
+    "category": "slang",
+    "date_added": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://m.gmw.cn/2026-11/04/content_1304582798.htm",
+        "note": "光明网 2026-11-04：25岁女子日均用手机超10小时，医生判断其患上“数码痴呆症”",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.whatsonweibo.com/china-trend-watch-digital-dementia-and-why-everyone-says-li-na/",
+        "note": "What's on Weibo, China Trend Watch 2026-11-08: why Chinese netizens are talking about 'digital dementia'",
+        "lang": "en"
+      }
+    ]
+  },
+  {
+    "id": "ying-xue",
+    "hanzi": "赢学",
+    "pinyin": "yíngxué",
+    "literal": "win + -ology ('winning studies')",
+    "meaning": "Loaded, mocking label for a style of online argument (and the 'theories' behind it) where the only goal is to declare that you or your side has won — every fact gets read as proof of victory, and opponents are dismissed rather than answered. Used sneeringly about nationalist 'we're winning' narratives, but also about anyone whose debating logic is 'I win because I win'.",
+    "meaning_zh": "带讽刺意味的网络政治用语，指只求“赢”的网络论辩方式及其衍生的各种“学说”：任何事实都能解读成己方胜利，对对手只贬不辩，逻辑是“因为我赢，所以我赢”。常被用来嘲讽键政圈的“赢麻了”式叙事，有贬义。",
+    "example": "他什么新闻都能解读成对方要完了，典型的赢学。",
+    "example_pinyin": "Tā shénme xīnwén dōu néng jiědú chéng duìfāng yào wán le, diǎnxíng de yíngxué.",
+    "example_translation": "He can spin any news story into proof the other side is finished — textbook 'winning studies'.",
+    "context": "Grew out of 键政 (keyboard-politics) fights: critics sarcastically chanted 赢赢赢 / 赢麻了 (deck word) to say China was 'winning on the surface, losing underneath'; the other camp turned it round, and 赢学 became the label for the whole winning-obsessed genre, spinning off 'branches' such as 日耳曼学. A Huxiu repost (March 2025, from 新潮沉思录) says it spread further after Trump's November 2024 win. The Paper (May 2025) tied it to the internet's 'eight-character mantra' 典孝急乐批麻蚌赢 — one-character put-downs (deck has 典, 孝) ending in 赢, a circular 'because I win, I win' posture it likened to Ah Q's 精神胜利法. Who's mocking whom depends on the speaker, so treat it as a charged word.",
+    "category": "social",
+    "date_added": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://m.thepaper.cn/newsDetail_forward_30773412",
+        "note": "澎湃新闻·思想市场 2025-05-14 孔德罡：“典孝急乐批麻蚌赢”：互联网“八字真言”与当代赛博赢学",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.huxiu.com/article/4108703.html",
+        "note": "虎嗅 2025-03-12（转自新潮沉思录）：“赢学”世界才刚刚开始",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "bai-gei",
+    "hanzi": "白给",
+    "pinyin": "báigěi",
+    "literal": "for nothing + give ('give away for free')",
+    "meaning": "Gaming slang for throwing your life away without contributing — walking into the enemy and handing them a free kill. Now used off-screen for blowing something you should have won through your own slip (an exam, a match), or for something so easy it was practically handed to you.",
+    "meaning_zh": "原为游戏用语，指没为团队做出贡献就白白送死，甚至给对手送去好处。引申为因自己失误或意外，结果没达到预期（考试、比赛等）；也可指某样东西本来唾手可得，如“这道题是白给的”。",
+    "example": "最后一题明明会做，看错题目了，直接白给。",
+    "example_pinyin": "Zuìhòu yī tí míngmíng huì zuò, kàn cuò tímù le, zhíjiē báigěi.",
+    "example_translation": "I knew how to do the last question, but I misread it — just threw it away.",
+    "context": "Moegirl ties its spread to the economy system in CS:GO: you buy your own weapons and gear, and when you die they drop for the enemy to pick up — so a pointless death literally 'gives it away'. Its frequent use on CS:GO streamer 茄子's broadcasts, copied by fans, made it widely known, though it was already in use before. From there it spread to esports chat in general and everyday talk about exams and contests ('居然拿了第二，白给了'). Close cousin of deck word 老六, less well known to learners than the big gaming loanwords.",
+    "category": "slang",
+    "date_added": "2026-12-18",
+    "sources": [
+      {
+        "url": "https://zh.moegirl.org.cn/%E7%99%BD%E7%BB%99",
+        "note": "萌娘百科「白给」条目：游戏本义、CS:GO经济系统出处、主播茄子带火及引申义",
+        "lang": "zh"
+      }
+    ]
   }
 ]

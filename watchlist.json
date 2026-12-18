@@ -1,13 +1,5 @@
 [
   {
-    "hanzi": "AI梦男",
-    "reason": "unverified",
-    "first_seen": "2026-11-20",
-    "last_seen": "2026-11-20",
-    "sightings": 1,
-    "note": "36氪 (June 2026) coinage for managers obsessed with 'AI赋能' who inflict it on staff; 2026-11-20 search found no independent use (results only for 梦男 fandom term)."
-  },
-  {
     "hanzi": "冤种三件套",
     "reason": "unverified",
     "first_seen": "2026-11-21",
@@ -366,5 +358,29 @@
     "last_seen": "2026-12-17",
     "sightings": 1,
     "note": "Baidu hot search 2026-12-17 '小学生把“我重生了”写进作文': primary pupils opening essays with reincarnation web-novel (重生文) phrasing. No page opened; check whether '我重生了' is used as a general joking catchphrase (e.g. after a setback) with a real explainer."
+  },
+  {
+    "hanzi": "国男",
+    "reason": "unverified",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "sightings": 1,
+    "note": "Loaded, derogatory label for Chinese men used in gender-war arguments (jyutdictionary/Wiktionary 國男: 'derogatory, Mainland'); reportedly also dodged as homophone 郭楠. 2026-12-18 found only bare dictionary glosses, no explainer on origin, who uses it or the 郭楠 variant."
+  },
+  {
+    "hanzi": "开团",
+    "reason": "unverified",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "sightings": 1,
+    "note": "Gaming 'start a teamfight / open a raid party' (萌娘百科 团 entry, DNF), apparently extended to ganging up or kicking off a row ('你开什么团'). 2026-12-18 found no source for the extended sense."
+  },
+  {
+    "hanzi": "下饭",
+    "reason": "unverified",
+    "first_seen": "2026-12-18",
+    "last_seen": "2026-12-18",
+    "sightings": 1,
+    "note": "Game-stream slang: 下饭操作 = a play so bad (or so entertaining) it's something to watch over dinner. 2026-12-18 searches found only the basic 'watch while eating' sense, no explainer for 下饭操作."
   }
 ]
