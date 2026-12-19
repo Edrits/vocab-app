@@ -12189,5 +12189,57 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "yuan-zhong-san-jian-tao",
+    "hanzi": "冤种三件套",
+    "pinyin": "yuānzhǒng sān jiàn tào",
+    "literal": "sucker + three-piece set",
+    "meaning": "The 'sucker's trio' of tourist-spot souvenirs that every Chinese scenic area now sells and nobody wants: city-limited hand cream, a city fridge magnet and a landmark-shaped 'cultural' ice lolly. Calling them 冤种 says only a mug pays for something generic, overpriced and the same everywhere.",
+    "meaning_zh": "指各地景区千篇一律的三大“门面文创”：城市限定护手霜、城市冰箱贴和地标文创雪糕。用“冤种”形容买它们的人当了冤大头——价格偏贵、各地雷同、毫无地方特色。",
+    "example": "这次出去玩我一件纪念品都没买，冤种三件套谁买谁后悔。",
+    "example_pinyin": "Zhè cì chūqù wán wǒ yí jiàn jìniànpǐn dōu méi mǎi, yuānzhǒng sān jiàn tào shéi mǎi shéi hòuhuǐ.",
+    "example_translation": "I didn't buy a single souvenir on this trip — whoever buys the sucker's trio regrets it.",
+    "context": "Built on deck word 大冤种 and the stock 'X三件套' (a set of three must-haves) pattern. It took hold around the 2026 National Day Golden Week, when commentary noted that the three souvenirs once treated as every scenic spot's showpiece were going unsold: Yangtse Evening News (6 October) reported young tourists turning away from them, and a piece on Huxiu (13 October) said the trio was moving 'from must-buy list to just-browsing backdrop', with roughly six in ten finding them too pricey and many calling them all the same. Use it for any trio of generic tourist-trap buys.",
+    "category": "slang",
+    "date_added": "2026-12-19",
+    "sources": [
+      {
+        "url": "https://www.yzwb.net/news/wy/202610/t20261006_400031.html",
+        "note": "扬子晚报·紫牛新闻 2026-10-06：年轻人拒绝景区“冤种三件套”（城市限定护手霜、冰箱贴、地标文创雪糕）",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.huxiu.com/article/4897115.html?type=text",
+        "note": "虎嗅 2026-10-13《景区“冤种三件套”卖不动了：六成嫌贵，五嫌雷同》（原载公众号听风译码）",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "li-shi-de-la-ji-shi-jian",
+    "hanzi": "历史的垃圾时间",
+    "pinyin": "lìshǐ de lājī shíjiān",
+    "literal": "history's + garbage time (sport: the dead minutes once the result is settled)",
+    "meaning": "A loaded, pessimistic phrase for living through an era whose outcome is already decided — when the system is in decline and individual effort no longer changes anything, so you just try to get through it. Online it is a thinly veiled way of suggesting the current order is past saving without naming it; state media denounce it as a pseudo-academic idea that spreads anxiety.",
+    "meaning_zh": "源自体育术语“垃圾时间”（比分已定、结果无法改变的最后阶段），指大势已去、无论怎样努力都只是徒劳的历史时期。网上常被用来含蓄地暗示当下社会走下坡路、个人奋斗没有回报，并讨论普通人该如何“熬过”这段时间；带有强烈政治色彩，官媒批评其为伪学术概念、制造焦虑。",
+    "example": "有人说我们正处在历史的垃圾时间，能做的就是保重身体，熬过去。",
+    "example_pinyin": "Yǒu rén shuō wǒmen zhèng chǔ zài lìshǐ de lājī shíjiān, néng zuò de jiù shì bǎozhòng shēntǐ, áo guòqù.",
+    "example_translation": "Some say we're living in history's garbage time — all you can do is look after your health and wait it out.",
+    "context": "Writer 胡文辉 coined it in a September 2023 WeChat essay, using the Soviet Union from 1979 to 1991 (and the late Ming) as examples of eras whose end was already decided; his advice was to treat it as a 'long cultural holiday'. Finance commentator 智本社 picked it up later in 2023. It went viral in July 2024 amid gloomy economic news, and was linked online to a young Shanghai banker's suspected suicide, the stock and property slumps. Beijing Daily (11 July 2024) dismissed '垃圾时间论' as pseudo-academic anxiety-mongering, and Global Times columnist 王文 called it more dangerous than 躺平. Netizens use it as a coded verdict on the times, pairing it with 躺平 and talk of 'outlasting' those in charge. More fatalistic than 润 and bleaker than 躺平. Loaded and politically sensitive: recognise it, use with care.",
+    "category": "slang",
+    "date_added": "2026-12-19",
+    "sources": [
+      {
+        "url": "https://chinadigitaltimes.net/space/历史的垃圾时间",
+        "note": "中国数字时代·草泥马语录「历史的垃圾时间」：含义、来源、2024年7月流行及北京日报等官媒批驳",
+        "lang": "zh"
+      },
+      {
+        "url": "https://globalvoices.org/2024/07/19/chinese-social-media-users-call-this-age-the-garbage-time-of-history/",
+        "note": "Global Voices 2024-07-19: Chinese social media users call this age 'the garbage time of history' — Hu Wenhui's 2023 coinage, July 2024 virality, Wang Wen rebuttal",
+        "lang": "en"
+      }
+    ]
   }
 ]

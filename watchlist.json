@@ -1,13 +1,5 @@
 [
   {
-    "hanzi": "冤种三件套",
-    "reason": "unverified",
-    "first_seen": "2026-11-21",
-    "last_seen": "2026-11-21",
-    "sightings": 1,
-    "note": "Scenic-spot 'sucker's trio' of souvenirs nobody wants: 城市限定护手霜, 城市冰箱贴, 文创雪糕 (search summary of 2026 National Day coverage; What's on Weibo 2026-11-08 phrase of the week on '3 souvenirs sold everywhere'). 2026-11-21 searches found no page using the exact phrase; 澎湃 2026-03-12 piece covers generic Yiwu-made souvenirs without the label. Builds on deck word 大冤种."
-  },
-  {
     "hanzi": "祖国人",
     "reason": "niche",
     "first_seen": "2026-11-22",
@@ -331,9 +323,9 @@
     "hanzi": "雷霆XX",
     "reason": "unverified",
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "sightings": 1,
-    "note": "SmartShanghai 2026-08 slang guide: a prefix that makes a word epic or exaggerated, from the meme phrase 雷霆嘎巴. Origin of 雷霆嘎巴 not confirmed 2026-12-15; find a Chinese explainer first."
+    "last_seen": "2026-12-19",
+    "sightings": 2,
+    "note": "SmartShanghai 2026-08 slang guide: a prefix that makes a word epic or exaggerated, from the meme phrase 雷霆嘎巴. Origin of 雷霆嘎巴 not confirmed 2026-12-15; find a Chinese explainer first. | 2026-12-19: 2026-12-19: search found a 虎嗅 2020 piece (m.huxiu.com/article/364428.html, from 公众号蹦迪班长) tracing 雷霆嘎巴 to game IDs in 王者荣耀/荒野乱斗, glossing 雷霆=swift, 嘎巴=Dongbei 'crisp/decisive', but the page returned 502 so it could not be opened."
   },
   {
     "hanzi": "此人的XX在我之上",
@@ -382,5 +374,21 @@
     "last_seen": "2026-12-18",
     "sightings": 1,
     "note": "Game-stream slang: 下饭操作 = a play so bad (or so entertaining) it's something to watch over dinner. 2026-12-18 searches found only the basic 'watch while eating' sense, no explainer for 下饭操作."
+  },
+  {
+    "hanzi": "这XX有力气",
+    "reason": "unverified",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "sightings": 1,
+    "note": "Bilibili 梗百科 explainer (BV12fqwB3EF1) glosses it as 带劲 ('this X has real punch'); carried by viral 这舞有力气 clips of workers/electricians dancing. 2026-12-19 only saw the explainer's snippet; check origin and whether X is productive beyond dance."
+  },
+  {
+    "hanzi": "岁月悠悠，易烊千玺",
+    "reason": "too-new",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "sightings": 1,
+    "note": "Digitaling November 2026 hot words (digitaling.com/articles/1632203.html): an auntie captioned seaside photos with a lyrical half-line then the star's name; comment-section chains and brand riffs followed. Template for bathos captions; add if it outlives November."
   }
 ]
