@@ -1,13 +1,5 @@
 [
   {
-    "hanzi": "祖国人",
-    "reason": "niche",
-    "first_seen": "2026-11-22",
-    "last_seen": "2026-11-23",
-    "sightings": 2,
-    "note": "Chinese name for Homelander (The Boys); memecub 新晋热梗 2026-11-18. Currently memes (milk-drinking, AI pics of him touring China, puffing-cheek reaction face) rather than a word with a portable sense; add only if it becomes a label for a type of person. | 2026-11-23: Re-sighted 2026-11-23: memecub 新晋热梗 (appeared 5 days ago). Still memes about Homelander, not a portable label."
-  },
-  {
     "hanzi": "牢大",
     "reason": "unverified",
     "first_seen": "2026-11-23",
@@ -336,14 +328,6 @@
     "note": "SmartShanghai 2026-08 slang guide: a jokey admission that someone is far better at something, said to come from a Resident Evil meme format. A 2026-12-15 search found no Chinese explainer or origin."
   },
   {
-    "hanzi": "严肃XX",
-    "reason": "unverified",
-    "first_seen": "2026-12-16",
-    "last_seen": "2026-12-16",
-    "sightings": 1,
-    "note": "《语言文字周报》2026 top-ten 网络流行语 (Sina/解放日报 2026-12-10, finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrwsp5476717.shtml): from a netizen's eating video summed up po-faced as '已严肃品鉴，不烧心', spawning 严肃学习/严肃出片 — mock-solemn 严肃 for trivial daily things. 2026-12-16 search found no second source for 严肃品鉴; find one before adding."
-  },
-  {
     "hanzi": "我重生了",
     "reason": "unverified",
     "first_seen": "2026-12-17",
@@ -363,9 +347,9 @@
     "hanzi": "开团",
     "reason": "unverified",
     "first_seen": "2026-12-18",
-    "last_seen": "2026-12-18",
-    "sightings": 1,
-    "note": "Gaming 'start a teamfight / open a raid party' (萌娘百科 团 entry, DNF), apparently extended to ganging up or kicking off a row ('你开什么团'). 2026-12-18 found no source for the extended sense."
+    "last_seen": "2026-12-20",
+    "sightings": 2,
+    "note": "Gaming 'start a teamfight / open a raid party' (萌娘百科 团 entry, DNF), apparently extended to ganging up or kicking off a row ('你开什么团'). 2026-12-18 found no source for the extended sense. | 2026-12-20: 2026-12-20: 36氪 (2026-12-17) renders xQc's 'SWARM IT!' as '开团！' — launching a swarm of AI agents, a new extended sense alongside the gaming 'start the teamfight'. Still no source for the 'ganging up / kicking off a row' sense."
   },
   {
     "hanzi": "下饭",
@@ -390,5 +374,29 @@
     "last_seen": "2026-12-19",
     "sightings": 1,
     "note": "Digitaling November 2026 hot words (digitaling.com/articles/1632203.html): an auntie captioned seaside photos with a lyrical half-line then the star's name; comment-section chains and brand riffs followed. Template for bathos captions; add if it outlives November."
+  },
+  {
+    "hanzi": "奴役式编程",
+    "reason": "too-new",
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "sightings": 1,
+    "note": "AKA xQc式编程 / 蓄奴式编程 / Slave Coding: streamer xQc (no coding knowledge) yelling at dozens of AI agents to build a Roblox game, from 2026-12-08, 'SWARM IT!（开团！）' (36氪/酷玩实验室 2026-12-17, eu.36kr.com/zh/p/4115509244724992; Bilibili 梗指南 2026-12-16; 17173). Tied to one streamer so far; add if 奴役式编程 becomes a general label for bossing AI agents around (cf. deck 氛围编程)."
+  },
+  {
+    "hanzi": "如绷似串",
+    "reason": "unverified",
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "sightings": 1,
+    "note": "《新周刊》2026年度关键词 (ifeng 2026-12-16, news.ifeng.com/c/8ytbu4Iamgj) under 绷: keeping a straight face while secretly enjoying the drama — blend of deck words 绷住 and 串子. No explainer or independent use found 2026-12-20."
+  },
+  {
+    "hanzi": "谷学",
+    "reason": "niche",
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-20",
+    "sightings": 1,
+    "note": "'Gu-ology': tongue-in-cheek label for the online dissection of everything Eileen Gu says/posts, amid backlash linked to the Liang Jiecai case (What's on Weibo 2026-12-19). Tied to one person; add only if X学 for obsessive scrutiny of a celebrity becomes a recognised pattern."
   }
 ]

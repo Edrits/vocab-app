@@ -12241,5 +12241,57 @@
         "lang": "en"
       }
     ]
+  },
+  {
+    "id": "yansu-xx",
+    "hanzi": "严肃XX",
+    "pinyin": "yánsù XX",
+    "literal": "严肃 serious, solemn + XX any everyday verb (学习 study, 品鉴 appraise, 观看 watch, 出片 get a good photo)",
+    "meaning": "A mock-solemn template: bolt the formal word 严肃 'seriously' onto something trivial — eating, scrolling, taking photos, saving a tip — and the gap between the grave tone and the throwaway content is the joke. 严肃学习 under a coupon hack means roughly 'noted, saving this'; 已严肃品鉴 after a snack means 'duly tasted'. Can also be half-sincere: 'I'm genuinely taking this in'.",
+    "meaning_zh": "把正式场合才用的“严肃”搭配到吃饭、拍照、刷视频、收藏攻略等日常小事上，如“严肃学习”“严肃品鉴”“严肃出片”。庄重的措辞配上轻飘飘的内容，形成反差笑点；在攻略、干货下面留“严肃学习”大致相当于“学到了，先收藏”。有时也半真半假地表示“我认真看了”。",
+    "example": "这个凑满减的攻略太强了，我将严肃学习。",
+    "example_pinyin": "Zhège còu mǎnjiǎn de gōnglüè tài qiáng le, wǒ jiāng yánsù xuéxí.",
+    "example_translation": "This guide to hitting the discount thresholds is brilliant — I shall study it with the utmost seriousness.",
+    "context": "Made 《语言文字周报》's 2026 top-ten 网络流行语 list (announced 10 December 2026). The list traces it to a netizen's eating video: while others gushed '太香了' and '绝了', he summed it up po-faced as '已严肃品鉴，不烧心' (duly appraised, no heartburn — a nod to the 2026 buzzword 不烧心), after which 严肃学习, 严肃出片 and other combinations followed. A separate account (HK01, August 2026, citing DailyView data) says the first use can't be pinned down, with some pointing to mainland game communities such as Genshin Impact and Wuthering Waves; it had spread across Taiwanese Facebook and Threads by mid-2026, where 我将严肃学习 was the most common form and mentions first passed 100 a day in June 2026. Typical sightings: a Threads post on getting two burgers, eight nuggets and fries for about NT$100 with coupons drew a wall of 严肃学习 replies. Variants: 已严肃学习 (done), 严肃学习中 (in progress), 严肃分析 (sincere or ironic, depending on context).",
+    "category": "slang",
+    "date_added": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-12-10/doc-inkcrwsp5476717.shtml",
+        "note": "解放日报 via 新浪财经 (2026-12-10): 《语言文字周报》2026十大网络流行语, entry for 严肃XX and the 严肃品鉴 origin",
+        "lang": "zh"
+      },
+      {
+        "url": "https://global.hk01.com/开罐/60381185/严肃学习-是什么意思-社群洗版潮语非认真温书-反差笑点公开",
+        "note": "HK01 (2026-08-21): explainer on 严肃学习 and variants, usage examples and DailyView mention data",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "dui-hao-ru-zuo",
+    "hanzi": "对号入座",
+    "pinyin": "duì hào rù zuò",
+    "literal": "对 match + 号 number + 入 enter + 座 seat — take the seat matching your ticket number",
+    "meaning": "Originally to sit in the numbered seat on your ticket; now mostly used for taking a general criticism personally — jumping up to claim a jibe that never named you (and so giving yourself away). Also, less often, putting people or things in their proper places. Online it's the stock retort: 'I didn't name anyone — don't take it personally'.",
+    "meaning_zh": "本指影剧院观众按票上的号数入座；现在多比喻沉不住气，把没有点名的批评或调侃硬往自己身上套，自己跳出来认账。也可比喻把人或物放到应有的位置上。网上常用于“别对号入座”“谁对号入座谁心虚”之类的回怼。",
+    "example": "我说的是某些人，又没点名，你别急着对号入座啊。",
+    "example_pinyin": "Wǒ shuō de shì mǒuxiē rén, yòu méi diǎnmíng, nǐ bié jízhe duì hào rù zuò a.",
+    "example_translation": "I said 'some people' — I didn't name names, so don't rush to take it personally.",
+    "context": "A modern chengyu built on cinema and theatre ticketing (find the seat whose number matches your ticket). 汉典 classes it as a 成语 and notes that today it is chiefly used figuratively: people who can't keep their composure and own up to a criticism that never named them. Wiktionary likewise labels it an idiom meaning 'to take something personally; to respond to criticism without having been named'. That sense fits comment-section culture neatly — a vague post aimed at 'certain people', and whoever replies furiously has just 对号入座'd. It pairs naturally with deck words like 你已急哭 and 阴阳怪气.",
+    "category": "chengyu",
+    "date_added": "2026-12-20",
+    "sources": [
+      {
+        "url": "https://www.zdic.net/hans/對號入座",
+        "note": "汉典: 对号入座 词语解释 (classed as 成语; three senses incl. owning up to an unnamed criticism)",
+        "lang": "zh"
+      },
+      {
+        "url": "https://en.wiktionary.org/wiki/%E5%B0%8D%E8%99%9F%E5%85%A5%E5%BA%A7",
+        "note": "Wiktionary: 對號入座 (idiom), literal and figurative senses incl. 'to take something personally; to respond to criticism without having been named'",
+        "lang": "en"
+      }
+    ]
   }
 ]
