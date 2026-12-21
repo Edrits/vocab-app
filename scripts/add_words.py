@@ -23,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import check_pinyin  # noqa: E402
+import watch  # noqa: E402
 
 # String fields — every one required and non-empty. `sources` is handled
 # separately below because it is an array, not a string.
@@ -155,6 +156,9 @@ def main():
         fail(f"cannot parse {db_path}: {e}")
 
     errs = [e for i, c in enumerate(candidates, 1) for e in validate(c, i)]
+    retired = watch.retired_hanzi()
+    errs += [f"entry {i} ({c['hanzi']}): retired from the deck on purpose (retired.json) — leave it out"
+             for i, c in enumerate(candidates, 1) if c.get("hanzi") in retired]
     queries = []
     if not errs:
         if check_pinyin.pinyin is None:

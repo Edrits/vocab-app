@@ -32,6 +32,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 WATCH = ROOT / "watchlist.json"
 VOCAB = ROOT / "vocab.json"
+RETIRED = ROOT / "retired.json"  # words cut from the deck on purpose
 REASONS = {"too-new", "unverified", "niche", "backfill", "spotted"}
 DUE_AFTER = 28    # days since first seen before a decision is due
 STALE_AFTER = 42  # days since last sighting before it counts as dead
@@ -52,6 +53,10 @@ def save(items):
 
 def deck_hanzi():
     return {e["hanzi"] for e in json.loads(VOCAB.read_text(encoding="utf-8"))}
+
+
+def retired_hanzi():
+    return {e["hanzi"] for e in json.loads(RETIRED.read_text(encoding="utf-8"))} if RETIRED.exists() else set()
 
 
 def age(d):
@@ -90,6 +95,7 @@ def cmd_add(path):
     items = load()
     by_hanzi = {i["hanzi"]: i for i in items}
     deck = deck_hanzi()
+    retired = retired_hanzi()
     today = date.today().isoformat()
     for n, c in enumerate(cands):
         for k in ("hanzi", "reason", "note"):
@@ -101,6 +107,8 @@ def cmd_add(path):
         h = c["hanzi"].strip()
         if h in deck:
             print(f"skip {h}: already in the deck")
+        elif h in retired and c["reason"] != "spotted":
+            print(f"skip {h}: retired from the deck on purpose (retired.json)")
         elif h in by_hanzi:
             i = by_hanzi[h]
             if i["last_seen"] != today:

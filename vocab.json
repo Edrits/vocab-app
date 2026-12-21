@@ -753,33 +753,6 @@
     "printed": "2026-11-13"
   },
   {
-    "id": "kukuma",
-    "hanzi": "哭哭马",
-    "pinyin": "kū kū mǎ",
-    "literal": "cry + cry + horse",
-    "short": "allowed to be sad, like the pouting toy horse",
-    "meaning": "A pouty-faced horse plush toy — and by extension, a stand-in for 'I'm having a rough day but I'm allowed to show it,' used self-deprecatingly instead of performing constant positivity.",
-    "meaning_zh": "原指义乌工厂在缝制马年吉祥物玩偶时，误把上扬的嘴角缝成了向下撇的“委屈脸”，本该是次品，却因为这副又可怜又可爱的表情意外走红。现在网友用“哭哭马”自嘲情绪低落、诸事不顺，或表达“允许自己不开心”的态度。",
-    "example": "今天又被老板骂了，我现在就是一只哭哭马。",
-    "example_pinyin": "Jīntiān yòu bèi lǎobǎn mà le, wǒ xiànzài jiùshì yì zhī kūkūmǎ.",
-    "example_translation": "Got yelled at by my boss again today — I'm basically a kūkūmǎ right now.",
-    "context": "A factory-defect plush toy from Yiwu made ahead of the 2026 Year of the Horse: a stitching mistake gave it a downturned, sulky mouth instead of the standard cheerful smile. Photos of the 'defective' toy went viral because its grumpy little face felt more honest than the usual forced-cheerful mascots, and it became shorthand for rejecting mandatory positivity at work — you're allowed to look like you're having a bad day.",
-    "category": "meme",
-    "date_added": "2026-07-19",
-    "sources": [
-      {
-        "url": "https://www.news.cn/fortune/20260114/9ceae21b3342495f8f15546e8c32c347/c.html",
-        "note": "新华网：生活观察丨商品快反！“哭哭马”火了",
-        "lang": "zh"
-      },
-      {
-        "url": "http://sc.people.com.cn/n2/2026/0115/c345167-41473036.html",
-        "note": "人民网：年轻人为何爱上“哭哭马”",
-        "lang": "zh"
-      }
-    ]
-  },
-  {
     "id": "bianjiegan",
     "hanzi": "边界感",
     "pinyin": "biānjiè gǎn",
@@ -1664,33 +1637,6 @@
     "printed": "2026-11-13"
   },
   {
-    "id": "ka-ji-ma",
-    "hanzi": "卡急马",
-    "pinyin": "kǎjímǎ",
-    "literal": "clock-precisely + anxious + horse",
-    "short": "the clock-watcher who still gets stuck late",
-    "meaning": "A Year-of-the-Horse (2026) workplace pun: the horse who watches the clock, desperate to leave on the dot, yet keeps getting landed with last-minute tasks and ends up working late. One of a set of joke office-worker horse breeds.",
-    "meaning_zh": "指卡着点、着急下班的打工人，却常常在临下班时被临时加任务而加班。是马年（2026）职场谐音梗“某某马”系列之一。",
-    "example": "五点五十九分又来新需求，我这只卡急马今天又走不了了。",
-    "example_pinyin": "Wǔ diǎn wǔshíjiǔ fēn yòu lái xīn xūqiú, wǒ zhè zhī kǎjímǎ jīntiān yòu zǒu bù liǎo le.",
-    "example_translation": "A new request lands at 5:59 again; this clock-watching horse isn't getting out on time today either.",
-    "context": "Circulated in January 2026 in lists of Year-of-the-Horse workplace puns, alongside 班马 (an ordinary horse at work), 海马 (drinks a lot of water at work) and 骡马 (pure 牛马). 卡 (as in 卡点, cutting it to the minute) + 急 (anxious) + 马 (the zodiac tie-in) captures the dread of being handed extra work right at knock-off time.",
-    "category": "slang",
-    "date_added": "2026-08-04",
-    "sources": [
-      {
-        "url": "https://baike.baidu.com/item/%E5%8D%A1%E6%80%A5%E9%A9%AC/67270562",
-        "note": "百度百科《卡急马》",
-        "lang": "zh"
-      },
-      {
-        "url": "https://www.163.com/dy/article/KJV6VFGC0516RISP.html",
-        "note": "网易号：马年的梗：卡急马、班马、海马……",
-        "lang": "zh"
-      }
-    ]
-  },
-  {
     "id": "bu-shufu-wenxue",
     "hanzi": "不舒服文学",
     "pinyin": "bù shūfu wénxué",
@@ -1763,33 +1709,6 @@
       {
         "url": "https://tech.china.com/articles/20260721/202607211922417.html",
         "note": "中华网《什么是社交电池？社交电池是什么梗？》",
-        "lang": "zh"
-      }
-    ]
-  },
-  {
-    "id": "zhijing-danmu",
-    "hanzi": "致敬",
-    "pinyin": "zhìjìng",
-    "literal": "pay respects / pay tribute",
-    "short": "respect! (sent en masse in video comments)",
-    "meaning": "Formally means \"to pay tribute,\" but as a Bilibili bullet-comment (danmu) it's fired off en masse whenever a video shows courage, kindness, resilience, or everyday heroism — a scrolling wave of sincere, collective respect.",
-    "meaning_zh": "本义是“表达敬意”，如今是B站弹幕文化里的高频词——每当视频中出现善良、勇敢、坚韧或英雄主义的画面，网友就会刷“致敬”弹幕，表达最朴素真诚的敬意。",
-    "example": "视频里那位截肢后依然乐观生活的博主一出现，满屏都是“致敬”的弹幕。",
-    "example_pinyin": "Shìpín lǐ nà wèi jiézhī hòu yīrán lèguān shēnghuó de bózhǔ yì chūxiàn, mǎn píng dōu shì “zhìjìng” de dànmù.",
-    "example_translation": "The moment the blogger who stayed optimistic after losing a limb appeared, the whole screen filled with \"zhìjìng\" bullet comments.",
-    "context": "Named Bilibili's 2025 Danmu of the Year, sent over 22.82 million times by more than 4.59 million users (80% Gen Z). Marks a shift in bullet-comment culture away from pure joking toward sincere, collective displays of respect for ordinary people's courage and kindness.",
-    "category": "meme",
-    "date_added": "2026-08-05",
-    "sources": [
-      {
-        "url": "https://news.bjd.com.cn/2025/12/27/11489190.shtml",
-        "note": "京报网《B站2025年度弹幕：\"致敬\"，全年发送超2282万次》",
-        "lang": "zh"
-      },
-      {
-        "url": "https://www.ithome.com/0/908/442.htm",
-        "note": "IT之家《B站2025年度弹幕公布：\"致敬\"被发送超2282万次，80%为00后》",
         "lang": "zh"
       }
     ]
@@ -1936,33 +1855,6 @@
       {
         "url": "https://news.china.com/socialgd/10000169/20260603/49527991.html",
         "note": "中华网：割四赔五乱象，一起纠纷演变成一场危机",
-        "lang": "zh"
-      }
-    ]
-  },
-  {
-    "id": "wuhen-chehui",
-    "hanzi": "无痕撤回",
-    "pinyin": "wúhén chèhuí",
-    "literal": "without-trace withdraw-return",
-    "short": "recalling a message tracelessly (on your side)",
-    "meaning": "\"Traceless recall\" — a WeChat feature that appeared in v8.0.76 (July 2026, in limited grey testing) letting you delete the grey \"you recalled a message\" notice from your own chat log after recalling a message. The catch: it only clears your side — the other person's screen still shows the recall notice, so nothing is actually hidden from them.",
-    "meaning_zh": "微信2026年7月在8.0.76版本灰度测试的功能：撤回消息后，可以长按删除自己这边\"你撤回了一条消息\"的灰色提示。但这只对自己有效，对方那边照样能看到撤回提示，并没有真的\"消失无痕\"。",
-    "example": "我把打错的话撤回了，还用无痕撤回删了提示，可对面还是能看到\"对方撤回了一条消息\"，一点用都没有。",
-    "example_pinyin": "Wǒ bǎ dǎcuò de huà chèhuí le, hái yòng wúhén chèhuí shān le tíshì, kě duìmiàn háishi néng kàndào \"duìfāng chèhuí le yì tiáo xiāoxi\", yìdiǎn yòng dōu méiyǒu.",
-    "example_translation": "I recalled the message I mistyped and used traceless-recall to delete the notice on my side too, but the other person can still see \"the other party recalled a message\" — completely useless.",
-    "context": "The feature surfaced in WeChat version 8.0.76 in July 2026 as a grey test open to only some users: long-press the grey \"you recalled a message\" bubble to delete it from your own chat history. It immediately drew backlash for being one-sided — deleting your own copy does nothing to stop the recipient from seeing the recall notice on their end. Netizens split into two camps: office workers glad to tidy up their own screenshots, and everyone else mocking it as fake \"traceless-ness\" and demanding a real two-way version. The gap between the feature's name and what it actually does made it an instant target for the chengyu 掩耳盗铃.",
-    "category": "news",
-    "date_added": "2026-08-09",
-    "sources": [
-      {
-        "url": "https://news.qq.com/rain/a/20260724A07UJD00",
-        "note": "腾讯新闻：微信新版本新增单方无痕撤回功能 可删除撤回提示",
-        "lang": "zh"
-      },
-      {
-        "url": "https://m.gmw.cn/2026-07/24/content_1304537580.htm",
-        "note": "光明网（2026-07-24）：微信删除撤回提示功能报道（灰度测试、仅本人端生效）",
         "lang": "zh"
       }
     ]
@@ -2141,28 +2033,6 @@
     ]
   },
   {
-    "id": "rou-ruan-li",
-    "hanzi": "柔软力",
-    "pinyin": "róuruǎnlì",
-    "literal": "soft-strength",
-    "short": "strength through gentleness",
-    "meaning": "\"The strength of softness\" — a life philosophy of being outwardly gentle but inwardly resilient: using warmth, patience and emotional flexibility as your source of strength instead of toughness or aggression, and living out your own values quietly rather than by force.",
-    "meaning_zh": "一种\"外柔内韧\"的生活哲学：用温柔、耐心和情绪上的灵活性作为自己的力量来源，而不是靠强硬或对抗；不张扬，却能凭内在智慧活出自己的样子。",
-    "example": "她从不跟人硬碰硬，但总能把事情办成，这就是柔软力。",
-    "example_pinyin": "Tā cóng bù gēn rén yìngpèngyìng, dàn zǒng néng bǎ shìqing bàn chéng, zhè jiù shì róuruǎnlì.",
-    "example_translation": "She never confronts people head-on, but she always gets things done — that's 柔软力 (the strength of softness).",
-    "context": "Named in 千瓜数据's 2026 top-ten hot-words report on Xiaohongshu content, alongside 活人感 and 边界感, which describes 柔软力 as \"外柔内韧\" (soft outside, tough inside) — going beyond mere healing to become a source of inner strength. It reflects a broader shift toward self-care and interiority: users increasingly frame emotional gentleness as a deliberate strength rather than a weakness, in contrast to older \"hustle culture\" ideals of toughness and grinding through.",
-    "category": "social",
-    "date_added": "2026-08-13",
-    "sources": [
-      {
-        "url": "https://m.163.com/dy/article/KQUHNKA30531B128.html",
-        "note": "网易号转载：千瓜数据《2026十大热词内容洞察数据报告》（基于2025年小红书内容，列出主体性、活人感、边界感、柔软力、代入感等十大热词）",
-        "lang": "zh"
-      }
-    ]
-  },
-  {
     "id": "lang-lang-shan",
     "hanzi": "浪浪山",
     "pinyin": "Làng Làng Shān",
@@ -2325,38 +2195,6 @@
       {
         "url": "https://www.zdic.net/hans/%E5%88%BB%E8%88%9F%E6%B1%82%E5%89%91",
         "note": "汉典：刻舟求剑的解释",
-        "lang": "zh"
-      }
-    ]
-  },
-  {
-    "id": "ma-jiaqi",
-    "hanzi": "马假期",
-    "pinyin": "Mǎ jiàqī",
-    "literal": "\"Ma\" (surname) + holiday — a pun on a celebrity's given name",
-    "short": "a holiday, punned on an idol's name",
-    "meaning": "A homophone meme on idol 马嘉祺's name: his given name 嘉祺 (Jiāqí) sounds like 假期 (jiàqī, 'holiday'), and with his surname 马 ('horse') landing in the 2026 Year of the Horse, fans and workers joked that every holiday in the Horse year is a '马假期' — a Ma Jiaqi. Used as a tongue-in-cheek charm for wishing yourself more time off.",
-    "meaning_zh": "谐音梗：偶像马嘉祺的名字“嘉祺”与“假期”读音相近（声调不同），又姓“马”，正逢2026马年，网友便调侃“马年的每个假期都是马嘉祺”，简称“马假期”。常被打工人拿来祈求多放几天假。",
-    "example": "十一马上到了，马年的每个假期都是马嘉祺，这个马假期我一定要好好过！",
-    "example_pinyin": "Shíyī mǎshàng dào le, mǎ nián de měi gè jiàqī dōu shì Mǎ Jiāqí, zhège Mǎ jiàqī wǒ yídìng yào hǎohǎo guò!",
-    "example_translation": "National Day is almost here — every holiday in the Year of the Horse is a Ma Jiaqi, and I'm going to make the most of this 'Ma holiday'!",
-    "context": "Fans were already punning 嘉祺/假期 around TNT (时代少年团) concert promotion before the May Day holiday in 2025. With the Year of the Horse approaching, the joke became 'every holiday in the Horse year is a Ma Jiaqi', and at Weibo Night on 5 February 2026 he cheerfully said the line himself, pushing the pun from fandom into general holiday chatter.",
-    "category": "meme",
-    "date_added": "2026-08-16",
-    "sources": [
-      {
-        "url": "https://m.hupu.com/bbs/632271460.html",
-        "note": "虎扑：马嘉祺在社交平台上玩谐音梗（2025-05-01，名字与“假期”谐音）",
-        "lang": "zh"
-      },
-      {
-        "url": "https://www.sina.cn/news/detail/5263086942421912.html",
-        "note": "新浪新闻（微博）：“马年每个假期都是马嘉祺”这个梗……他坦坦荡荡说出来了（2026-02-05）",
-        "lang": "zh"
-      },
-      {
-        "url": "https://www.sina.cn/news/detail/5263066657733975.html",
-        "note": "新浪新闻：马嘉祺认证马假期（2026年2月微博之夜）",
         "lang": "zh"
       }
     ]
@@ -2760,28 +2598,6 @@
     ]
   },
   {
-    "id": "niu-lai",
-    "hanzi": "牛来",
-    "pinyin": "Niú Lái",
-    "literal": "cow / comes — homophone for 牛市来 (bull market's here)",
-    "short": "the bad film that became a lucky charm",
-    "meaning": "The title of a crude, home-made 3D animated film that flopped on release and then went viral for exactly that reason: its janky animation made it a shared 'abstract cinema' joke, and because 牛来 can be read as 牛市来 ('the bull market's coming'), stock investors bought tickets as a lucky charm.",
-    "meaning_zh": "一部由母子二人耗时五年手工制作的国产3D动画电影，上映后票房惨淡，却因画面粗糙、“抽象”出圈，网友纷纷“见证历史”；片名又被解读为“牛市来了”，不少股民买票讨彩头，成为全网玩梗的现象级话题。",
-    "example": "为了讨个好彩头，他专门买票去看了《牛来》。",
-    "example_pinyin": "Wèile tǎo ge hǎo cǎitóu, tā zhuānmén mǎi piào qù kànle 《Niú Lái》.",
-    "example_translation": "To get a bit of good luck, he specially bought a ticket to go watch 'Niu Lai'.",
-    "context": "《牛来》 is an 86-minute 3D animated film made over five years by director 信雨萌 and his mother 孙丽芳, whose company had started life as a decoration firm. It opened on 5 August 2026 with almost no publicity and took just ¥7,705 in its first ten days. Its rough CG then went viral on social media, cinemas added screenings as people went to 'witness history', and commentators linked the title to the A-share market as a 'bull market's coming' omen. By the end of its run it had grossed about ¥64 million.",
-    "category": "meme",
-    "date_added": "2026-08-28",
-    "sources": [
-      {
-        "url": "https://zh.wikipedia.org/wiki/%E7%89%9B%E6%9D%A5",
-        "note": "维基百科：牛来（制作、票房与“与中国大陆股市联动”）",
-        "lang": "zh"
-      }
-    ]
-  },
-  {
     "id": "jiajiao-dagongren",
     "hanzi": "夹角打工人",
     "pinyin": "jiājiǎo dǎgōngrén",
@@ -2963,33 +2779,6 @@
       {
         "url": "https://www.sina.cn/news/detail/5340133092231351.html",
         "note": "新浪：开学即开席",
-        "lang": "zh"
-      }
-    ]
-  },
-  {
-    "id": "gpt-zha-le",
-    "hanzi": "GPT炸了",
-    "pinyin": "GPT zhà le",
-    "literal": "GPT + exploded/blew up + (particle)",
-    "short": "ChatGPT has crashed",
-    "meaning": "A joking phrase for when an AI service like ChatGPT goes down or glitches en masse — especially funny when it happens right as the company is busy hyping how powerful the model is.",
-    "meaning_zh": "调侃ChatGPT等AI服务突然大面积宕机、卡顿或报错的说法，常用在厂商刚吹完模型多强、结果服务反而先崩了的场合，形成反差笑点。",
-    "example": "OpenAI正要发布新模型，结果GPT先炸了，网友：AGI没等到，先等到了宕机。",
-    "example_pinyin": "OpenAI zhèng yào fābù xīn móxíng, jiéguǒ GPT xiān zhà le, wǎngyǒu: AGI méi děngdào, xiān děngdào le dàngjī.",
-    "example_translation": "OpenAI was just about to launch its new model when GPT crashed first — netizens: \"No AGI yet, but the outage arrived on time.\"",
-    "context": "2026年9月3日OpenAI发布GPT-6（\"Astra\"），总裁Greg Brockman宣称\"欢迎来到AGI时代\"；当天ChatGPT却出现大面积宕机，Claude、Grok等也有异常，中文AI社区网友纷纷刷\"GPT炸了\"，调侃AGI宣言和服务器崩溃同时发生的反差。",
-    "category": "meme",
-    "date_added": "2026-09-11",
-    "sources": [
-      {
-        "url": "https://linux.do/t/topic/2851463",
-        "note": "LINUX DO论坛：gpt炸了，难道说是GPT6",
-        "lang": "zh"
-      },
-      {
-        "url": "https://www.sina.cn/news/detail/5339362237874351.html",
-        "note": "新浪：2026年9月4日科技热搜汇总",
         "lang": "zh"
       }
     ]
@@ -6968,60 +6757,6 @@
     ]
   },
   {
-    "id": "nai-lv-bo",
-    "hanzi": "奶绿波",
-    "pinyin": "nǎi lǜ bō",
-    "literal": "milk · green · wave (a misreading of the baijiu brand 明绿液)",
-    "short": "hopelessly stuck in traffic",
-    "meaning": "A traffic-jam meme: drivers stuck on Anhui's expressways over Spring Festival 2026 misread the calligraphic billboard for the baijiu 明绿液 as '奶绿波' — and since they crawled past it all morning, 'still haven't got past 奶绿波' became that holiday's joke about being hopelessly stuck in traffic.",
-    "meaning_zh": "2026年春节返程高峰，安徽宁洛高速严重堵车，司机们盯着路边“明绿液”白酒的书法广告牌，把字看成了“奶绿波”。“开了一上午，还没开出奶绿波”在抖音走红，成了调侃假期堵车、寸步难行的梗。",
-    "example": "春节返程堵在高速上，开了一上午，还没开出奶绿波。",
-    "example_pinyin": "Chūnjié fǎnchéng dǔ zài gāosù shang, kāi le yí shàngwǔ, hái méi kāi chū nǎi lǜ bō.",
-    "example_translation": "Stuck on the motorway on the Spring Festival drive home — a whole morning's driving and we still haven't got past 奶绿波.",
-    "context": "During the Spring Festival 2026 return rush, the 宁洛高速 (Ningluo Expressway) in Anhui jammed into a car park. Bored drivers kept staring at a huge billboard for 明绿液, the premium baijiu of 安徽明光酒业 (majority-owned by 古井贡酒 since 2021), whose calligraphic lettering (by the late calligrapher 谢德萍) is hard to read; Douyin filled with guesses and one quip went viral: '开了一上午，还没开出奶绿波！' The brand leaned in: on 1 March its Douyin account thanked netizens '感谢网友赐名奶绿波', it registered the trademark the next day, and on 6 March opened a shop at the distillery selling 奶绿波 milk tea, while local tourism bureaux issued 200,000 coupons. A textbook 'wild meme' a brand caught and monetised; the joke itself belongs to that one holiday jam.",
-    "category": "meme",
-    "date_added": "2026-10-28",
-    "sources": [
-      {
-        "url": "https://www.36kr.com/p/3717005551629696",
-        "note": "36氪 2026-03：明光酒业接住“奶绿波”野生热梗，注册商标、推出奶茶",
-        "lang": "zh"
-      },
-      {
-        "url": "https://www.woshipm.com/share/6350030.html",
-        "note": "人人都是产品经理：“奶绿波”从高速堵车误读到品牌产品",
-        "lang": "zh"
-      }
-    ]
-  },
-  {
-    "id": "liu-san-ling-630",
-    "hanzi": "630",
-    "pinyin": "liù sān líng",
-    "literal": "6-30 · 30 June, the end of Q2",
-    "short": "the mid-2026 tech layoffs",
-    "meaning": "Big-tech code for the mid-2026 layoff wave: 30 June, the end of the second quarter, which became the common 'last day' for staff let go as Chinese internet companies cut jobs amid the AI push. 'Survived 630?' / '630 lastday'.",
-    "meaning_zh": "指2026年年中互联网大厂集中裁员的时间节点——6月30日，即二季度末。AI大规模进入职场后，许多公司把这天定为被裁员工的“last day”，“630”于是成了裁员潮的代称。",
-    "example": "我们组好几个人都是630走的，现在谁也不敢说AI用不上。",
-    "example_pinyin": "Wǒmen zǔ hǎo jǐ gè rén dōu shì liù sān líng zǒu de, xiànzài shéi yě bù gǎn shuō AI yòng bu shàng.",
-    "example_translation": "Several people on our team went in the 630 cuts — nobody dares say AI is useless now.",
-    "context": "In mid-June 2026 rumours of '630大厂裁员' flew around Xiaohongshu and X; a V2EX thread asking for confirmation (15 June) explained '630 就是 6 月 30 号，Q2 结束就走', with one reply noting that 630 and 1230 used to be project milestones and had 'now become lastday'. In July 36氪 (republished on ifeng) wrote that '630' had become a social-media buzzword: the end of the first quarter in which AI truly entered China's internet workplaces at scale, with late June to mid-July the usual turnover point and the widely set last day of the wave. Whether AI was the cause or the scapegoat is still argued. A time-stamped marker of 2026's AI-and-jobs anxiety.",
-    "category": "news",
-    "date_added": "2026-10-28",
-    "sources": [
-      {
-        "url": "https://tech.ifeng.com/c/8uVTcaBpxJg",
-        "note": "36氪（凤凰网转载）2026-07-06：“630”减员，AI是祸首还是替罪羊？",
-        "lang": "zh"
-      },
-      {
-        "url": "https://v2ex.com/t/1220423",
-        "note": "V2EX 2026-06-15：求证630大厂裁员，回帖解释630即二季度末",
-        "lang": "zh"
-      }
-    ]
-  },
-  {
     "id": "ruan-cai-yuan",
     "hanzi": "软裁员",
     "pinyin": "ruǎn cáiyuán",
@@ -8060,70 +7795,6 @@
     ]
   },
   {
-    "id": "xiao-fei-san-jie-mei",
-    "hanzi": "消费三姐妹",
-    "pinyin": "xiāofèi sān jiěmèi",
-    "literal": "consumer / three / sisters",
-    "short": "three hot consumer stocks, as one nickname",
-    "meaning": "'The consumer trio' — market nickname for three Hong Kong-listed 'new consumption' darlings: Pop Mart (泡泡玛特, Labubu's maker), Laopu Gold (老铺黄金) and Mixue (蜜雪冰城 / 蜜雪集团, the budget bubble-tea chain). Also 港股三姐妹 or 新消费三姐妹. Shorthand for the 2025 boom in these stocks — and, by late 2026, for its unwinding.",
-    "meaning_zh": "港股“新消费”代表股泡泡玛特、老铺黄金、蜜雪集团（蜜雪冰城）的合称，也叫“港股三姐妹”“新消费三姐妹”。2025年三家股价齐飞，成为新消费热潮的象征；到2026年又因股价大跌被拿来讨论热潮退去。",
-    "example": "去年还在追消费三姐妹，今年一看账户，三姐妹全都不香了。",
-    "example_pinyin": "Qùnián hái zài zhuī xiāofèi sān jiěmèi, jīnnián yí kàn zhànghù, sān jiěmèi quán dōu bù xiāng le.",
-    "example_translation": "Last year I was chasing the consumer trio; this year I checked my account and none of the three look so great any more.",
-    "context": "Coined in spring 2025, when all three soared in Hong Kong: Laopu Gold (listed June 2024 at HK$40.5) passed Tencent on 5 March 2025 at HK$600 a share to become the market's priciest stock (股王); Mixue's March 2025 IPO set a record for frozen subscription money (冻资王); and on 28 April 2025 Pop Mart hit a record HK$195 as the Labubu 3.0 craze set off buying frenzies at home and abroad (36氪/投资界, 'Hong Kong's three sisters have exploded'). The tide then turned: by 14 July 2026 Pop Mart was down about 16% for the year, Laopu Gold about 38% and Mixue about 48% (Shanghai Securities News), blamed on weaker Labubu sales, stretched valuations, gold-price swings and bubble-tea saturation. On 9 November 2026 '消费三姐妹 为什么不香了' (why the consumer trio lost their shine) was on Baidu hot search. A handy time-stamp for the 2025 'new consumption' mania — blind boxes, gold and 'cheap but cheerful' tea.",
-    "category": "news",
-    "date_added": "2026-11-09",
-    "sources": [
-      {
-        "url": "https://www.36kr.com/p/3269526160216454",
-        "note": "36氪（转投资界）2025-04-28：《港股三姐妹，爆了》——老铺黄金成股王、蜜雪冻资王、泡泡玛特创新高",
-        "lang": "zh"
-      },
-      {
-        "url": "https://stock.10jqka.com.cn/20260715/c678180026.shtml",
-        "note": "上海证券报（同花顺转载）2026-07-15：《港股新消费的进与退》——“港股新消费三姐妹”年内跌幅居前",
-        "lang": "zh"
-      },
-      {
-        "url": "https://top.baidu.com/board?tab=realtime",
-        "note": "百度热搜实时榜 2026-11-09：“消费三姐妹 为什么不香了”",
-        "lang": "zh"
-      }
-    ]
-  },
-  {
-    "id": "li-na-suffix",
-    "hanzi": "厉娜",
-    "pinyin": "Lì Nà",
-    "literal": "Li Na (a person's name), tacked onto the end of a sentence",
-    "short": "a name added for wistful drama",
-    "meaning": "A meme, not a word with a fixed sense: people end ordinary statements with ', 厉娜' ('我起床了，厉娜' – 'I'm up, Li Na'), copying a tearful line from a reality show. The name works like a heavy, wistful full stop. It makes a throwaway remark sound like a confession made to someone you lost touch with long ago.",
-    "meaning_zh": "源自综艺《后会友期》的热梗：许飞对多年旧友厉娜哽咽着说出“我画地为牢啊，厉娜。”网友随后在任何普通句子末尾加上“，厉娜”，如“我起床了，厉娜”“我不想上班了，厉娜”，像一个意味深长的句号，让日常小事听起来像在对一个疏远多年的故人倾诉。",
-    "example": "今天又熬夜了，厉娜。",
-    "example_pinyin": "Jīntiān yòu áoyè le, Lì Nà.",
-    "example_translation": "Up late again tonight, Li Na.",
-    "context": "From Mango TV's reunion reality show 《后会友期》 (autumn 2026). Singer 许飞 and her former close friend 厉娜 had fallen out roughly fifteen years earlier over a suspected 'tip-off' (告密) and met again on the show without reconciling. Close to tears, 许飞 told her '我画地为牢啊，厉娜' ('I've drawn a prison around myself, Li Na'; 画地为牢 is already in the deck from the same moment). Netizens began copying the tone and the trailing name. By early November 2026 the Weibo hashtag #我起床了厉娜# had 55.3 million reads and reached the top five of hot search. Mango TV added '厉娜' to the end of its programme listings, and What's on Weibo's 8 Nov 2026 trend round-up asked 'why everyone says Li Na'. A psychologist quoted by 扬子晚报 says the format works because adding a name turns routine news ('I've eaten') into a report to someone who matters, so it carries longing and regret at almost no cost. Tied to one show, so it may fade, but it has crossed from fans to brands and the general feed.",
-    "category": "meme",
-    "date_added": "2026-11-10",
-    "sources": [
-      {
-        "url": "https://www.yzwb.net/news/wy/202611/t20261103_408875.html",
-        "note": "扬子晚报 2026-11-03：厉娜后缀的来源、#我起床了厉娜# 阅读量 5530.6 万、芒果TV节目单加“厉娜”、心理学者解读",
-        "lang": "zh"
-      },
-      {
-        "url": "https://www.yzwb.net/news/wy/202611/t20261104_409271.html",
-        "note": "扬子晚报 2026-11-04：许飞“我画地为牢啊，厉娜”成新热梗，网友模仿“我不想上班了，厉娜”",
-        "lang": "zh"
-      },
-      {
-        "url": "https://www.whatsonweibo.com/china-trend-watch-digital-dementia-and-why-everyone-says-li-na/",
-        "note": "What's on Weibo, China Trend Watch, 8 Nov 2026 – 'Why Everyone Says Li Na' (reality TV meme)",
-        "lang": "en"
-      }
-    ]
-  },
-  {
     "id": "fenwei-biancheng",
     "hanzi": "氛围编程",
     "pinyin": "fēnwéi biānchéng",
@@ -8239,38 +7910,6 @@
       }
     ],
     "printed": "2026-11-13"
-  },
-  {
-    "id": "zhong-tu-da-zhan",
-    "hanzi": "中土大战",
-    "pinyin": "Zhōng Tǔ dàzhàn",
-    "literal": "中 China + 土 Turkey (土耳其) + 大战 great war",
-    "short": "a China–Turkey meme war online",
-    "meaning": "The 'China–Turkey war': a week-long meme-slinging brawl between Chinese and Turkish netizens on X in October 2026, also nicknamed the 'first Twitter world war' (第一次推特世界大战). An online flame war, not a diplomatic dispute.",
-    "meaning_zh": "2026年10月中下旬，中国和土耳其网民在X（推特）上爆发的一场持续约一周的大规模骂战和斗图，也被戏称为“第一次推特世界大战”。是网友之间的玩梗混战，并非外交冲突。",
-    "example": "你看了X上的中土大战没？最后连国足都被拉出来一起骂了。",
-    "example_pinyin": "Nǐ kàn le X shàng de Zhōng Tǔ dàzhàn méi? Zuìhòu lián guózú dōu bèi lā chūlái yìqǐ mà le.",
-    "example_translation": "Did you see the China–Turkey war on X? In the end even the national football team got dragged in for a roasting.",
-    "context": "On 16 October 2026 a Turkish user posted on X about pressing a Uyghur woman from Xinjiang on whether she was a Turk; she replied '不，我是中国人' ('No, I'm Chinese'). Around 19 October it escalated: a Turkish cat meme captioned 'how Chinese people use Twitter', then a Chinese post pairing the Turkish flag with a SpongeBob image (about 8 million views). The sides traded the Great Wall ('Qin Shi Huang couldn't defend against an enemy 800 years before it existed'), genetics, inflation and the lira, and rival dish claims; on day three both sides found common ground mocking China's national football team. Greek, Indian, Iranian and Japanese users piled in; Turkish media covered it on 22 October, and interest faded after about a week. CDT's weekly round-up called it 中土大战. Note 中土 is also the Chinese name for Tolkien's Middle-earth (中土世界).",
-    "category": "news",
-    "date_added": "2026-11-11",
-    "sources": [
-      {
-        "url": "https://www.woshipm.com/operate/6483992.html",
-        "note": "人人都是产品经理 (新商业派), 2026-10-26: '一张派大星表情包，点燃了“第一次推特世界大战”' — timeline, view counts, memes",
-        "lang": "zh"
-      },
-      {
-        "url": "https://global.hk01.com/中国观察/60404847/维族女一句-我是中国人-引爆中土网民论战-争议何以升级",
-        "note": "香港01 (reprinting 联合早报), 2026-10-29: trigger post on 16 Oct, 2m+ views, other countries' netizens joining",
-        "lang": "zh"
-      },
-      {
-        "url": "https://chinadigitaltimes.net/chinese/?p=733518",
-        "note": "中国数字时代 CDT周报 第288期, 2026-11-02: refers to '上周的“中土大战”'",
-        "lang": "zh"
-      }
-    ]
   },
   {
     "id": "chong-ta",
@@ -9567,7 +9206,7 @@
     "example": "我们组上周有三个人“毕业”了。",
     "example_pinyin": "Wǒmen zǔ shàng zhōu yǒu sān gè rén \"bìyè\" le.",
     "example_translation": "Three people on our team 'graduated' last week.",
-    "context": "In spring 2022 JD.com's lay-off notice wished departing staff '毕业快乐，恭喜您顺利毕业' ('Happy graduation! Congratulations on graduating'). 36Kr wrote that after 优化, 毕业 had become big tech's newest 黑话, and traced the sequence of euphemisms: 末位淘汰, then 结构优化, then 毕业. Wiktionary records both senses: 毕业 'to quit a job; to be fired' and 优化 'to fire; to lay off' (euphemistic). See also 软裁员 and 630.",
+    "context": "In spring 2022 JD.com's lay-off notice wished departing staff '毕业快乐，恭喜您顺利毕业' ('Happy graduation! Congratulations on graduating'). 36Kr wrote that after 优化, 毕业 had become big tech's newest 黑话, and traced the sequence of euphemisms: 末位淘汰, then 结构优化, then 毕业. Wiktionary records both senses: 毕业 'to quit a job; to be fired' and 优化 'to fire; to lay off' (euphemistic). See also 软裁员.",
     "category": "social",
     "date_added": "2026-11-13",
     "sources": [
@@ -11833,7 +11472,7 @@
     "example": "朋友不少，难过时却一个都不想找，我大概就是友无能吧。",
     "example_pinyin": "Péngyou bù shǎo, nánguò shí què yí gè dōu bù xiǎng zhǎo, wǒ dàgài jiù shì yǒu wú néng ba.",
     "example_translation": "I've plenty of friends, but when I'm down I don't want to reach out to any of them — I suppose I'm just friendship-incapable.",
-    "context": "From the autumn 2026 friendship variety show 《后会友期》 (the same show behind deck words 厉娜 and 画地为牢). Asked to write down how many close friends he had, actor 马天宇 wrote '0', and said that twice when he was low he scrolled through his social apps and found no one to confide in. A 新周刊 essay (reposted on 虎嗅, 8 Nov 2026) named the state 友无能 — friendships kept in a controlled 'safe zone', resting on the pessimistic belief that nobody can ever really understand you — and argued that enough individual 友无能 adds up to a collective 友贫困 ('friendship poverty'). The label stuck to him and spread as a self-description; it appears among the autumn 2026 terms in the 梗吧词典 2026 yearbook.",
+    "context": "From the autumn 2026 friendship variety show 《后会友期》 (the same show behind deck word 画地为牢). Asked to write down how many close friends he had, actor 马天宇 wrote '0', and said that twice when he was low he scrolled through his social apps and found no one to confide in. A 新周刊 essay (reposted on 虎嗅, 8 Nov 2026) named the state 友无能 — friendships kept in a controlled 'safe zone', resting on the pessimistic belief that nobody can ever really understand you — and argued that enough individual 友无能 adds up to a collective 友贫困 ('friendship poverty'). The label stuck to him and spread as a self-description; it appears among the autumn 2026 terms in the 梗吧词典 2026 yearbook.",
     "category": "slang",
     "date_added": "2026-12-09",
     "sources": [
@@ -11909,33 +11548,6 @@
       {
         "url": "https://top.baidu.com/board?tab=realtime",
         "note": "百度热搜 2026-12-09：“请4休9”拼假模式走红",
-        "lang": "zh"
-      }
-    ]
-  },
-  {
-    "id": "shaxian-lianai-wuyu",
-    "hanzi": "沙县恋爱物语",
-    "pinyin": "Shāxiàn liàn'ài wùyǔ",
-    "literal": "Shaxian (snack chain) + romance + tale (物语, borrowed from Japanese monogatari)",
-    "short": "a snack-bar owner as a jilted lover",
-    "meaning": "Meme (Oct 2026): a made-up serial told in fake WeChat chats and Moments screenshots, in which the owner of a 沙县小吃 snack bar behaves like a jilted lover towards a long-time regular. Also called 沙县娇老板文学 ('tsundere Shaxian boss' writing). People share it as a joke about how a cheap daily eatery can feel like a relationship.",
-    "meaning_zh": "2026年10月刷屏的网络热梗：用虚构的聊天记录和朋友圈截图，演绎沙县小吃老板和老顾客之间的“恋爱”剧情——老板傲娇、吃醋、被“背叛”后冷淡。也叫“沙县娇老板文学”。网友借此调侃天天光顾的平价小店和顾客之间也会处出“感情”。",
-    "example": "刷到沙县恋爱物语我笑疯了，楼下老板今天问我“还是老样子吗”，我都不敢说想换口味。",
-    "example_pinyin": "Shuā dào Shāxiàn liàn'ài wùyǔ wǒ xiào fēng le, lóuxià lǎobǎn jīntiān wèn wǒ “hái shì lǎo yàngzi ma”, wǒ dōu bù gǎn shuō xiǎng huàn kǒuwèi.",
-    "example_translation": "I laughed myself silly at the Shaxian romance saga — today when the owner downstairs asked 'the usual?', I didn't dare say I fancied something different.",
-    "context": "Spread in October 2026 as a run of screenshot 'episodes'. In one version a regular who has eaten hundreds of duck-leg rice meals answers the owner's '今天还是老样子吗？' with '不用了老板，我有点吃腻了' ('I'm a bit sick of it') — and the owner, feeling betrayed, turns cold ('菜单在墙上，自己看'), stops rounding down the bill and puts the shop up for transfer. In another, the owner treats the regular and their new partner to a free meal, then sulks: no more 'the usual', no free pickled radish, smaller duck legs, a row over 50 fen in change, and finally a rival 隆江猪脚饭 owner gloating like a new boyfriend. The chats are obviously invented ('图一乐'); netizens' tongue-in-cheek moral was '对老客冷淡，对新客热情'. Huxiu (16 Oct 2026) read it as proof that even cheap fast food builds real emotional bonds, and contrasted it with the 不烧心 meme (honest ingredients) as the two routes for small restaurants. 沙县小吃 is a ubiquitous budget chain from Shaxian, Fujian — which is why everyone has a 'usual' there.",
-    "category": "meme",
-    "date_added": "2026-12-10",
-    "sources": [
-      {
-        "url": "https://www.digitaling.com/articles/1613877.html",
-        "note": "数英网 2026-10-31 转载公众号“厨房人类”：《看了最近刷屏的「沙县恋爱物语」，我彻底绷不住了》，梳理剧情",
-        "lang": "zh"
-      },
-      {
-        "url": "https://www.huxiu.com/article/4898108.html",
-        "note": "虎嗅 2026-10-16：谈“沙县娇老板文学”，与“不烧心”对比",
         "lang": "zh"
       }
     ]
@@ -12465,7 +12077,7 @@
     "example": "他把“差强人意”理解成“很差”，真是丈育本育。",
     "example_pinyin": "Tā bǎ “chāqiáng-rényì” lǐjiě chéng “hěn chà”, zhēn shì zhàngyù běn yù.",
     "example_translation": "He thought 差强人意 meant 'really bad' — an absolute 丈育.",
-    "context": "The story usually told: during a game livestream a streamer misspoke, the danmaku filled with 文盲 ('illiterate!'), and another streamer, misreading the scrolling text, asked what 丈育 meant — so the misreading itself became the new word for illiterate. Explainers credit the Douyu duo SCBOYS (黄旭东 and 孙一峰), the StarCraft commentators. It is old esports-stream slang that never went fully mainstream, but it got a fresh airing in November 2026, when viewers of the Hunan TV reality show 《后会友期》 sorted its guests into 文青 (artsy, indirect talkers like 许飞) and 丈育 (blunt, inarticulate ones like 青稚) (Digitaling's November hot-words round-up). Cf. deck words 厉娜 and 画地为牢 from the same show.",
+    "context": "The story usually told: during a game livestream a streamer misspoke, the danmaku filled with 文盲 ('illiterate!'), and another streamer, misreading the scrolling text, asked what 丈育 meant — so the misreading itself became the new word for illiterate. Explainers credit the Douyu duo SCBOYS (黄旭东 and 孙一峰), the StarCraft commentators. It is old esports-stream slang that never went fully mainstream, but it got a fresh airing in November 2026, when viewers of the Hunan TV reality show 《后会友期》 sorted its guests into 文青 (artsy, indirect talkers like 许飞) and 丈育 (blunt, inarticulate ones like 青稚) (Digitaling's November hot-words round-up). Cf. deck word 画地为牢 from the same show.",
     "category": "slang",
     "date_added": "2026-12-16",
     "sources": [

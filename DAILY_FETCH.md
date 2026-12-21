@@ -21,7 +21,10 @@ You only ever need the *keys*, via the commands below.
    ```
    python3 -c "import json; d=json.load(open('vocab.json')); print(len(d), 'words:', ' '.join(e['hanzi'] for e in d))"
    ```
-   This gives you the full dedupe list for a few tokens per word. Then import Edward's
+   This gives you the full dedupe list for a few tokens per word. Words cut on purpose are in
+   `retired.json`; the scripts refuse them, so don't research them again (one word, 奶绿波, was cut
+   and then re-added a month later). If Edward himself sends one in, tell him in the summary and
+   leave the decision to him. Then import Edward's
    "words I saw" inbox and check the watchlist (see **The watchlist** below):
    ```
    python3 scripts/inbox.py pull
