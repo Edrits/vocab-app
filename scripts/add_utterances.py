@@ -67,7 +67,7 @@ def validate_sources(src, i):
     return errs
 
 
-def validate(entry, i, group_ids):
+def validate(entry, i, group_ids, group_kinds=None):
     errs = []
     for field in REQUIRED:
         v = entry.get(field)
@@ -80,6 +80,11 @@ def validate(entry, i, group_ids):
     if entry["group"] not in group_ids:
         errs.append(f"entry {i} ({entry['hanzi']}): group '{entry['group']}' "
                     f"not one of {sorted(group_ids)}")
+    # A group may split into `kinds` (the app's second row of filters).
+    kinds = (group_kinds or {}).get(entry["group"])
+    if kinds and entry.get("kind") not in kinds:
+        errs.append(f"entry {i} ({entry['hanzi']}): '{entry['group']}' entries need a 'kind', "
+                    f"one of {kinds}")
     for f in ("pinyin", "example_pinyin"):
         if re.search(r"[a-zA-Zü]\d", entry[f]):
             errs.append(f"entry {i} ({entry['hanzi']}): '{f}' looks like tone numbers — "
@@ -118,7 +123,9 @@ def main():
     coll = db[collection]
     group_ids = {g["id"] for g in coll["groups"]}
 
-    errs = [e for i, c in enumerate(candidates, 1) for e in validate(c, i, group_ids)]
+    group_kinds = {g["id"]: [k["id"] for k in g.get("kinds", [])] for g in coll["groups"]}
+
+    errs = [e for i, c in enumerate(candidates, 1) for e in validate(c, i, group_ids, group_kinds)]
     if errs:
         print("\n".join(errs))
         fail("schema validation failed — nothing written")

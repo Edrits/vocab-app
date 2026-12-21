@@ -117,6 +117,7 @@ and push (push to `main` = deploy via GitHub Pages).
   "pinyin": "pīnyīn with tone marks",
   "gloss": "short English gloss — what it does, not a literal translation",
   "group": "opening | linking | reacting | hedging | closing",
+  "kind": "ONLY for reacting: agree | surprise | realise | pushback | grumble | describe",
   "note": "the pragmatics: when it's used, how it lands, tone/region sensitivity, and how it differs from a near-neighbour",
   "example": "a natural utterance or mini-exchange in Chinese (—A —B is ideal)",
   "example_pinyin": "example pinyin with tone marks",
@@ -137,6 +138,10 @@ Softening it), `closing` (收尾 · Wrapping up), `frame` (句式 · Spoken fram
   example in `example`. These carry emphasis/attitude a textbook frame (无论…都) doesn't.
 - **`fast`** is for words that *are* a run-together contraction — 酱紫 (这样子), 不造
   (不知道), 甭 (不用), 咋 (怎么). The blend is the point, so spell out the parent phrase.
+
+- **`kind`** splits the large `reacting` group for the app's filters, and the script
+  requires it there: `agree` (可不是嘛), `surprise` (真的假的), `realise` (我说呢), `pushback`
+  (得了吧), `grumble` (别提了), `describe` (打太极). Leave it off for every other group.
 
 ## The optional `blend` field
 Set `blend` when a phrase is habitually **slurred in quick speech** so it doesn't sound like

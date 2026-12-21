@@ -301,7 +301,33 @@
       },
       {
         "id": "reacting",
-        "label": "反应 · Reacting"
+        "label": "反应 · Reacting",
+        "kinds": [
+          {
+            "id": "agree",
+            "label": "Agreeing"
+          },
+          {
+            "id": "surprise",
+            "label": "Surprise"
+          },
+          {
+            "id": "realise",
+            "label": "Working it out"
+          },
+          {
+            "id": "pushback",
+            "label": "Pushing back"
+          },
+          {
+            "id": "grumble",
+            "label": "Fed up"
+          },
+          {
+            "id": "describe",
+            "label": "Describing people and situations"
+          }
+        ]
       },
       {
         "id": "hedging",
@@ -440,7 +466,8 @@
         "note": "Friendly disbelief — you don't buy what someone just said. Fine with mates, sharp with a stranger.",
         "example": "得了吧，你上次也这么说。",
         "example_pinyin": "Déle ba, nǐ shàng cì yě zhème shuō.",
-        "example_translation": "Come off it, you said that last time too."
+        "example_translation": "Come off it, you said that last time too.",
+        "kind": "pushback"
       },
       {
         "hanzi": "可不是嘛",
@@ -450,7 +477,8 @@
         "note": "Looks like a negative and means the opposite — wholehearted agreement. A rhetorical \"isn't that just the truth\".",
         "example": "——今年太热了。——可不是嘛！",
         "example_pinyin": "—Jīnnián tài rè le. —Kě bùshì ma!",
-        "example_translation": "\"It's been so hot this year.\" \"Tell me about it!\""
+        "example_translation": "\"It's been so hot this year.\" \"Tell me about it!\"",
+        "kind": "agree"
       },
       {
         "hanzi": "你别说",
@@ -460,7 +488,8 @@
         "note": "Despite meaning \"don't say\", it concedes that someone has a point — usually one you didn't expect to agree with.",
         "example": "你别说，这么一改还真好看。",
         "example_pinyin": "Nǐ bié shuō, zhème yì gǎi hái zhēn hǎokàn.",
-        "example_translation": "You know what, it actually does look better like that."
+        "example_translation": "You know what, it actually does look better like that.",
+        "kind": "agree"
       },
       {
         "hanzi": "不至于吧",
@@ -470,7 +499,8 @@
         "note": "Pushes back on an overreaction — you think someone is taking it further than the situation warrants.",
         "example": "不至于吧，有那么夸张吗？",
         "example_pinyin": "Bù zhìyú ba, yǒu nàme kuāzhāng ma?",
-        "example_translation": "Surely not — is it really that dramatic?"
+        "example_translation": "Surely not — is it really that dramatic?",
+        "kind": "pushback"
       },
       {
         "hanzi": "你懂的",
@@ -480,7 +510,8 @@
         "note": "A knowing wink that skips the explanation, usually because saying it outright would be indiscreet.",
         "example": "他为什么升职，你懂的。",
         "example_pinyin": "Tā wèishénme shēngzhí, nǐ dǒng de.",
-        "example_translation": "Why he got promoted — well, you know."
+        "example_translation": "Why he got promoted — well, you know.",
+        "kind": "agree"
       },
       {
         "hanzi": "我寻思",
@@ -490,7 +521,8 @@
         "note": "Northern and folksy. Went meme-ish online, so younger speakers often use it with a knowing grin rather than straight.",
         "example": "我寻思这事儿不太对啊。",
         "example_pinyin": "Wǒ xúnsi zhè shìr bú tài duì a.",
-        "example_translation": "Way I see it, something's off here."
+        "example_translation": "Way I see it, something's off here.",
+        "kind": "realise"
       },
       {
         "hanzi": "那可不",
@@ -500,7 +532,8 @@
         "note": "Another northern emphatic yes that is shaped like a no. Punchier and more regional than 可不是嘛.",
         "example": "——他厨艺不错。——那可不！",
         "example_pinyin": "—Tā chúyì búcuò. —Nà kě bù!",
-        "example_translation": "\"He's a decent cook.\" \"Too right he is!\""
+        "example_translation": "\"He's a decent cook.\" \"Too right he is!\"",
+        "kind": "agree"
       },
       {
         "hanzi": "有点那个",
@@ -622,7 +655,8 @@
             "note": "沪江《每日一句 Chinese Colloquial Phrases——别提了》",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "grumble"
       },
       {
         "hanzi": "也就是说",
@@ -690,7 +724,8 @@
             "note": "百度百科“真的假的”词条",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "surprise"
       },
       {
         "hanzi": "不会吧",
@@ -707,7 +742,8 @@
             "note": "萌娘百科“不会吧(网络用语)”— 含“不会吧不会吧”阴阳怪气用法",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "surprise"
       },
       {
         "hanzi": "我去",
@@ -724,7 +760,8 @@
             "note": "搜狗百科“我去(网络用语)”词条",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "surprise"
       },
       {
         "hanzi": "不是",
@@ -741,7 +778,8 @@
             "note": "《话语标记“不是”“没有”的对比研究综述》(仝佳芸)",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "pushback"
       },
       {
         "hanzi": "不好说",
@@ -1353,7 +1391,8 @@
             "note": "Research on affirmative rhetorical responses, with conversational examples.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "agree"
       },
       {
         "hanzi": "那还用说",
@@ -1370,7 +1409,8 @@
             "note": "Research distinguishes emphatic agreement from accepting requests and making commitments.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "agree"
       },
       {
         "hanzi": "瞧你说的",
@@ -1387,7 +1427,8 @@
             "note": "Corpus study of the response marker and its challenges to assumptions or wording.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "pushback"
       },
       {
         "hanzi": "想得美",
@@ -1404,7 +1445,8 @@
             "note": "Teaching resource contrasts blunt and polite refusals and flags sarcasm.",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "pushback"
       },
       {
         "hanzi": "少来这套",
@@ -1421,7 +1463,8 @@
             "note": "Bilingual dialogue explaining the expression as rejecting an excuse.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "pushback"
       },
       {
         "hanzi": "我说呢",
@@ -1438,7 +1481,8 @@
             "note": "Native-language explanation and dialogues for realisation after receiving new information.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "realise"
       },
       {
         "hanzi": "敢情",
@@ -1455,7 +1499,8 @@
             "note": "Corpus research on colloquial sum-up markers and their surprise or criticism.",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "realise"
       },
       {
         "hanzi": "合着",
@@ -1472,7 +1517,8 @@
             "note": "Research using spoken corpora examines conclusion-drawing with dissatisfaction.",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "realise"
       },
       {
         "hanzi": "闹了半天",
@@ -1489,7 +1535,8 @@
             "note": "Spoken-corpus study of evaluative conclusions after preceding events.",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "realise"
       },
       {
         "hanzi": "是吧",
@@ -1506,7 +1553,8 @@
             "note": "Research contrasts the interactional functions of 是吗 and 是吧.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "agree"
       },
       {
         "hanzi": "是吗",
@@ -1523,7 +1571,8 @@
             "note": "Study of information reception, questions and interpersonal response functions.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "surprise"
       },
       {
         "hanzi": "就是嘛",
@@ -1540,7 +1589,8 @@
             "note": "BCC corpus example analyses 就是嘛 as aligning with another speaker.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "agree"
       },
       {
         "hanzi": "谁知道呢",
@@ -1557,7 +1607,8 @@
             "note": "Journal study using CCL and Weibo examples of 谁知道呢 as a conversational marker.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "realise"
       },
       {
         "hanzi": "那不然呢",
@@ -1574,7 +1625,8 @@
             "note": "Community explanation and dialogues illustrating pointed rhetorical replies.",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "pushback"
       },
       {
         "hanzi": "你说呢",
@@ -1591,7 +1643,8 @@
             "note": "Community dialogues show rhetorical rather than information-seeking use.",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "pushback"
       },
       {
         "hanzi": "这可是你说的",
@@ -1608,7 +1661,8 @@
             "note": "Native-speaker discussion of holding someone to their statement or permission.",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "pushback"
       },
       {
         "hanzi": "我说什么来着",
@@ -1625,7 +1679,8 @@
             "note": "Discussion of expressions used when an earlier prediction proves correct.",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "pushback"
       },
       {
         "hanzi": "开玩笑吧",
@@ -1642,7 +1697,8 @@
             "note": "Publisher dialogue notes explain disbelief rather than literal joking.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "surprise"
       },
       {
         "hanzi": "真有你的",
@@ -1659,7 +1715,8 @@
             "note": "Study of 真有你的 as a counter-expectation discourse marker.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "surprise"
       },
       {
         "hanzi": "好家伙",
@@ -1676,7 +1733,8 @@
             "note": "Corpus-based study of surprise, evaluation and discourse functions of 好家伙.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "surprise"
       },
       {
         "hanzi": "再说吧",
@@ -2443,7 +2501,8 @@
             "note": "Dictionary example sincerely praises a last-place marathon runner for finishing.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "describe"
       },
       {
         "hanzi": "仅供参考",
@@ -2494,7 +2553,8 @@
             "note": "Dictionary defines additional implied meaning and illustrates an apparently simple remark.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "describe"
       },
       {
         "hanzi": "点到为止",
@@ -2528,7 +2588,8 @@
             "note": "Dictionary distinguishes wrong taste, something amiss and feeling upset.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "grumble"
       },
       {
         "hanzi": "有情绪",
@@ -2545,7 +2606,8 @@
             "note": "Native-speaker discussion gives 你怎么总是有情绪 as the negative, moody sense.",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "describe"
       },
       {
         "hanzi": "上纲上线",
@@ -2562,7 +2624,8 @@
             "note": "Discusses historical ideological framing and modern examples that elevate small issues into principles.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "describe"
       },
       {
         "hanzi": "打太极",
@@ -2579,7 +2642,8 @@
             "note": "Language explanation illustrates a spokesperson avoiding a question by 打太极.",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "describe"
       },
       {
         "hanzi": "交学费",
@@ -2596,7 +2660,8 @@
             "note": "Extended-meaning section includes money, time and effort paid for experience; origin claims are not adopted.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "describe"
       },
       {
         "hanzi": "走过场",
@@ -2613,7 +2678,8 @@
             "note": "Dictionary defines perfunctory work focused only on outward form.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "describe"
       },
       {
         "hanzi": "打擦边球",
@@ -2630,7 +2696,8 @@
             "note": "Explains the sports image and figurative activity at the edges of rules.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "describe"
       },
       {
         "hanzi": "吃哑巴亏",
@@ -2647,7 +2714,8 @@
             "note": "Discussion of 吃 constructions explains loss that cannot be voiced or redressed.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "describe"
       },
       {
         "hanzi": "打预防针",
@@ -2681,7 +2749,8 @@
             "note": "Colloquial definition and example of withholding a skill.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "describe"
       },
       {
         "hanzi": "唱白脸 / 唱红脸",
@@ -2698,7 +2767,8 @@
             "note": "Language Weekly columnist explains the paired roles and cites real usage.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "describe"
       },
       {
         "hanzi": "说白了就是",
@@ -2873,7 +2943,8 @@
             "note": "Ministry of Education gives pronunciation, interesting sense and personal-interest examples.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "describe"
       },
       {
         "hanzi": "大夫 / 师傅",
@@ -2963,7 +3034,8 @@
             "note": "Lesson with conversational examples of concession.",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "agree"
       },
       {
         "hanzi": "可算",
@@ -2980,7 +3052,8 @@
             "note": "Research records 可算等着你咧 as finally getting the awaited result.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "grumble"
       },
       {
         "hanzi": "哪儿跟哪儿啊",
@@ -2997,7 +3070,8 @@
             "note": "School explanation and dialogue evidence for rejecting nonsense.",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "pushback"
       },
       {
         "hanzi": "没完了是吧",
@@ -3014,7 +3088,8 @@
             "note": "Public post uses 没完了是吧 as an annoyed complaint about repetition.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "pushback"
       },
       {
         "hanzi": "怪不得 / 怨不得",
@@ -3031,7 +3106,8 @@
             "note": "Dictionary records 怨不得 as 怪不得 and distinguishes its literal use.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "realise"
       },
       {
         "hanzi": "不见得",
@@ -3116,7 +3192,8 @@
             "note": "Ministry of Education dictionary notes 敢情 approval and gives 那敢情好.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "agree"
       },
       {
         "hanzi": "可不是咋的",
@@ -3133,7 +3210,8 @@
             "note": "Native-language explanation identifies agreement and Northeastern origin.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "agree"
       },
       {
         "hanzi": "得亏 / 多亏",
@@ -3184,7 +3262,8 @@
             "note": "Creator video title uses the closely matching 这叫什么事儿呢 as an exasperated reaction.",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "grumble"
       },
       {
         "hanzi": "不……白不……",
@@ -3474,7 +3553,8 @@
             "note": "Teaching dialogue where 至于吗 answers an extreme proposal",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "pushback"
       },
       {
         "hanzi": "没门儿",
@@ -3491,7 +3571,8 @@
             "note": "Lists 没门儿 among blunt refusals, with a warning about who you say it to",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "pushback"
       },
       {
         "hanzi": "没戏",
@@ -3508,7 +3589,8 @@
             "note": "Lesson gives 没戏 as slang for something that will not happen",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "grumble"
       },
       {
         "hanzi": "拉倒吧",
@@ -3530,7 +3612,8 @@
             "note": "Dictionary entry marked colloquial: forget about it",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "pushback"
       },
       {
         "hanzi": "多新鲜呢",
@@ -3547,7 +3630,8 @@
             "note": "Explains the reversed meaning and how much depends on tone",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "pushback"
       },
       {
         "hanzi": "拜托",
@@ -3564,7 +3648,8 @@
             "note": "Study of the newer disapproving use of 拜托 in spoken data",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "pushback"
       },
       {
         "hanzi": "切",
@@ -3586,7 +3671,8 @@
             "note": "Native speakers warn against using it to elders or superiors",
             "lang": "zh"
           }
-        ]
+        ],
+        "kind": "pushback"
       },
       {
         "hanzi": "哎呀 / 哎哟",
@@ -3603,7 +3689,8 @@
             "note": "Covers the anxious and the impatient uses of 哎呀 / 哎哟",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "surprise"
       },
       {
         "hanzi": "唉",
@@ -3620,7 +3707,8 @@
             "note": "Separates the sighing 唉 from the one that answers a call",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "grumble"
       },
       {
         "hanzi": "哦",
@@ -3637,7 +3725,8 @@
             "note": "Covers plain acknowledgement and the drawn-out sudden realisation",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "realise"
       },
       {
         "hanzi": "嚯",
@@ -3654,7 +3743,8 @@
             "note": "Describes 嚯 as surprise at something beyond expectation, commoner in the north",
             "lang": "en"
           }
-        ]
+        ],
+        "kind": "surprise"
       }
     ]
   }
