@@ -200,7 +200,7 @@
         "pinyin": "měngrán",
         "gloss": "abruptly, with force",
         "group": "sudden",
-        "note": "Sudden *and* forceful. Use it for a physical jerk of movement rather than for news arriving out of nowhere.",
+        "note": "Sudden and forceful. Use it for a physical jerk of movement rather than for news arriving out of nowhere.",
         "example": "他猛然回头，吓了我一跳。",
         "example_pinyin": "Tā měngrán huítóu, xià le wǒ yí tiào.",
         "example_translation": "He whipped round and gave me a fright."
@@ -479,7 +479,7 @@
         "group": "reacting",
         "note": "A knowing wink that skips the explanation, usually because saying it outright would be indiscreet.",
         "example": "他为什么升职，你懂的。",
-        "example_pinyin": "Tā wèishéme shēngzhí, nǐ dǒng de.",
+        "example_pinyin": "Tā wèishénme shēngzhí, nǐ dǒng de.",
         "example_translation": "Why he got promoted — well, you know."
       },
       {
@@ -515,12 +515,12 @@
       {
         "hanzi": "不是我说",
         "pinyin": "bùshì wǒ shuō",
-        "gloss": "not that I'm one to talk, but",
+        "gloss": "no offence, but…; I have to say",
         "group": "hedging",
         "note": "A pre-apology bolted onto criticism you fully intend to deliver anyway.",
         "example": "不是我说，你这字也太潦草了。",
         "example_pinyin": "Bùshì wǒ shuō, nǐ zhè zì yě tài liáocǎo le.",
-        "example_translation": "Not that I'm one to talk, but your handwriting is a disgrace."
+        "example_translation": "No offence, but your handwriting is a disgrace."
       },
       {
         "hanzi": "我觉得吧",
@@ -975,8 +975,8 @@
         "pinyin": "zǎ",
         "gloss": "= 怎么 / 怎么样; how, why, what's up",
         "group": "fast",
-        "note": "A northern (and Wu) contraction standing in for 怎么/怎么样 — 咋办 (what do we do), 咋了 (what's up / what happened), 咋回事. Marks you as northern and casual; historically a run-together of 做啥. Compare 啥 = 什么.",
-        "blend": "does the work of 怎么/做啥 in one clipped syllable, 'zǎ'.",
+        "note": "A northern contraction standing in for 怎么/怎么样 — 咋办 (what do we do), 咋了 (what's up / what happened), 咋回事. Marks you as northern and casual. Compare 啥 = 什么.",
+        "blend": "怎么 (zěnme) → 咋 (zǎ), one clipped syllable.",
         "example": "咋了？出啥事了？",
         "example_pinyin": "Zǎ le? Chū shá shì le?",
         "example_translation": "What's up? Something happen?",
@@ -1262,12 +1262,12 @@
       },
       {
         "hanzi": "你猜怎么着",
-        "pinyin": "nǐ cāi zěnmezhāo",
+        "pinyin": "nǐ cāi zěnmezhe",
         "gloss": "Guess what happened",
         "group": "opening",
-        "note": "Builds suspense before a surprising, amusing or irritating result. It is a storytelling invitation, not normally a serious demand to guess. Strongly colloquial, with a northern flavour; the speaker often gives the answer immediately after a brief pause.",
+        "note": "Builds suspense before a surprising, amusing or irritating result. It is a storytelling invitation, not normally a serious demand to guess. Strongly colloquial, with a northern flavour; the speaker often gives the answer immediately after a brief pause. You may also hear the last syllable as zhao.",
         "example": "你猜怎么着？他已经走了！",
-        "example_pinyin": "Nǐ cāi zěnmezhāo? Tā yǐjīng zǒu le!",
+        "example_pinyin": "Nǐ cāi zěnmezhe? Tā yǐjīng zǒu le!",
         "example_translation": "Guess what? He’d already left!",
         "sources": [
           {
@@ -2668,7 +2668,7 @@
       },
       {
         "hanzi": "留一手",
-        "pinyin": "liú yī shǒu",
+        "pinyin": "liú yì shǒu",
         "gloss": "Keep something back; save a trick for yourself.",
         "note": "Said when someone keeps part of their skill or method to themselves instead of revealing everything. It can imply sensible caution or a lack of generosity. The core image is holding back know-how, rather than simply telling a lie.",
         "group": "reacting",
@@ -3262,6 +3262,397 @@
             "url": "https://udn.com/news/story/120912/7560855",
             "note": "联合新闻网：陆网友讨论台湾人说话习惯，「是怎样」「不然是怎样」被视为台湾人的典型说法",
             "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "干什么",
+        "pinyin": "gàn shénme",
+        "gloss": "干嘛 (gànmá) — what are you doing?; what for?; what do you want?",
+        "group": "fast",
+        "note": "Extremely common in casual speech. 干嘛呢？ can be a friendly “what are you up to?”, while a clipped 干嘛？ when someone calls you is closer to “what?”. Before a verb it means “why on earth”: 你干嘛不早说. Often shows surprise or mild impatience, so choose 做什么 or 为什么 in polite settings. Also written 干吗, with the same second-tone má.",
+        "example": "—你干嘛呢？ —没干嘛，躺着呢。",
+        "example_pinyin": "—Nǐ gànmá ne? —Méi gànmá, tǎng zhe ne.",
+        "example_translation": "—What are you up to? —Nothing much, just lying down.",
+        "blend": "干什么 (gàn shénme) → 干嘛 (gànmá).",
+        "sources": [
+          {
+            "url": "https://chineselanguageteaching.blogspot.com/2009/02/and.html",
+            "note": "Explains 干吗 as the shortened spoken form of 干什么, read gàn má",
+            "lang": "en"
+          },
+          {
+            "url": "https://p8nda.com/dictionary/干嘛",
+            "note": "Usage notes on tone and the 干嘛 / 干吗 spellings",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "为什么",
+        "pinyin": "wèi shénme",
+        "gloss": "为啥 (wèishá) — why?; how come?",
+        "group": "fast",
+        "note": "The 啥 version of “why”. Northern in flavour but understood everywhere, and common in chat messages. It sounds warmer and less like an interrogation than a full 为什么. 干嘛 can also ask why, but usually suggests you find the action odd; 为啥 is more of a plain question.",
+        "example": "你为啥不早说？",
+        "example_pinyin": "Nǐ wèishá bù zǎo shuō?",
+        "example_translation": "Why didn’t you say so earlier?",
+        "blend": "什么 (shénme) → 啥 (shá), so 为什么 → 为啥 (wèishá).",
+        "sources": [
+          {
+            "url": "https://shuofa.pages.dev/real-chinese/why/",
+            "note": "Lists 为啥 as the casual choice among friends and family",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "什么时候",
+        "pinyin": "shénme shíhou",
+        "gloss": "啥时候 (shá shíhou) — when?",
+        "group": "fast",
+        "note": "A relaxed, northern-flavoured way to ask “when”, common in speech and texts. It asks loosely about any point in time; use 几点 when you want a clock time. Fine with friends and family, but choose 什么时候 with a client or in anything formal.",
+        "example": "你啥时候回来？",
+        "example_pinyin": "Nǐ shá shíhou huílái?",
+        "example_translation": "When are you back?",
+        "blend": "什么 (shénme) → 啥 (shá); 时候 keeps its light hou.",
+        "sources": [
+          {
+            "url": "https://shuofa.pages.dev/real-chinese/when/",
+            "note": "Describes 啥时候 as the northern casual form of 什么时候",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "告诉",
+        "pinyin": "gàosu",
+        "gloss": "告儿 (gàor) — tell",
+        "group": "fast",
+        "note": "Beijing speech swallows the second syllable of 告诉 and leaves an r. You will mostly hear it in 我告儿你, “I’m telling you”. That phrase can sound like a wagging finger, so learners do best to recognise it and keep 告诉 or 我跟你说 for their own use.",
+        "example": "我告儿你，这事儿没完！",
+        "example_pinyin": "Wǒ gàor nǐ, zhè shìr méi wán!",
+        "example_translation": "I’m telling you, this isn’t over!",
+        "blend": "告诉 (gàosu) → 告儿 (gàor).",
+        "sources": [
+          {
+            "url": "https://chinese-forums.com/forums/topic/284-contractions-in-chinese",
+            "note": "Speakers discuss 我告儿你 as classic Beijing speech and how harsh it can sound",
+            "lang": "en"
+          },
+          {
+            "url": "https://ntireader.org/words/120493.html",
+            "note": "Dictionary entry: 告儿 gàor, spoken, “to tell”",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "这个时候 / 那个时候",
+        "pinyin": "zhège shíhou / nàge shíhou",
+        "gloss": "这会儿 / 那会儿 (zhèhuìr / nàhuìr) — right now / back then",
+        "group": "fast",
+        "note": "Chatty stand-ins for “at this time” and “at that time”. 这会儿 points to the present moment; 那会儿 usually opens a memory. They are separate colloquial words rather than a strict sound merger, but they do the same shortening job. Informal, with a northern flavour in 这会儿.",
+        "example": "那会儿我们还没手机呢。",
+        "example_pinyin": "Nàhuìr wǒmen hái méi shǒujī ne.",
+        "example_translation": "Back then we didn’t even have mobiles.",
+        "sources": [
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/register/spoken-contractions",
+            "note": "Lists 这会儿 and 那会儿 as informal equivalents of 这个时候 and 那个时候",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "这个 / 那个",
+        "pinyin": "zhège / nàge",
+        "gloss": "zhèige / nèige — this one / that one",
+        "group": "fast",
+        "note": "The characters stay the same but the vowel often shifts in speech. The usual explanation is that 这一 and 那一 fused into zhèi and nèi before a measure word: 这个, 那本, 那天. Both readings are normal. Do not carry the change over to 这是 and 那是, which stay zhè shì and nà shì.",
+        "example": "我要那个，不要这个。",
+        "example_pinyin": "Wǒ yào nèige, bú yào zhèige.",
+        "example_translation": "I want that one, not this one.",
+        "blend": "这一 (zhè yī) → zhèi; 那一 (nà yī) → nèi.",
+        "sources": [
+          {
+            "url": "https://chinese-forums.com/forums/topic/284-contractions-in-chinese",
+            "note": "Speakers discuss zhèi / nèi as spoken forms from 这一 / 那一",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "多少钱",
+        "pinyin": "duōshao qián",
+        "gloss": "duōr qián — how much is it?",
+        "group": "fast",
+        "note": "At a market stall the sh of 多少 may vanish, leaving something like duōr or duō’ao before 钱. Listeners describe the exact sound differently, and it varies by region, so treat this as a listening clue rather than a pronunciation to copy. In writing it is still 多少钱.",
+        "example": "老板，这个多少钱？",
+        "example_pinyin": "Lǎobǎn, zhège duōshao qián?",
+        "example_translation": "Hi, how much is this one?",
+        "blend": "多少 (duōshao) → roughly ‘duōr’ or ‘duō’ao’ + qián.",
+        "sources": [
+          {
+            "url": "https://chinese-forums.com/forums/topic/284-contractions-in-chinese",
+            "note": "Speakers compare the shortened 多少钱 they hear in Beijing, Wuhan, Kunming and Taiwan",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "西红柿",
+        "pinyin": "xīhóngshì",
+        "gloss": "凶柿 (xiōngshì) — tomato",
+        "group": "fast",
+        "note": "The best-known example of Beijing 吞音, “swallowed sounds”: three syllables become two. 胸是炒鸡蛋, a joke spelling of 西红柿炒鸡蛋, went round the internet as a parody of fast Beijing speech. The funny spellings are for laughs, but the squeeze itself is real. Order it as 西红柿 and nobody will blink.",
+        "example": "来个西红柿炒鸡蛋。",
+        "example_pinyin": "Lái ge xīhóngshì chǎo jīdàn.",
+        "example_translation": "I’ll have the scrambled eggs with tomato.",
+        "blend": "西红柿 (xīhóngshì) → 凶柿 (xiōngshì).",
+        "sources": [
+          {
+            "url": "https://m.huanqiu.com/article/9CaKrnJXgHB",
+            "note": "News piece on the viral list of swallowed Beijing words",
+            "lang": "zh"
+          },
+          {
+            "url": "https://www.aisixiang.com/data/38756.html",
+            "note": "Essay explaining how the sounds of 西 and 红 merge",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "不知道",
+        "pinyin": "bù zhīdào",
+        "gloss": "不日道 (bù rì dào), roughly ‘bùrdào’ — don’t know",
+        "group": "fast",
+        "note": "In fast Beijing speech the zhī in the middle shrinks to little more than an r. 不日道 is a joke spelling of that sound. It is different from 不造: this one is what a quick speaker really sounds like, while 不造 is a cute spelling mainly used online.",
+        "example": "—他去哪儿了？ —不知道啊。",
+        "example_pinyin": "—Tā qù nǎr le? —Bù zhīdào a.",
+        "example_translation": "—Where’s he gone? —Dunno.",
+        "blend": "不知道 (bù zhīdào) → ‘bùrdào’.",
+        "sources": [
+          {
+            "url": "https://languagelog.ldc.upenn.edu/nll/?p=42657",
+            "note": "Includes “don’t know” among examples of slurred Beijing speech",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "咱们",
+        "pinyin": "zánmen",
+        "gloss": "咱 (zán) — we, including you",
+        "group": "fast",
+        "note": "The short form drops 们 but keeps the point of 咱们: the listener is included. 咱走吧 means “let’s go, you and me”, while 我们 can leave the listener out. Informal and northern. It makes a suggestion sound friendly, as though you are already on the same side.",
+        "example": "时间不早了，咱走吧。",
+        "example_pinyin": "Shíjiān bù zǎo le, zán zǒu ba.",
+        "example_translation": "It’s getting late. Let’s go.",
+        "blend": "咱们 (zánmen) → 咱 (zán).",
+        "sources": [
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/register/spoken-contractions",
+            "note": "Lists 咱 as informal, northern and inclusive, unlike 我们",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "至于吗",
+        "pinyin": "zhìyú ma",
+        "gloss": "Is it really that serious?; no need for that",
+        "group": "reacting",
+        "note": "A rhetorical question aimed at an overreaction. The expected answer is no. It is blunter than 不至于吧, which leaves a little room for doubt, and it can feel dismissive to someone who is truly upset. 至于生这么大气吗 spells out what you think is over the top.",
+        "example": "就迟到两分钟，至于吗？",
+        "example_pinyin": "Jiù chídào liǎng fēnzhōng, zhìyú ma?",
+        "example_translation": "I’m two minutes late. Is it really that big a deal?",
+        "sources": [
+          {
+            "url": "https://web.duke.edu/chinesesoc/namebrand/nact03.html",
+            "note": "Teaching dialogue where 至于吗 answers an extreme proposal",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "没门儿",
+        "pinyin": "méi ménr",
+        "gloss": "No way!; not a chance",
+        "group": "reacting",
+        "note": "A flat refusal: there is no door, so there is no way in. Stronger than 不行 and very informal. Between friends it can be playful, but it leaves no room for negotiation. 想得美 mocks the hope behind the request; 没门儿 simply shuts it down.",
+        "example": "—再借我一百呗。 —没门儿！",
+        "example_pinyin": "—Zài jiè wǒ yìbǎi bei. —Méi ménr!",
+        "example_translation": "—Lend me another hundred? —Not a chance!",
+        "sources": [
+          {
+            "url": "https://www.digmandarin.com/?p=14824",
+            "note": "Lists 没门儿 among blunt refusals, with a warning about who you say it to",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "没戏",
+        "pinyin": "méi xì",
+        "gloss": "No chance; it’s not going to happen",
+        "group": "reacting",
+        "note": "Gives your verdict that something has no hope of working out. Unlike 没门儿, which refuses a request, 没戏 judges the odds: a job, a date, a late ticket. 有戏 is the hopeful opposite, “this could work”. Casual, and a little deflating to hear.",
+        "example": "这么晚才报名，我看没戏了。",
+        "example_pinyin": "Zhème wǎn cái bàomíng, wǒ kàn méi xì le.",
+        "example_translation": "Signing up this late? I don’t think there’s any chance.",
+        "sources": [
+          {
+            "url": "https://chineseclass101.com/lesson/mustknow-chinese-slang-words-phrases-24-chinese-slang-expressions-for-saying-no",
+            "note": "Lesson gives 没戏 as slang for something that will not happen",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "拉倒吧",
+        "pinyin": "lādǎo ba",
+        "gloss": "Oh, forget it; come off it",
+        "group": "reacting",
+        "note": "Has two jobs. As a reply to a claim, it means you do not believe a word of it, much like 得了吧. After a condition, 拉倒 means “then forget it”: 不去拉倒. Rougher than 算了 and often a bit huffy, so keep it for people you know well.",
+        "example": "—我明天开始早起。 —拉倒吧，你哪次起来了？",
+        "example_pinyin": "—Wǒ míngtiān kāishǐ zǎo qǐ. —Lādǎo ba, nǐ nǎ cì qǐlái le?",
+        "example_translation": "—I’m getting up early from tomorrow. —Come off it, when have you ever managed that?",
+        "sources": [
+          {
+            "url": "https://chineseclass101.com/lesson/mustknow-chinese-slang-words-phrases-24-chinese-slang-expressions-for-saying-no",
+            "note": "Lesson: used when you reject what someone says as ridiculous",
+            "lang": "en"
+          },
+          {
+            "url": "https://dictionary.writtenchinese.com/worddetail/ladao/10964/3/1",
+            "note": "Dictionary entry marked colloquial: forget about it",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "多新鲜呢",
+        "pinyin": "duō xīnxian ne",
+        "gloss": "Well, obviously; what else would you expect?",
+        "group": "reacting",
+        "note": "Sarcastic Beijing speech. The words say “how novel!”, but the meaning is the reverse: this is nothing new and hardly needs saying. Tone does all the work, so it is easy to take literally. Sharper than 那还用说, which can be warm.",
+        "example": "—冬天真冷啊。 —多新鲜呢！",
+        "example_pinyin": "—Dōngtiān zhēn lěng a. —Duō xīnxian ne!",
+        "example_translation": "—Winter’s really cold. —You don’t say!",
+        "sources": [
+          {
+            "url": "https://languagelog.ldc.upenn.edu/nll/?p=40242",
+            "note": "Explains the reversed meaning and how much depends on tone",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "拜托",
+        "pinyin": "bàituō",
+        "gloss": "Oh, please; come on",
+        "group": "reacting",
+        "note": "Still a polite “please, could you” when asking a favour. As a reaction, though, it protests: you find what someone said or did unreasonable and want them to stop. English “oh, please” splits the same way. A sigh or stressed 拜托 usually signals the complaining use.",
+        "example": "拜托，这都几点了，你还没起床？",
+        "example_pinyin": "Bàituō, zhè dōu jǐ diǎn le, nǐ hái méi qǐchuáng?",
+        "example_translation": "Oh, come on. Look at the time, and you’re still not up?",
+        "sources": [
+          {
+            "url": "https://aichiu.repo.nii.ac.jp/record/10483/files/8_07_%E7%89%9B%E5%BD%AC_C.pdf",
+            "note": "Study of the newer disapproving use of 拜托 in spoken data",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "切",
+        "pinyin": "qiè",
+        "gloss": "Pfft; yeah, right",
+        "group": "reacting",
+        "note": "A short puff of contempt or disbelief, not the verb “to cut”. It says you are unimpressed or do not buy it. Friends use it as teasing, often with a laugh. It is rude to elders, teachers or a boss, because it brushes the other person off without an argument.",
+        "example": "—我一口气能跑十公里。 —切，谁信啊。",
+        "example_pinyin": "—Wǒ yìkǒuqì néng pǎo shí gōnglǐ. —Qiè, shéi xìn a.",
+        "example_translation": "—I can run ten kilometres without stopping. —Pfft, who’s going to believe that?",
+        "sources": [
+          {
+            "url": "https://www.italki.com/en/post/question-114026",
+            "note": "Native speakers explain the dismissive 切",
+            "lang": "zh"
+          },
+          {
+            "url": "https://www.italki.com/post/question-394335",
+            "note": "Native speakers warn against using it to elders or superiors",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "哎呀 / 哎哟",
+        "pinyin": "āiyā / āiyō",
+        "gloss": "Oh no!; oh, come on!; ouch!",
+        "group": "reacting",
+        "note": "The all-purpose yelp. It covers a sudden “oh no, I forgot”, impatience with someone who will not stop, and playful fussing. 哎哟 is also the usual sound for pain. Length and pitch carry the mood: short for a shock, dragged out for a grumble.",
+        "example": "哎呀，我忘带钥匙了！",
+        "example_pinyin": "Āiyā, wǒ wàng dài yàoshi le!",
+        "example_translation": "Oh no, I’ve forgotten my keys!",
+        "sources": [
+          {
+            "url": "https://www.italki.com/en/article/105?",
+            "note": "Covers the anxious and the impatient uses of 哎呀 / 哎哟",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "唉",
+        "pinyin": "ài",
+        "gloss": "Sigh…; oh dear",
+        "group": "reacting",
+        "note": "A sigh written down. It shows sadness, worry or giving in, often before bad news or a complaint. If a friend sends you just 唉, asking 怎么了 is the natural reply. A different use answers someone calling your name, with none of the gloom.",
+        "example": "唉，又要加班了。",
+        "example_pinyin": "Ài, yòu yào jiābān le.",
+        "example_translation": "Sigh. Working late again.",
+        "sources": [
+          {
+            "url": "https://www.italki.com/en/article/105?",
+            "note": "Separates the sighing 唉 from the one that answers a call",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "哦",
+        "pinyin": "ò",
+        "gloss": "Oh, I see; oh, right",
+        "group": "reacting",
+        "note": "Shows that information has landed. Drawn out, it is the sound of something finally making sense. Short and flat it just means “noted”. In messages, a lone 哦 can come across as cold or uninterested, so 好的 or 哦哦 often feels friendlier.",
+        "example": "哦——原来你们早就认识啊。",
+        "example_pinyin": "Ò—yuánlái nǐmen zǎo jiù rènshi a.",
+        "example_translation": "Ohhh, so you two already knew each other.",
+        "sources": [
+          {
+            "url": "https://www.italki.com/en/article/123?",
+            "note": "Covers plain acknowledgement and the drawn-out sudden realisation",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "嚯",
+        "pinyin": "huò",
+        "gloss": "Whoa!; would you look at that",
+        "group": "reacting",
+        "note": "A burst of surprise when something is bigger, better or more than you expected. More common in the north. It usually comes right before you comment on what you have just seen. Shorter than 好家伙 and does a similar job.",
+        "example": "嚯，这么多人！",
+        "example_pinyin": "Huò, zhème duō rén!",
+        "example_translation": "Whoa, what a crowd!",
+        "sources": [
+          {
+            "url": "https://www.italki.com/en/article/123?",
+            "note": "Describes 嚯 as surprise at something beyond expectation, commoner in the north",
+            "lang": "en"
           }
         ]
       }
