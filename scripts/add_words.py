@@ -2,7 +2,9 @@
 """Append new vocab entries to vocab.json — validates, dedupes, then writes.
 
 Usage:
-    python3 scripts/add_words.py <new-entries.json> [<db.json>]
+    python3 scripts/add_words.py [--check] <new-entries.json> [<db.json>]
+
+--check validates and reports without writing anything.
 
 <new-entries.json> is a JSON array (or single object) of candidate entries in
 the schema documented in DAILY_FETCH.md. <db.json> defaults to vocab.json in
@@ -19,6 +21,9 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import check_pinyin  # noqa: E402
+
 # String fields — every one required and non-empty. `sources` is handled
 # separately below because it is an array, not a string.
 REQUIRED = [
@@ -27,6 +32,9 @@ REQUIRED = [
     "category", "date_added",
 ]
 SHORT_MAX = 60  # characters; it has to fit a quiz button on a phone
+CONTEXT_MAX = 900  # characters; the whole story shows on the card, so keep it readable
+# Pages whose content changes by the hour: fine as a trend sighting, useless as proof.
+LIVE_BOARD = re.compile(r"top\.baidu\.com/board|s\.weibo\.com/top|douyin\.com/hot")
 CATEGORIES = {"slang", "social", "meme", "abbreviation", "news", "chengyu"}
 SOURCE_LANGS = {"zh", "en"}
 
@@ -107,6 +115,14 @@ def validate(entry, i):
     if "printed" in entry and not (isinstance(entry["printed"], str)
                                    and re.fullmatch(r"\d{4}-\d{2}-\d{2}", entry["printed"])):
         errs.append(f"entry {i} ({entry['hanzi']}): printed must be YYYY-MM-DD when present")
+    if len(entry["context"]) > CONTEXT_MAX:
+        errs.append(f"entry {i} ({entry['hanzi']}): 'context' is {len(entry['context'])} characters, max {CONTEXT_MAX} — cut it")
+    if len(re.findall(r"[\u3400-\u9fff]", entry["context"])) > len(entry["context"]) * 0.4:
+        errs.append(f"entry {i} ({entry['hanzi']}): 'context' must be written in English")
+    if any("[[" in entry[f] for f in REQUIRED):
+        errs.append(f"entry {i} ({entry['hanzi']}): write a deck word's hanzi, not a [[slug]] — the app shows it raw")
+    if all(LIVE_BOARD.search(s["url"]) for s in entry["sources"]):
+        errs.append(f"entry {i} ({entry['hanzi']}): the only source is a live hot-search board — add one that will still say this tomorrow")
     for f in ("pinyin", "example_pinyin"):
         if re.search(r"[a-zA-Zü]\d", entry[f]):
             errs.append(f"entry {i} ({entry['hanzi']}): '{f}' looks like tone numbers — "
@@ -117,10 +133,12 @@ def validate(entry, i):
 
 
 def main():
-    if len(sys.argv) < 2:
+    args = [a for a in sys.argv[1:] if a != "--check"]
+    dry_run = "--check" in sys.argv
+    if not args:
         fail(__doc__.strip())
-    new_path = Path(sys.argv[1])
-    db_path = Path(sys.argv[2]) if len(sys.argv) > 2 else Path(__file__).parent.parent / "vocab.json"
+    new_path = Path(args[0])
+    db_path = Path(args[1]) if len(args) > 1 else Path(__file__).parent.parent / "vocab.json"
 
     try:
         candidates = json.loads(new_path.read_text(encoding="utf-8"))
@@ -137,9 +155,26 @@ def main():
         fail(f"cannot parse {db_path}: {e}")
 
     errs = [e for i, c in enumerate(candidates, 1) for e in validate(c, i)]
+    queries = []
+    if not errs:
+        if check_pinyin.pinyin is None:
+            print("WARNING: pinyin not checked — run `pip install pypinyin` and try again")
+        else:
+            for i, c in enumerate(candidates, 1):
+                bad, ask = check_pinyin.check_entry(c)
+                errs += [f"entry {i} ({c['hanzi']}): {x}" for x in bad]
+                queries += [f"{c['hanzi']}: {x}" for x in ask]
+        queries += [f"{c['hanzi']}: only one source — find a second if you can" for c in candidates if len(c["sources"]) == 1]
+        queries += [f"{c['hanzi']}: 'short' is the same as {e['hanzi']}'s — reword it" for c in candidates for e in db
+                    if e["hanzi"] != c["hanzi"] and norm(e.get("short", "")) == norm(c["short"])]
     if errs:
         print("\n".join(errs))
-        fail("schema validation failed — nothing written")
+        fail("validation failed — nothing written")
+    if queries:
+        print("PLEASE CHECK (may be fine):\n  " + "\n  ".join(queries))
+    if dry_run:
+        print(f"check only: {len(candidates)} entr{'y' if len(candidates) == 1 else 'ies'} valid, nothing written")
+        return
 
     ids = {norm(e["id"]) for e in db}
     hanzi = {norm(e["hanzi"]) for e in db}
