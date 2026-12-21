@@ -240,6 +240,7 @@ Use the existing categories: usually `slang`; `abbreviation` for pinyin-initial 
   "hanzi": "汉字 / term",
   "pinyin": "pīnyīn with tone marks",
   "literal": "morpheme-by-morpheme gloss",
+  "short": "plain-English gloss, max 60 characters, no hanzi",
   "meaning": "what it actually means and how it's used (English)",
   "meaning_zh": "the same explanation written in Mandarin (简体中文)",
   "example": "a natural example sentence in Chinese",
@@ -253,6 +254,11 @@ Use the existing categories: usually `slang`; `abbreviation` for pinyin-initial 
   ]
 }
 ```
+`short` is what a learner sees first: on the study card, in Browse and as the quiz answer. Write the
+quickest honest gloss ("to slack off at work", "a cheaper dupe"), in lower case with no full stop. No
+hanzi or pinyin, since it would give away the quiz answer, and don't reuse another entry's wording.
+Nuance belongs in `meaning`.
+
 `sources` is a JSON **array of one or more objects**, each the evidence behind the term and its
 example. Every source object has three required fields:
 - `url` — an http(s) link to the evidence.

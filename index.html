@@ -2,366 +2,348 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#c0392b" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#143f9e" />
   <title>网语 · Netizen Vocab</title>
   <link rel="manifest" href="manifest.webmanifest" />
   <style>
+    /* Look: a 2000s Chinese net-café desktop. Panels are windows, the nav is the
+       taskbar, and a study card is a message in a chat room. */
     :root {
-      --red: #c0392b;
-      --gold: #b8860b;
-      --ink: #1a1a1a;
-      --paper: #faf7f2;
-      --card: #ffffff;
-      --muted: #6b7280;
-      --line: #ececec;
-      --good: #2f9e44;
-      --ok: #f59f00;
-      --hard: #e8590c;
-      --again: #868e96;
-      --new: #adb5bd;
-      --learning: #f59f00;
-      --known: #2f9e44;
-      --t1: #e03131; --t2: #f08c00; --t3: #2f9e44; --t4: #3b5bdb; --t0: #868e96;
-      --shadow: 0 6px 24px rgba(0,0,0,.08);
+      color-scheme: light dark;
+      --desk: #2b7a84; --desk2: #1f626c;
+      --face: #e6e3d8; --hi: #ffffff; --lo: #8d8a7e; --edge: #3f3d36;
+      --title1: #143f9e; --title2: #4c8fe0;
+      --red: #c22a1b; --gold: #8a6100; --ink: #17171a;
+      --paper: #e6e3d8; --card: #ffffff; --muted: #5a5a57; --line: #c9c6ba;
+      --sticky: #ffe768; --stickyink: #3a3000;
+      --good: #23803a; --ok: #b56b00; --hard: #cc4a08; --again: #5f6872;
+      --new: #9a9a94; --learning: #d98400; --known: #23803a;
+      --t1: #cf2626; --t2: #a86400; --t3: #23803a; --t4: #2f4fcf; --t0: #6d6d6a;
+      --ui: Tahoma, Verdana, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+      --read: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --ink: #f2efe9; --paper: #16130f; --card: #221d17;
-        --muted: #9a9187; --line: #33291f; --shadow: 0 6px 24px rgba(0,0,0,.4);
-        --gold: #d4a72c;
-        --t1: #ff6b6b; --t2: #ffa94d; --t3: #51cf66; --t4: #748ffc; --t0: #adb5bd;
+        --desk: #12242f; --desk2: #0b1922;
+        --face: #2f3943; --hi: #566472; --lo: #161d24; --edge: #05090c;
+        --title1: #153a86; --title2: #2f6cb8;
+        --red: #ff7a68; --gold: #e5b94a; --ink: #eef1f3;
+        --paper: #2f3943; --card: #1b232b; --muted: #a9b4bd; --line: #435160;
+        --sticky: #d9bd3f; --stickyink: #2a2200;
+        --good: #5fce7a; --ok: #ffb648; --hard: #ff9155; --again: #aeb9c3;
+        --known: #5fce7a; --learning: #ffb648; --new: #7d8993;
+        --t1: #ff7b7b; --t2: #ffb052; --t3: #62d67d; --t4: #92a8ff; --t0: #b3bcc4;
       }
     }
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     html, body { margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
-      background: var(--paper);
-      color: var(--ink);
-      height: 100vh; height: 100dvh;
-      display: flex; flex-direction: column; overflow: hidden;
+      font-family: var(--read); color: var(--ink);
+      background: var(--desk);
+      background-image: radial-gradient(var(--desk2) 1px, transparent 1.4px); background-size: 6px 6px;
+      height: 100vh; height: 100dvh; display: flex; flex-direction: column; overflow: hidden;
     }
+    button, input, select, textarea { font-family: var(--ui); }
+    :focus-visible { outline: 2px dotted var(--ink); outline-offset: -5px; }
+    svg { display: block; }
+
+    /* bevels: raised things can be pressed, sunken things hold content */
+    .panel, .card, .q-card, .drop-card, .item, header, .taskbar, .sidebar, .grades,
+    .tab, .grade, .chip, .opt, .speak, .sb-item, button.primary, button.ghost, .export-btn, .more-btn, .options summary {
+      border: 1px solid var(--edge); border-radius: 0;
+      box-shadow: inset 1px 1px 0 var(--hi), inset -1px -1px 0 var(--lo);
+    }
+    .tab.active, button:not(:disabled):not(.bare):active, .chip.active, .options[open] summary {
+      box-shadow: inset 1px 1px 0 var(--lo), inset -1px -1px 0 var(--hi);
+    }
+    .sunk, .search, select, .dash-count, .backup-area, .chatlog {
+      border: 1px solid var(--lo); border-radius: 0; box-shadow: inset 1px 1px 0 var(--edge); background: var(--card); color: var(--ink);
+    }
+
     header {
-      padding: max(env(safe-area-inset-top), 14px) 18px 10px;
-      display: flex; align-items: center; justify-content: space-between;
-      border-bottom: 1px solid var(--line);
-      background: var(--paper); z-index: 5;
+      padding: calc(env(safe-area-inset-top) + 7px) 12px 7px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      background: linear-gradient(90deg, var(--title1), var(--title2)); color: #fff; z-index: 5; border-width: 0 0 1px;
     }
-    .brand { display: flex; align-items: baseline; gap: 8px; }
-    .brand h1 { font-size: 20px; margin: 0; letter-spacing: .5px; }
-    .brand .en { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 1.5px; }
-    .stats { font-size: 12px; color: var(--muted); text-align: right; line-height: 1.45; }
-    .stats b { color: var(--red); font-size: 15px; }
+    .brand { display: flex; align-items: center; gap: 8px; }
+    .brand h1 { font-size: 17px; margin: 0; }
+    .brand .en { font: 12px var(--ui); opacity: .9; }
+    .stats { font: 12px/1.4 var(--ui); text-align: right; }
+    .stats b { font-size: 14px; color: #ffe768; }
 
-    .tabs { display: flex; gap: 4px; padding: 8px 12px; border-bottom: 1px solid var(--line); background: var(--paper); }
+    /* title bars */
+    .panel > h3, .tbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      margin: 0 0 12px; padding: 6px 6px 6px 10px; min-height: 30px;
+      font: 700 13px/1.3 var(--ui); color: #fff; text-align: left;
+      background: linear-gradient(90deg, var(--title1), var(--title2));
+    }
+    .panel > h3::after, .tbar::after {
+      content: ''; flex: none; width: 48px; height: 16px;
+      background:
+        linear-gradient(#17171a,#17171a) 4px 10px/7px 2px no-repeat,
+        linear-gradient(#17171a,#17171a) 20px 4px/8px 2px no-repeat, linear-gradient(#17171a,#17171a) 20px 11px/8px 1px no-repeat,
+        linear-gradient(#17171a,#17171a) 20px 4px/1px 8px no-repeat, linear-gradient(#17171a,#17171a) 27px 4px/1px 8px no-repeat,
+        linear-gradient(45deg, transparent 44%, #17171a 44% 56%, transparent 56%) 36px 4px/8px 8px no-repeat,
+        linear-gradient(-45deg, transparent 44%, #17171a 44% 56%, transparent 56%) 36px 4px/8px 8px no-repeat,
+        linear-gradient(90deg, #dedbd0 15px, transparent 15px 16px, #dedbd0 16px 31px, transparent 31px 32px, #dedbd0 32px 47px, transparent 47px);
+    }
+
+    /* taskbar */
+    .taskbar {
+      display: flex; gap: 4px; padding: 5px 6px calc(5px + env(safe-area-inset-bottom)); background: var(--face);
+      border-width: 1px 0 0; flex-shrink: 0; z-index: 6;
+    }
     .tab {
-      flex: 1; border: none; background: none; color: var(--muted);
-      font-size: 13px; font-weight: 600; padding: 8px 2px; border-radius: 10px; cursor: pointer;
+      flex: 1; min-width: 0; background: var(--face); color: var(--ink); cursor: pointer;
+      font-size: 12px; min-height: 46px; padding: 4px 2px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
     }
-    .tab.active { background: color-mix(in srgb, var(--red) 12%, transparent); color: var(--red); }
+    .tab.active { background: var(--card); font-weight: 700; }
 
-    .progress-bar { height: 4px; background: var(--line); overflow: hidden; width: 100%; }
+    .progress-bar { height: 12px; background: var(--card); width: 100%; border-bottom: 1px solid var(--edge); padding: 2px; flex-shrink: 0; }
     .progress-bar.hidden { display: none; }
-    .progress-fill { height: 100%; background: var(--red); width: 0%; transition: width .3s ease; }
+    .progress-fill { height: 100%; width: 0%; transition: width .3s ease; background: repeating-linear-gradient(90deg, var(--title2) 0 8px, transparent 8px 10px); }
 
-    main { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; width: 100%; }
-    .wrap { width: 100%; max-width: 560px; margin: 0 auto; padding: 20px 16px; }
-    main.study .wrap { min-height: 100%; display: flex; flex-direction: column; justify-content: center; }
+    main { flex: 1; min-height: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; width: 100%; }
+    .wrap { width: 100%; max-width: 560px; margin: 0 auto; padding: 14px 12px 20px; }
 
-    .card {
-      background: var(--card); border-radius: 22px; box-shadow: var(--shadow);
-      width: 100%; padding: 28px 24px; text-align: center; border: 1px solid var(--line);
-      display: flex; flex-direction: column; gap: 14px; cursor: pointer; user-select: none;
-      transition: transform .15s ease; position: relative;
-    }
-    .card:active { transform: scale(.99); }
-    .cat {
-      align-self: center; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase;
-      color: var(--red); background: color-mix(in srgb, var(--red) 12%, transparent);
-      padding: 4px 12px; border-radius: 999px; font-weight: 700;
-    }
-    .cat.cat-chengyu { color: var(--gold); background: color-mix(in srgb, var(--gold) 16%, transparent); }
-    .hanzi { font-size: 50px; font-weight: 700; line-height: 1.1; margin: 4px 0; }
-    .pinyin { font-size: 20px; color: var(--muted); }
-    .tap-hint { font-size: 13px; color: var(--muted); margin-top: 6px; font-style: italic; }
-    .speak {
-      position: absolute; top: 14px; right: 14px;
-      border: 1px solid var(--line); background: var(--card); color: var(--muted);
-      width: 38px; height: 38px; border-radius: 50%; font-size: 17px; cursor: pointer;
-    }
-    .speak:active { filter: brightness(.9); }
-    .speak.inline { position: static; width: 30px; height: 30px; font-size: 14px; vertical-align: middle; margin-left: 6px; }
-    .back { display: none; text-align: left; }
-    .back.show { display: block; animation: fade .25s ease; }
-    @keyframes fade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    .panel { background: var(--face); padding: 0 14px 14px; margin-bottom: 12px; filter: drop-shadow(3px 3px 0 rgba(0,0,0,.22)); }
+    .panel > h3 { margin: 1px -13px 12px; }
+
+    /* the desk */
+    .desk { margin: 0 0 -1px; }
+    .desk svg { width: 100%; height: auto; }
+    .steam { animation: steam 3s ease-in-out infinite; }
+    @keyframes steam { 50% { transform: translateY(-3px); opacity: .35; } }
+
+    /* study: a message in a chat room */
+    .card, .q-card, .drop-card { background: var(--face); position: relative; filter: drop-shadow(3px 3px 0 rgba(0,0,0,.22)); }
+    .card { cursor: pointer; }
+    .card .tbar, .q-card .tbar, .drop-card .tbar { margin: 1px 1px 0; }
+    .chatlog { margin: 8px; padding: 12px; }
+    .sys { font: 12px/1.5 var(--ui); color: var(--muted); margin-bottom: 12px; }
+    .msg { display: grid; grid-template-columns: 36px minmax(0,1fr); gap: 4px 10px; margin: 0 0 14px; }
+    .msg:last-child { margin-bottom: 2px; }
+    .msg > svg { width: 36px; height: 36px; border: 1px solid var(--edge); grid-row: span 2; }
+    .who { font: 12px/1.4 var(--ui); color: var(--t4); font-weight: 700; }
+    .who.me { color: var(--t3); }
+    .hanzi { font-size: clamp(34px, 12vw, 50px); font-weight: 700; line-height: 1.18; overflow-wrap: anywhere; }
+    .hanzi.long { font-size: 28px; }
+    .pinyin { font-size: 19px; color: var(--muted); margin-top: 4px; }
+    .short { font-size: 20px; font-weight: 700; line-height: 1.35; }
+    .hl { background: var(--sticky); color: var(--stickyink); padding: 0 2px; }
+    .tap-hint { font: 14px var(--ui); color: var(--muted); padding: 2px 8px 12px; text-align: center; }
+    .undo-row { display: flex; justify-content: flex-end; margin-bottom: 8px; min-height: 36px; }
+    .cat { color: var(--red); font: 700 12px var(--ui); }
+    .cat-chengyu { color: var(--gold) !important; }
+
+    .speak { background: var(--face); color: var(--ink); width: 36px; height: 34px; font-size: 15px; cursor: pointer; padding: 0; }
+    .speak.inline { width: 34px; height: 30px; font-size: 14px; vertical-align: middle; margin-left: 6px; }
+    .back { display: none; }
+    .back.show { display: block; }
+
+    details.more { margin-top: 4px; border-top: 1px dotted var(--lo); padding-top: 4px; }
+    details.more summary { cursor: pointer; font: 700 14px var(--ui); color: var(--t4); padding: 9px 0; list-style-position: inside; }
     .row { margin: 12px 0; }
-    .label { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin-bottom: 3px; }
-    .meaning { font-size: 17px; line-height: 1.5; }
-    .meaning-zh { font-size: 16px; line-height: 1.6; margin-top: 5px; opacity: .92; }
-    .literal { font-size: 14px; color: var(--muted); font-style: italic; margin-top: 5px; }
+    .label { font: 700 12px var(--ui); color: var(--muted); margin-bottom: 3px; }
+    .meaning { font-size: 16px; line-height: 1.5; }
+    .meaning-zh { font-size: 16px; line-height: 1.6; margin-top: 5px; }
+    .literal { font-size: 14px; color: var(--muted); margin-top: 5px; }
     .ex-zh { font-size: 19px; line-height: 1.5; }
     .ex-py { font-size: 14px; color: var(--muted); margin-top: 2px; }
     .ex-en { font-size: 15px; margin-top: 4px; }
-    .context { font-size: 14px; line-height: 1.55; opacity: .85; }
+    .context { font-size: 15px; line-height: 1.55; }
     .divider { height: 1px; background: var(--line); margin: 6px 0; }
 
     .tone1 { color: var(--t1); } .tone2 { color: var(--t2); }
     .tone3 { color: var(--t3); } .tone4 { color: var(--t4); } .tone0 { color: var(--t0); }
 
-    .grades {
-      display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px;
-      width: 100%; max-width: 560px; margin: 0 auto; padding: 10px 16px calc(6px + env(safe-area-inset-bottom));
-      flex-shrink: 0; border-top: 1px solid var(--line); background: var(--paper);
-    }
-    .grade { border: none; border-radius: 14px; padding: 12px 6px; color: #fff; font-size: 14px; font-weight: 700; cursor: pointer; display: flex; flex-direction: column; gap: 2px; align-items: center; }
-    .grade small { font-weight: 500; font-size: 10px; opacity: .85; }
-    .grade:active { filter: brightness(.92); }
-    .g-again { background: var(--again); } .g-hard { background: var(--hard); }
-    .g-ok { background: var(--ok); } .g-good { background: var(--good); }
+    .grades { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; width: 100%; padding: 6px; flex-shrink: 0; background: var(--face); border-width: 1px 0 0; }
+    .grade { background: var(--face); color: var(--ink); padding: 8px 4px; font-size: 14px; font-weight: 700; cursor: pointer; display: flex; flex-direction: column; gap: 3px; align-items: center; min-height: 52px; border-top: 5px solid; }
+    .grade small { font-weight: 400; font-size: 12px; color: var(--muted); }
+    .g-again { border-top-color: var(--again); } .g-hard { border-top-color: var(--hard); }
+    .g-ok { border-top-color: var(--learning); } .g-good { border-top-color: var(--known); }
     .grades.hidden { display: none; }
 
-    .empty { text-align: center; color: var(--muted); padding: 40px 20px; }
-    .empty h2 { color: var(--ink); }
-    button.ghost { background: none; border: 1px solid var(--line); color: var(--muted); border-radius: 10px; padding: 8px 14px; font-size: 13px; cursor: pointer; }
-    button.primary { background: var(--red); border: none; color: #fff; border-radius: 12px; padding: 12px 20px; font-size: 15px; font-weight: 700; cursor: pointer; }
+    .empty { text-align: center; }
+    .empty h2 { margin: 6px 0; font-size: 21px; }
+    .empty p { line-height: 1.5; }
+    button.ghost, button.primary { background: var(--face); color: var(--ink); padding: 10px 14px; font-size: 14px; cursor: pointer; min-height: 42px; }
+    button.primary { font-size: 15px; font-weight: 700; padding: 12px 18px; background: var(--sticky); color: var(--stickyink); }
+    button:disabled { color: var(--muted); }
+    button.bare { border: 0; box-shadow: none; background: none; }
 
     /* browse */
-    .toolbar { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
-    .sort-row { display: flex; align-items: center; gap: 8px; }
-    .sort-row label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
-    select, .search {
-      flex: 1; font-size: 14px; padding: 8px 10px; border-radius: 10px;
-      border: 1px solid var(--line); background: var(--card); color: var(--ink);
-    }
+    .toolbar { background: var(--face); border: 1px solid var(--edge); box-shadow: inset 1px 1px 0 var(--hi), inset -1px -1px 0 var(--lo); padding: 10px; display: flex; flex-direction: column; gap: 8px; margin-bottom: 10px; }
+    select, .search { flex: 1; font-size: 16px; padding: 9px 10px; min-width: 0; }
     .search { width: 100%; }
-    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-    .chip {
-      font-size: 12px; padding: 6px 12px; border-radius: 999px; cursor: pointer;
-      border: 1px solid var(--line); background: var(--card); color: var(--muted); font-weight: 600;
-    }
-    .chip.active { background: var(--red); color: #fff; border-color: var(--red); }
-    .export-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .export-row .label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
-    .export-btn {
-      font-size: 13px; padding: 8px 14px; border-radius: 10px; cursor: pointer; font-weight: 700;
-      border: 1px solid var(--line); background: var(--card); color: var(--ink);
-    }
-    .export-btn:hover { border-color: var(--red); color: var(--red); }
-    .list { display: flex; flex-direction: column; gap: 8px; }
-    .item { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; cursor: pointer; }
-    .item-head { display: flex; align-items: center; gap: 10px; }
-    .item-hanzi { font-size: 22px; font-weight: 700; }
-    .item-py { font-size: 14px; color: var(--muted); }
+    .find-row { display: flex; gap: 6px; }
+    .chips { display: flex; gap: 5px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+    .chips.wrapped { flex-wrap: wrap; overflow: visible; }
+    .chip { flex: none; font-size: 13px; padding: 9px 11px; cursor: pointer; background: var(--face); color: var(--ink); }
+    .chip.active { background: var(--sticky); color: var(--stickyink); font-weight: 700; }
+    .options summary { list-style: none; cursor: pointer; font: 13px var(--ui); padding: 9px 11px; background: var(--face); }
+    .options summary::-webkit-details-marker { display: none; }
+    .options-body { display: flex; flex-direction: column; gap: 10px; padding-top: 10px; }
+    .sort-row, .export-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font: 13px var(--ui); }
+    .export-btn { font-size: 13px; padding: 9px 13px; cursor: pointer; background: var(--face); color: var(--ink); }
+    .list { display: flex; flex-direction: column; border: 1px solid var(--edge); background: var(--card); }
+    .item { background: var(--card); padding: 10px 12px; cursor: pointer; border: 0; box-shadow: none; border-bottom: 1px solid var(--line); }
+    .item:last-child { border-bottom: 0; }
+    .item-head { display: flex; align-items: baseline; gap: 9px; }
+    .item-hanzi { font-size: 19px; font-weight: 700; }
+    .item-py { font-size: 14px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
     .item-spacer { flex: 1; }
-    .dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+    .dot { width: 10px; height: 10px; flex-shrink: 0; border: 1px solid var(--edge); }
     .dot.new { background: var(--new); } .dot.learning { background: var(--learning); } .dot.known { background: var(--known); }
-    .item-tag { font-size: 10px; text-transform: uppercase; letter-spacing: .8px; color: var(--red); font-weight: 700; }
-    .item-tag.cat-chengyu { color: var(--gold); }
-    .item-meaning { font-size: 14px; color: var(--ink); opacity: .8; margin-top: 6px; line-height: 1.45; }
-    .item-body { display: none; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); text-align: left; }
-    .item.open .item-body { display: block; animation: fade .2s ease; }
-    .item.open .item-meaning { display: none; }
+    .item-meaning { font-size: 14px; color: var(--muted); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .item.open .item-meaning { white-space: normal; color: var(--ink); font-weight: 700; font-size: 16px; }
+    .item.open .item-py { white-space: normal; }
+    .item-body { display: none; margin-top: 8px; padding-top: 2px; border-top: 1px dotted var(--lo); }
+    .item.open .item-body { display: block; }
+    .more-btn { display: block; width: 100%; margin-top: 10px; background: var(--face); color: var(--ink); padding: 13px; font-size: 14px; font-weight: 700; cursor: pointer; }
 
-    /* sidebar: reference material, kept out of the daily study flow */
-    .tab-spacer { flex: 1; }
-    .tab-more { font-size: 15px; line-height: 1; }
-    .scrim {
-      position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 40;
-      opacity: 0; pointer-events: none; transition: opacity .2s ease;
-    }
+    /* guide drawer */
+    .scrim { position: fixed; inset: 0; background: rgba(0,0,0,.4); z-index: 40; opacity: 0; pointer-events: none; transition: opacity .2s ease; }
     .scrim.open { opacity: 1; pointer-events: auto; }
     .sidebar {
-      position: fixed; top: 0; right: 0; bottom: 0; width: min(82vw, 310px); z-index: 41;
-      background: var(--paper); border-left: 1px solid var(--line); box-shadow: var(--shadow);
-      display: flex; flex-direction: column; gap: 8px; padding: 18px 14px; overflow-y: auto;
-      transform: translateX(105%); transition: transform .22s ease;
+      position: fixed; right: 0; bottom: 0; width: min(88vw, 340px); z-index: 41; background: var(--face); visibility: hidden;
+      display: flex; flex-direction: column; gap: 8px; padding: 1px 1px calc(14px + env(safe-area-inset-bottom));
+      transform: translateY(105%); transition: transform .2s ease, visibility .2s;
     }
-    .sidebar.open { transform: translateX(0); }
-    .sb-head { font-size: 11px; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); font-weight: 700; padding: 0 4px 4px; }
-    .sb-item {
-      display: flex; flex-direction: column; gap: 4px; text-align: left; cursor: pointer;
-      background: var(--card); border: 1px solid var(--line); border-radius: 14px;
-      padding: 13px 14px; font-family: inherit; color: var(--ink);
-    }
-    .sb-item.active { border-color: var(--red); background: color-mix(in srgb, var(--red) 8%, var(--card)); }
+    .sidebar.open { transform: none; visibility: visible; }
+    .sidebar .tbar { margin-bottom: 4px; }
+    .sb-item { display: flex; flex-direction: column; gap: 4px; text-align: left; cursor: pointer; background: var(--face); margin: 0 12px; padding: 12px; color: var(--ink); }
     .sb-hz { font-size: 18px; font-weight: 700; }
-    .sb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
-    .sb-foot { margin-top: auto; font-size: 11px; color: var(--muted); line-height: 1.5; padding: 12px 4px 0; }
+    .sb-sub, .sb-foot { font-size: 13px; color: var(--muted); line-height: 1.45; }
+    .sb-foot { padding: 4px 14px 0; }
 
-    /* reference lists */
-    .ref-head { margin-bottom: 12px; }
-    .ref-title { font-size: 21px; font-weight: 700; }
-    .ref-sub { font-size: 13px; color: var(--muted); margin-top: 4px; line-height: 1.5; }
-    .ref-group { font-size: 11px; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); font-weight: 700; margin: 18px 0 8px; padding: 0 2px; }
-    .ref-gloss { font-size: 14px; color: var(--ink); opacity: .85; margin-top: 5px; line-height: 1.45; }
-    .ref-note { font-size: 14px; line-height: 1.6; }
+    .ref-head { background: var(--sticky); color: var(--stickyink); padding: 12px 14px; margin-bottom: 10px; }
+    .ref-title { font-size: 20px; font-weight: 700; }
+    .ref-sub { font-size: 14px; margin-top: 4px; line-height: 1.5; }
+    .ref-group { font: 700 13px var(--ui); color: #fff; margin: 16px 0 6px; }
+    .ref-gloss { font-size: 14px; margin-top: 3px; line-height: 1.45; }
+    .ref-note { font-size: 15px; line-height: 1.6; }
 
     /* quiz */
-    .q-progress { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; text-align: center; }
-    .q-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); padding: 24px 20px; text-align: center; margin-bottom: 14px; }
-    .q-prompt-hanzi { font-size: 40px; font-weight: 700; line-height: 1.2; }
-    .q-prompt-py { font-size: 16px; color: var(--muted); margin-top: 4px; }
-    .q-prompt-text { font-size: 17px; line-height: 1.5; }
-    .q-type { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); margin-bottom: 8px; }
-    .opts { display: flex; flex-direction: column; gap: 8px; }
-    .opt {
-      border: 1px solid var(--line); background: var(--card); color: var(--ink);
-      border-radius: 14px; padding: 13px 14px; font-size: 15px; text-align: left; cursor: pointer; line-height: 1.4;
-      font-family: inherit;
-    }
-    .opt.hz { font-size: 22px; font-weight: 700; text-align: center; }
-    .opt.correct { border-color: var(--good); background: color-mix(in srgb, var(--good) 14%, var(--card)); }
-    .opt.wrong { border-color: var(--t1); background: color-mix(in srgb, var(--t1) 14%, var(--card)); }
-    .opt:disabled { cursor: default; }
-    .q-result { text-align: center; padding: 30px 10px; }
-    .q-score { font-size: 46px; font-weight: 800; margin: 8px 0; }
-    .q-verdict { font-size: 20px; font-weight: 700; margin-bottom: 6px; }
-    .q-xp { color: var(--muted); font-size: 14px; margin-bottom: 20px; }
-    .q-actions { display: flex; gap: 10px; justify-content: center; }
+    .q-card { margin-bottom: 10px; }
+    .q-prompt-hanzi { font-size: 38px; font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; }
+    .q-prompt-py { font-size: 15px; color: var(--muted); margin-top: 6px; }
+    .q-prompt-text { font-size: 20px; line-height: 1.45; font-weight: 700; }
+    .q-type { font: 13px var(--ui); color: var(--muted); margin-bottom: 8px; }
+    .opts { display: flex; flex-direction: column; gap: 6px; }
+    .opt { background: var(--face); color: var(--ink); padding: 12px 14px; font-size: 16px; text-align: left; cursor: pointer; line-height: 1.35; min-height: 48px; font-family: var(--read); }
+    .opt.hz { font-size: 20px; font-weight: 700; }
+    .opt:disabled { color: var(--ink); cursor: default; }
+    .opt.correct { background: color-mix(in srgb, var(--known) 28%, var(--card)); }
+    .opt.wrong { background: color-mix(in srgb, var(--t1) 24%, var(--card)); }
+    .opt.correct::after { content: ' ✓'; } .opt.wrong::after { content: ' ✗'; }
+    .q-after { background: var(--sticky); color: var(--stickyink); padding: 12px 14px; margin-top: 10px; font-size: 15px; line-height: 1.5; }
+    .q-after b { font-size: 17px; }
+    .q-after button { width: 100%; margin-top: 10px; background: var(--face); color: var(--ink); }
+    .q-result { text-align: center; }
+    .q-score { font-size: 46px; font-weight: 700; margin: 6px 0; }
+    .q-verdict { font-size: 20px; font-weight: 700; }
+    .q-xp { font-size: 14px; margin-bottom: 14px; }
+    .q-actions { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
 
-    /* me / stats */
-    .sync-nudge { font-size: 13px; color: var(--muted); text-align: center; padding: 10px 14px; border: 1px dashed var(--line); border-radius: 12px; margin-bottom: 12px; }
-    .panel { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; margin-bottom: 12px; }
+    /* me */
+    .sync-nudge, .warn-banner { background: var(--sticky); color: var(--stickyink); font-size: 14px; line-height: 1.45; padding: 11px 14px; margin-bottom: 12px; }
     .inbox-form { display: flex; flex-direction: column; gap: 8px; }
-    .inbox-item { display: flex; align-items: baseline; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
+    .inbox-item { display: flex; align-items: baseline; gap: 10px; padding: 8px 0; border-top: 1px dotted var(--lo); }
     .inbox-item:first-child { border-top: none; }
     .inbox-item b { font-size: 17px; }
-    .inbox-item .inbox-note { flex: 1; color: var(--muted); font-size: 12px; }
-    .inbox-item button { background: none; border: none; color: var(--muted); font-size: 15px; cursor: pointer; padding: 0 4px; }
-    .panel h3 { margin: 0 0 12px; font-size: 12px; text-transform: uppercase; letter-spacing: 1.2px; color: var(--muted); font-weight: 700; }
-    .rank-row { display: flex; align-items: center; gap: 14px; }
-    .rank-hanzi { font-size: 34px; font-weight: 800; line-height: 1.15; }
-    .rank-py { font-size: 13px; color: var(--muted); }
-    .rank-desc { font-size: 13px; color: var(--muted); margin-top: 4px; line-height: 1.4; }
-    .lv-badge { margin-left: auto; align-self: flex-start; font-size: 12px; font-weight: 800; color: var(--red); background: color-mix(in srgb, var(--red) 12%, transparent); border-radius: 999px; padding: 4px 10px; white-space: nowrap; }
-    .xpbar { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; margin-top: 14px; }
-    .xpbar div { height: 100%; background: linear-gradient(90deg, var(--red), var(--hard)); border-radius: 4px; }
-    .xp-caption { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); margin-top: 5px; }
-    .streak-row { display: flex; align-items: baseline; gap: 8px; margin-bottom: 12px; }
-    .streak-num { font-size: 34px; font-weight: 800; white-space: nowrap; }
-    .streak-cap { font-size: 13px; color: var(--muted); }
-    .heat { display: grid; grid-template-rows: repeat(7, 10px); grid-auto-flow: column; grid-auto-columns: 10px; gap: 3px; }
-    .heat i { border-radius: 2px; background: var(--line); }
-    .heat i.h1 { background: color-mix(in srgb, var(--good) 35%, var(--line)); }
-    .heat i.h2 { background: color-mix(in srgb, var(--good) 65%, var(--line)); }
-    .heat i.h3 { background: var(--good); }
-    .wotd { display: flex; align-items: center; gap: 14px; cursor: pointer; }
-    .wotd-hanzi { font-size: 30px; font-weight: 800; }
-    .wotd-body { flex: 1; }
-    .wotd-meaning { font-size: 13px; color: var(--muted); line-height: 1.4; margin-top: 3px; }
-    .bar-row { display: flex; align-items: center; gap: 10px; margin: 8px 0; font-size: 13px; }
-    .bar-label { width: 70px; color: var(--muted); }
-    .bar-track { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
-    .bar-fill { height: 100%; border-radius: 4px; }
-    .bar-n { width: 26px; text-align: right; font-weight: 700; font-size: 12px; }
-    .legend { display: flex; gap: 12px; flex-wrap: wrap; font-size: 15px; font-weight: 700; }
-    .legend small { display: block; font-size: 10px; font-weight: 500; color: var(--muted); }
-    .cat-counts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
-    .cat-counts span { font-size: 12px; border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; color: var(--muted); }
+    .inbox-item .inbox-note { flex: 1; color: var(--muted); font-size: 13px; }
+    .inbox-item button { background: none; border: none; color: var(--muted); font-size: 15px; cursor: pointer; padding: 8px; }
+    .rank-row { display: flex; align-items: flex-start; gap: 14px; }
+    .rank-hanzi { font-size: 32px; font-weight: 700; line-height: 1.15; }
+    .rank-py { font-size: 14px; }
+    .rank-desc { font-size: 14px; color: var(--muted); margin-top: 4px; line-height: 1.4; }
+    .lv-badge { margin-left: auto; font: 700 12px var(--ui); background: var(--sticky); color: var(--stickyink); padding: 5px 8px; white-space: nowrap; }
+    .xpbar { height: 18px; background: var(--card); border: 1px solid var(--lo); padding: 2px; margin-top: 12px; }
+    .xpbar div { height: 100%; background: repeating-linear-gradient(90deg, var(--title2) 0 8px, transparent 8px 10px); }
+    .xp-caption { display: flex; justify-content: space-between; font: 12px var(--ui); color: var(--muted); margin-top: 5px; }
+    .shelf-next { font-size: 13px; margin-top: 10px; line-height: 1.45; }
+    .streak-row { display: flex; align-items: baseline; gap: 10px; margin-bottom: 12px; }
+    .streak-cap { font-size: 14px; color: var(--muted); }
+    .odo { display: inline-flex; gap: 1px; background: #111; padding: 3px; }
+    .odo i { font: 700 20px/1.25 ui-monospace, Menlo, monospace; background: #262626; color: #7dff7a; width: 17px; text-align: center; }
+    .heat { display: grid; grid-template-rows: repeat(7, 12px); grid-auto-flow: column; grid-auto-columns: 12px; gap: 3px; }
+    .heat i { background: var(--card); border: 1px solid var(--line); }
+    .heat i.h1 { background: color-mix(in srgb, var(--known) 35%, var(--card)); }
+    .heat i.h2 { background: color-mix(in srgb, var(--known) 65%, var(--card)); }
+    .heat i.h3 { background: var(--known); }
+    .wotd { display: flex; align-items: center; gap: 12px; }
+    .wotd-hanzi { font-size: 26px; font-weight: 700; overflow-wrap: anywhere; }
+    .wotd-body { flex: 1; min-width: 40%; }
+    .wotd-meaning { font-size: 14px; line-height: 1.4; margin-top: 3px; }
+    .bar-row { display: flex; align-items: center; gap: 10px; margin: 8px 0; font-size: 14px; }
+    .bar-label { width: 70px; }
+    .bar-track { flex: 1; height: 14px; background: var(--card); border: 1px solid var(--lo); padding: 1px; }
+    .bar-fill { height: 100%; }
+    .bar-n { width: 32px; text-align: right; font-weight: 700; font-size: 13px; }
+    .legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 16px; font-weight: 700; }
+    .legend small { display: block; font-size: 12px; font-weight: 400; color: var(--muted); }
+    .cat-counts { display: flex; flex-wrap: wrap; gap: 5px 14px; margin-top: 12px; font-size: 13px; color: var(--muted); }
 
     /* dashboard */
-    .dash-counts { display: flex; gap: 8px; margin: 6px 0 4px; }
-    .dash-count {
-      flex: 1; background: var(--paper); border: 1px solid var(--line); border-radius: 14px;
-      padding: 12px 6px; font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .5px;
-    }
-    .dash-count b { display: block; font-size: 28px; color: var(--red); letter-spacing: 0; margin-bottom: 2px; }
-    .dash-count.newc b { color: var(--good); }
-    .start-btn { width: 100%; padding: 15px; font-size: 16px; margin-top: 12px; }
-    .shelf-item { display: flex; gap: 10px; align-items: baseline; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+    .dash-counts { display: flex; gap: 6px; }
+    .dash-count { flex: 1; padding: 9px 4px; font: 12px var(--ui); text-align: center; }
+    .dash-count b { display: block; font-size: 25px; line-height: 1.2; color: var(--t4); }
+    .start-btn { width: 100%; margin-top: 10px; }
+    .shelf-item { display: flex; gap: 10px; align-items: baseline; padding: 9px 0; border-bottom: 1px dotted var(--lo); font-size: 14px; }
     .shelf-item:last-child { border-bottom: none; }
     .shelf-hanzi { font-size: 18px; font-weight: 700; white-space: nowrap; }
-    .shelf-gloss { color: var(--muted); flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .warn-banner {
-      background: color-mix(in srgb, var(--t1) 14%, var(--card)); border: 1px solid var(--t1);
-      border-radius: 12px; padding: 10px 14px; font-size: 13px; margin-bottom: 12px;
-    }
-    .kv { font-size: 13px; margin: 4px 0; }
-    .btn-row { display: flex; gap: 8px; margin-top: 10px; }
-    .backup-area {
-      width: 100%; min-height: 110px; font-size: 11px; font-family: ui-monospace, monospace;
-      border-radius: 10px; border: 1px solid var(--line); background: var(--paper); color: var(--ink);
-      padding: 8px; margin-top: 10px;
-    }
+    .shelf-gloss { color: var(--muted); flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .kv { font-size: 14px; margin: 5px 0; line-height: 1.45; }
+    .btn-row { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+    .backup-area { width: 100%; min-height: 110px; font-size: 16px; padding: 8px; margin-top: 10px; }
 
-    /* the drop: new words since the last visit, told story-first */
-    .drop-hero {
-      text-align: center; border-color: color-mix(in srgb, var(--red) 45%, var(--line));
-      background: linear-gradient(160deg, color-mix(in srgb, var(--red) 11%, var(--card)), var(--card) 65%);
-      animation: fade .35s ease;
-    }
-    .drop-kicker { font-size: 11px; text-transform: uppercase; letter-spacing: 1.4px; color: var(--red); font-weight: 800; }
-    .drop-title { font-size: 21px; font-weight: 800; line-height: 1.25; margin: 6px 0 2px; }
-    .drop-sub { font-size: 13px; color: var(--muted); }
-    .drop-tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 14px 0 4px; }
-    .drop-tile {
-      font-size: 19px; font-weight: 700; padding: 8px 13px; border-radius: 12px;
-      background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow);
-      animation: fade .4s ease backwards;
-    }
-    .drop-tile.cat-chengyu { color: var(--gold); }
-    .drop-tease { font-size: 14px; line-height: 1.55; color: var(--ink); opacity: .82; margin: 12px 2px 0; text-align: left; }
-    .drop-tease b { color: var(--red); }
+    /* the drop */
+    .drop-title { font-size: 20px; font-weight: 700; line-height: 1.3; }
+    .drop-sub { font-size: 14px; color: var(--muted); }
+    .drop-tiles { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+    .drop-tile { font-size: 18px; font-weight: 700; padding: 9px 12px; background: var(--sticky); color: var(--stickyink); box-shadow: 2px 2px 0 rgba(0,0,0,.22); }
+    .drop-tile:nth-child(odd) { transform: rotate(-1.5deg); } .drop-tile:nth-child(even) { transform: rotate(1.2deg); }
+    .drop-tile.cat-chengyu { color: var(--stickyink) !important; }
+    .drop-tease { font-size: 15px; line-height: 1.5; margin-top: 12px; }
     .shelf-item.tappable { cursor: pointer; }
-    .shelf-note { font-size: 12px; color: var(--muted); margin-top: 10px; line-height: 1.5; }
-
+    .shelf-note { font-size: 13px; color: var(--muted); margin-top: 8px; line-height: 1.5; }
     main.drop .wrap { min-height: 100%; display: flex; flex-direction: column; padding-bottom: 0; }
-    .drop-top { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .drop-top { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
     .drop-segs { flex: 1; display: flex; gap: 4px; }
-    .drop-segs i { flex: 1; height: 4px; border-radius: 2px; background: var(--line); }
-    .drop-segs i.on { background: var(--red); }
-    .drop-close { border: none; background: none; color: var(--muted); font-size: 18px; padding: 4px 6px; cursor: pointer; }
-    .drop-card {
-      background: var(--card); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow);
-      padding: 24px 22px 14px; position: relative; text-align: left;
-    }
-    .drop-card.from-r { animation: dropInR .25s ease; }
-    .drop-card.from-l { animation: dropInL .25s ease; }
-    @keyframes dropInR { from { opacity: 0; transform: translateX(26px); } }
-    @keyframes dropInL { from { opacity: 0; transform: translateX(-26px); } }
-    .drop-headword { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 8px; padding-bottom: 6px; }
-    .drop-date { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+    .drop-segs i { flex: 1; height: 8px; border: 1px solid var(--edge); background: var(--card); }
+    .drop-segs i.on { background: var(--sticky); }
+    .drop-close { color: #fff; font-size: 18px; width: 44px; height: 40px; cursor: pointer; }
+    .drop-body { background: var(--card); border: 1px solid var(--lo); margin: 8px; padding: 14px; }
+    .drop-card.from-r { animation: dropInR .2s ease; } .drop-card.from-l { animation: dropInL .2s ease; }
+    @keyframes dropInR { from { transform: translateX(26px); } }
+    @keyframes dropInL { from { transform: translateX(-26px); } }
+    .drop-date { font: 12px var(--ui); color: var(--muted); margin-top: 6px; }
     .drop-story { font-size: 16px; line-height: 1.6; }
-    .drop-more { border: none; background: none; color: var(--red); font-size: 14px; font-weight: 700; padding: 0 0 0 4px; cursor: pointer; font-family: inherit; }
-    .drop-guess {
-      width: 100%; border: 1px dashed color-mix(in srgb, var(--red) 55%, var(--line)); background: color-mix(in srgb, var(--red) 6%, transparent);
-      color: var(--red); border-radius: 14px; padding: 13px; font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit;
-    }
-    .drop-nav {
-      position: sticky; bottom: 0; display: flex; gap: 8px; margin-top: auto;
-      padding: 12px 0 10px; background: linear-gradient(transparent, var(--paper) 30%);
-    }
-    .drop-nav button { flex: 1; padding: 13px; font-size: 15px; }
-    .drop-nav .ghost { flex: 0 0 30%; border-radius: 12px; background: var(--paper); }
-    .drop-nav .ghost:disabled { opacity: .4; }
-    .drop-end { text-align: center; padding-bottom: 22px; }
-    .drop-end h2 { margin: 14px 0 6px; font-size: 21px; }
-    .drop-end p { font-size: 14px; line-height: 1.55; margin: 6px 0; }
+    .drop-more { color: var(--t4); font-size: 14px; font-weight: 700; padding: 6px 4px; cursor: pointer; }
+    .drop-guess { width: 100%; border: 1px dashed var(--edge); background: var(--sticky); color: var(--stickyink); padding: 13px; font-size: 14px; font-weight: 700; cursor: pointer; }
+    .drop-nav { position: sticky; bottom: 0; display: flex; gap: 6px; margin-top: auto; padding: 8px 0; background: var(--desk); }
+    .drop-nav button { flex: 1; }
+    .drop-nav .ghost { flex: 0 0 30%; }
+    .drop-end { text-align: center; }
+    .drop-end h2 { margin: 14px 0 6px; font-size: 20px; }
+    .drop-end p { font-size: 15px; line-height: 1.55; margin: 6px 0; }
     .drop-end .list-left { text-align: left; margin: 14px 0 6px; }
-    .seal {
-      display: inline-block; font-size: 30px; font-weight: 800; letter-spacing: 4px; color: var(--red);
-      border: 3px solid var(--red); border-radius: 10px; padding: 8px 8px 8px 12px; transform: rotate(-8deg);
-      animation: stamp .45s cubic-bezier(.2, 1.4, .4, 1) .15s backwards;
-    }
-    @keyframes stamp { from { opacity: 0; transform: rotate(-22deg) scale(2.6); } }
-    @media (prefers-reduced-motion: reduce) {
-      .seal, .drop-card.from-r, .drop-card.from-l, .drop-tile, .drop-hero { animation: none; }
-    }
+    .seal { display: inline-block; font-size: 28px; font-weight: 700; color: var(--red); border: 3px solid var(--red); padding: 6px 12px; transform: rotate(-8deg); }
 
-    /* toast + confetti */
-    #toasts { position: fixed; bottom: 90px; left: 0; right: 0; display: flex; flex-direction: column; align-items: center; gap: 8px; z-index: 50; pointer-events: none; }
-    .toast {
-      background: var(--ink); color: var(--paper); font-size: 14px; font-weight: 600;
-      padding: 10px 18px; border-radius: 999px; box-shadow: var(--shadow);
-      animation: toastIn .25s ease, toastOut .4s ease 2.3s forwards;
-    }
-    @keyframes toastIn { from { opacity: 0; transform: translateY(10px); } }
-    @keyframes toastOut { to { opacity: 0; transform: translateY(-8px); } }
+    /* first visit */
+    .welcome h2 { font-size: 21px; margin: 0 0 6px; line-height: 1.3; }
+    .welcome p { font-size: 15px; line-height: 1.5; margin: 0 0 12px; }
+    .welcome .label { margin: 14px 0 6px; font-size: 14px; color: var(--ink); }
+
+    #toasts { position: fixed; top: calc(env(safe-area-inset-top) + 58px); left: 12px; right: 12px; display: flex; flex-direction: column; align-items: center; gap: 8px; z-index: 50; pointer-events: none; }
+    .toast { background: #ffffe1; color: #17171a; font: 14px/1.4 var(--ui); padding: 9px 14px; border: 1px solid #17171a; box-shadow: 2px 2px 0 rgba(0,0,0,.3); animation: toastOut .3s ease 2.4s forwards; }
+    @keyframes toastOut { to { opacity: 0; } }
     .confetti-bit { position: fixed; top: -30px; z-index: 60; pointer-events: none; font-size: 22px; animation: drop linear forwards; }
     @keyframes drop { to { transform: translateY(105vh) rotate(720deg); opacity: .9; } }
-
-    footer { text-align: center; font-size: 12px; color: var(--muted); padding: 8px 0 calc(12px + env(safe-area-inset-bottom)); flex-shrink: 0; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .confetti-bit { display: none; } .toast { opacity: 1; } }
   </style>
 </head>
 <body>
@@ -370,18 +352,9 @@
     <div class="stats" id="stats"></div>
   </header>
 
-  <nav class="tabs">
-    <button class="tab active" data-mode="study">Study</button>
-    <button class="tab" data-mode="quiz">Quiz</button>
-    <button class="tab" data-mode="browse">Browse</button>
-    <button class="tab" data-mode="me">Me</button>
-    <span class="tab-spacer"></span>
-    <button class="tab tab-more" id="moreBtn" aria-haspopup="true" aria-expanded="false" title="Reference" aria-label="Reference">☰</button>
-  </nav>
-
   <div class="scrim" id="scrim"></div>
   <aside class="sidebar" id="sidebar" aria-label="Reference">
-    <div class="sb-head">参考 · Reference</div>
+    <div class="tbar">参考 Guides</div>
     <button class="sb-item" data-mode="ran">
       <span class="sb-hz">然 combos</span>
       <span class="sb-sub">The 然 family sorted out — the ones that look alike and mean different things.</span>
@@ -390,7 +363,7 @@
       <span class="sb-hz">口头禅</span>
       <span class="sb-sub">Utterance glossary — what people actually say to start, join and close what they’re saying.</span>
     </button>
-    <div class="sb-foot">Reference only. Nothing here enters your review queue or touches your streak.</div>
+    <div class="sb-foot">Reference only. These lists never join your reviews.</div>
   </aside>
 
   <div class="progress-bar" id="progressWrap"><div class="progress-fill" id="progress"></div></div>
@@ -405,7 +378,13 @@
   </div>
 
   <div id="toasts"></div>
-  <footer id="footer"></footer>
+  <nav class="taskbar" aria-label="Main">
+    <button class="tab active" data-mode="study" data-ico="study">Study</button>
+    <button class="tab" data-mode="quiz" data-ico="quiz">Quiz</button>
+    <button class="tab" data-mode="browse" data-ico="browse">Browse</button>
+    <button class="tab" data-mode="me" data-ico="me">Me</button>
+    <button class="tab" id="moreBtn" data-ico="guide" aria-haspopup="true" aria-expanded="false">Guides</button>
+  </nav>
 
   <script>
     const SRS_KEY = 'netizen-vocab-srs-v1';
@@ -601,10 +580,6 @@
     let memPin = ''; // session fallback for storage-blocked contexts — sync still works there
     function syncPin(){ try { return localStorage.getItem(PIN_KEY) || memPin; } catch { return memPin; } }
     function setPin(v){ memPin = v; try { localStorage.setItem(PIN_KEY, v); } catch {} }
-    function needsPinGate(){
-      if (!SYNC_URL || syncPin()) return false;
-      try { return localStorage.getItem(SKIP_KEY) !== '1'; } catch { return true; }
-    }
     function syncEnabled(){ return !!(SYNC_URL && syncPin()); }
     let syncInfo = { status:'idle', at:0 };
     let syncTimer = null;
@@ -686,7 +661,7 @@
       text = text.trim(); note = note.trim();
       if (!text) return false;
       const known = deck.find(c => c.hanzi === text);
-      if (known){ toast(`Already in your deck: ${known.hanzi} — ${known.meaning.slice(0, 40)}…`); return false; }
+      if (known){ toast(`Already in your deck: ${known.hanzi} — ${gloss(known)}`); return false; }
       if ([...inboxRemote, ...inboxQueue()].some(i => i.text === text)){ toast('Already in your inbox'); return false; }
       store(INBOX_QUEUE_KEY, [...inboxQueue(), { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), text, note }]);
       toast('Saved 👀 the next fetch will look it up');
@@ -706,12 +681,23 @@
       const items = [...inboxRemote, ...inboxQueue().map(i => ({ ...i, queued:true }))];
       el.innerHTML = items.length
         ? items.map(i => `<div class="inbox-item"><b>${esc(i.text)}</b><span class="inbox-note">${esc(i.note || '')}${i.queued ? ' ⏳ waiting for signal' : ''}</span><button data-id="${esc(i.id)}" aria-label="Remove">✕</button></div>`).join('')
-        : '<div class="kv" style="color:var(--muted);font-size:12px">Nothing waiting — the next morning fetch will research anything you add.</div>';
+        : '<div class="kv" style="color:var(--muted);font-size:13px">Nothing waiting — the next morning fetch will research anything you add.</div>';
       el.querySelectorAll('button[data-id]').forEach(b => b.addEventListener('click', () => removeFromInbox(b.dataset.id)));
+    }
+    // The one-line gloss that leads everywhere. `short` is required for new
+    // entries; the fallback covers one that slipped through without it.
+    function gloss(c){ return c.short || lede(c.meaning, 60); }
+    function exampleHTML(c){
+      const zh = c.example.split(c.hanzi).join(`<span class="hl">${c.hanzi}</span>`);
+      return `<div class="ex-zh">${zh}${speakBtn(c.example, true)}</div><div class="ex-py">${tonePinyin(c.example_pinyin)}</div><div class="ex-en">${c.example_translation}</div>`;
+    }
+    function detailHTML(c){
+      return `<div class="row"><div class="label">In full</div><div class="meaning">${c.meaning}</div>${c.meaning_zh?`<div class="meaning-zh">${c.meaning_zh}</div>`:''}<div class="literal">Literally: ${c.literal}</div></div>
+        <div class="row"><div class="label">Where it comes from</div><div class="context">${c.context}</div></div>`;
     }
     function inboxPanel(){
       if (!SYNC_URL) return '';
-      if (!syncPin()) return `<div class="panel"><h3>👀 Spotted a word?</h3><div class="kv" style="color:var(--muted);font-size:12px">Turn on cloud sync in <b>Me → 云同步</b> to send words you meet in the wild to the morning fetch.</div></div>`;
+      if (!syncPin()) return `<div class="panel"><h3>👀 Spotted a word?</h3><div class="kv" style="color:var(--muted);font-size:13px">Turn on cloud sync in <b>Me</b> to send words you meet in the wild to the morning fetch.</div></div>`;
       return `<div class="panel"><h3>👀 Spotted a word? · 我看到一个词</h3>
         <form class="inbox-form" id="inboxForm">
           <input class="search" id="inboxText" maxlength="40" autocomplete="off" placeholder="The word — hanzi, pinyin, whatever you caught">
@@ -751,6 +737,7 @@
           if (localTs) meta.lastSaved = localTs;
         }
         if (remote && remote.srs && (remote.savedAt || 0) > localTs){
+          undoStep = null; // it belongs to the progress being replaced
           state = remote.srs;
           meta = normaliseMeta(remote.meta || meta);
           repairState(state);
@@ -801,6 +788,77 @@
       const b = e.target.closest('.speak');
       if (b){ e.stopPropagation(); speak(b.dataset.say); }
     }, true);
+
+    // ---------- pixel art: icons, avatars, the desk ----------
+    // Bitmaps are rows of palette keys; '.' is transparent.
+    const PX = { k:'#17171a', w:'#ffffff', b:'#2f6cc8', y:'#ffd23e', r:'#d8341f', g:'#2f9e55', s:'#b9b6aa' };
+    function pixels(rows, size){
+      const w = rows[0].length;
+      return `<svg viewBox="0 0 ${w} ${rows.length}" width="${size}" height="${size*rows.length/w}" shape-rendering="crispEdges" aria-hidden="true">${
+        rows.map((r, y) => [...r].map((p, x) => p === '.' ? '' : `<path fill="${PX[p]}" d="M${x} ${y}h1v1h-1z"/>`).join('')).join('')}</svg>`;
+    }
+    const ICONS = {
+      study: ['kkkkkkkkkk..','kwwwwwwwwk..','kwbbbbbbwk..','kwwwwwwwwk..','kwbbbbwwwk..','kwwwwwwwwkkk','kkkwkkkkkyyk','..kk..kyyyyk','......kykkyk','......kyyyyk','......kkkkkk','............'],
+      quiz: ['...kkkkkk...','..kyyyyyyk..','.kyykkkkyyk.','.kykk..kkyk.','.kkk...kyyk.','......kyyk..','.....kyyk...','.....kyk....','.....kkk....','.....kyk....','.....kkk....','............'],
+      browse: ['.kkkk.......','kyyyykkkkkk.','kyyyyyyyyyk.','kwwwwwwwwwk.','kwkkkkkkkwk.','kwwwwwwwwwk.','kwkkkkkwwwk.','kwwwwwwwwwk.','kwkkkkkkkwk.','kwwwwwwwwwk.','kkkkkkkkkkk.','............'],
+      me: ['....kkkk....','...kyyyyk...','..kykyykyk..','..kyyyyyyk..','..kykkkkyk..','...kyyyyk...','..kkkkkkkk..','.kbbbbbbbbk.','kbbkbbbbkbbk','kbbkbbbbkbbk','kkkkkkkkkkkk','............'],
+      guide: ['.kkkk.kkkk..','krrrrkrrrrk.','krwwwkwwwrk.','krwkwkwkwrk.','krwwwkwwwrk.','krwkwkwkwrk.','krwwwkwwwrk.','krwkwkwkwrk.','krwwwkwwwrk.','krrrrkrrrrk.','.kkkkkkkkk..','............']
+    };
+    function icon(name){ return pixels(ICONS[name], 22); }
+
+    function hash(s){ let h = 2166136261; for (const ch of s){ h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+    const NICKS = ['路人甲','夜猫子','冲浪少年','网吧常客','热心网友','隔壁老王','楼主','板凳','沙发','包夜选手','掉线中','键盘在冒烟'];
+    function nickFor(id){ const h = hash(id); return NICKS[h % NICKS.length] + '_' + String(1980 + (h >>> 8) % 28).slice(2); }
+    // A face that's always the same for the same name: mirrored random pixels.
+    function avatar(name){
+      let h = hash(name + 'x');
+      const bg = ['#ffd23e','#8fd3f0','#ffb3a7','#b9e59a','#d9c2ff'][h % 5], ink = ['#143f9e','#8a2c1c','#1f6b3a','#4b2a80'][(h >>> 4) % 4];
+      const me = name === '网语';
+      let d = '';
+      for (let y=0;y<8;y++) for (let x=0;x<4;x++){
+        h = (Math.imul(h, 1664525) + 1013904223) >>> 0;
+        if ((h >>> 24) > 118) d += `M${x} ${y}h1v1h-1zM${7-x} ${y}h1v1h-1z`;
+      }
+      return `<svg viewBox="-1 -1 10 10" shape-rendering="crispEdges" aria-hidden="true" style="background:${me ? '#ffe768' : bg}"><path fill="${me ? '#c22a1b' : ink}" d="${d}"/></svg>`;
+    }
+    function hzSize(c){ return [...c.hanzi].length > 7 ? 'long' : ''; }
+
+    // The desk fills up as you climb the ranks: DESK_ITEMS[i] arrives with rank i+1.
+    const DESK_ITEMS = ['instant noodles','a slice of watermelon','headphones','a goldfish','a lucky cat','a lava lamp','a stack of game discs','a golden mouse'];
+    function deskSVG(){
+      const lv = rankIndex(meta.xp), night = new Date().getHours() < 6 || new Date().getHours() >= 19;
+      const seed = parseInt(todayKey().replace(/-/g,''),10) % deck.length, w = deck[seed];
+      const n = [...w.hanzi].length, fs = Math.min(26, 104 / Math.max(n, 1));
+      const has = i => lv > i;
+      const k = '#17171a';
+      return `<div class="desk"><svg viewBox="0 0 366 168" role="img" aria-label="A computer desk. On the screen, today’s word: ${w.hanzi}">
+        <g stroke="${k}" stroke-width="1.5" stroke-linejoin="round">
+        <path d="M14 14h64v52H14z" fill="#e9e4d2"/><path d="M18 18h56v44H18z" fill="${night ? '#16264f' : '#9fdcf5'}"/>
+        ${night ? '<path d="M58 25a8 8 0 1 0 8 11a9 9 0 0 1-8-11z" fill="#ffe768"/>' : '<circle cx="60" cy="32" r="7" fill="#ffd23e"/>'}
+        <path d="M18 62V48h9v-9h10v12h8V44h11v9h9v-6h9v15z" fill="${night ? '#2b3f77' : '#5f8fa8'}"/><path d="M46 18v44" fill="none"/>
+        <path d="M0 146h366v22H0z" fill="#a8682f"/><path d="M0 146h366v6H0z" fill="#c98745"/>
+        <path d="M112 12h142v104H112z" fill="#d9d4c3"/><path d="M122 21h122v80H122z" fill="#0f2f3a"/>
+        <path d="M152 116h62l8 14h-78z" fill="#c4bfad"/><path d="M130 130h106v5H130z" fill="#d9d4c3"/>
+        <path d="M126 137h112l7 12H119z" fill="#e9e4d2"/></g>
+        <path d="M131 141h100M128 145h107" stroke="#8d8a7e" stroke-width="2" stroke-dasharray="6 2"/>
+        <circle cx="241" cy="109" r="2.5" fill="#4fe06a"/><path d="M118 109h22" stroke="#8d8a7e" stroke-width="2"/>
+        <text x="183" y="36" text-anchor="middle" font-size="10" fill="#7fd6c8" font-family="Tahoma,Verdana,sans-serif">今日一词 word of the day</text>
+        <text x="183" y="${68 + fs*0.1}" text-anchor="middle" font-size="${fs}" font-weight="700" fill="#eafff8">${w.hanzi}</text>
+        <text x="183" y="91" text-anchor="middle" font-size="${w.pinyin.length > 24 ? 7 : 11}" fill="#ffe768">${w.pinyin}</text>
+        <g transform="rotate(-5 100 40)"><path d="M90 30h30v28H90z" fill="#ffe768"/><text x="105" y="42" text-anchor="middle" font-size="8.5" fill="#3a3000">不要</text><text x="105" y="53" text-anchor="middle" font-size="8.5" fill="#3a3000">熬夜!</text></g>
+        <g stroke="${k}" stroke-width="1.5" stroke-linejoin="round">
+        <path d="M252 143c0-9 18-9 18 0v3h-18z" fill="${has(7) ? '#ffc21a' : '#e9e4d2'}"/><path d="M261 137v5" fill="none"/>
+        ${has(0) ? `<path d="M70 120h34l-4 28H74z" fill="#d8341f"/><path d="M68 115h38v6H68z" fill="#fff"/><path d="M73 130h28l-1 8H74z" fill="#ffd23e" stroke="none"/><path d="M94 115l12-20M98 115l13-18" fill="none"/>
+          <g class="steam" fill="none" stroke="#fff"><path d="M77 110c-4-5 4-7 0-13M85 110c-4-5 4-7 0-13"/></g>` : ''}
+        ${has(1) ? '<path d="M282 146a20 20 0 0 0 40 0z" transform="rotate(180 302 146)" fill="#2f9e55"/><path d="M286 146a16 16 0 0 1 32 0z" fill="#ef4a3c"/><path d="M296 140v2M302 136v2M308 140v2" />' : ''}
+        ${has(2) ? '<g transform="translate(139 -6)"><path d="M116 40c-9 0-9 26 0 26" fill="none" stroke-width="4"/><path d="M107 58h11v18h-11z" fill="#4c8fe0"/></g>' : ''}
+        ${has(3) ? '<path d="M326 120c-9 5-9 27 4 27h18c13 0 13-22 4-27z" fill="#bfeaf7"/><path d="M322 129h34" stroke="#fff"/><path d="M334 137c4-5 10-4 12 0c-2 4-8 5-12 0zl-5-4v8z" fill="#ff8a1f"/>' : ''}
+        <path d="M270 74h90v5h-90z" fill="#a8682f"/>
+        ${has(4) ? '<path d="M276 74c-3-12 2-14 2-18l-1-10 6 4h8l6-4-1 10c1 5 5 8 2 18z" fill="#fff"/><path d="M297 58c7-2 7-14 3-18" fill="none" stroke-width="4"/><path d="M282 56v2M291 56v2M284 62h5" /><circle cx="287" cy="69" r="4" fill="#ffc21a"/>' : ''}
+        ${has(5) ? '<path d="M314 74l3-8h12l3 8z" fill="#b9b6aa"/><path d="M317 66l3-32h6l3 32z" fill="#ff7bb0"/><circle cx="323" cy="57" r="4" fill="#ffe768"/><circle cx="324" cy="45" r="2.5" fill="#ffe768"/>' : ''}
+        ${has(6) ? '<path d="M340 69h18v5h-18zM341 63h16v6h-16zM340 57h18v6h-18z" fill="#4c8fe0"/><path d="M341 63h16v6h-16z" fill="#2f9e55"/>' : ''}
+        </g></svg></div>`;
+    }
 
     // ---------- toasts + confetti ----------
     function toast(msg){
@@ -915,7 +973,7 @@
     function dropTop(n, i){
       return `<div class="drop-top"><div class="drop-segs">${
         Array.from({ length:n }, (_, j) => `<i class="${j <= i ? 'on' : ''}"></i>`).join('')
-      }</div><button class="drop-close" id="dropClose" aria-label="Close">✕</button></div>`;
+      }</div><button class="drop-close bare" id="dropClose" aria-label="Close">✕</button></div>`;
     }
     function renderDrop(){
       if (drop.i >= drop.words.length) return renderDropEnd();
@@ -927,21 +985,19 @@
       main.innerHTML = `<div class="wrap">
         ${dropTop(n, drop.i)}
         <div class="drop-card ${drop.dir}" id="dropCard">
-          ${speakBtn(c.hanzi + '。' + c.example)}
-          <div class="drop-headword">
-            <span class="cat cat-${c.category}">${catLabel[c.category]||c.category}</span>
-            <div class="hanzi">${c.hanzi}</div>
-            <div class="pinyin">${tonePinyin(c.pinyin)}</div>
-            <div class="literal">lit. ${c.literal}</div>
-            <div class="drop-date">${landedLabel(c.date_added)} · ${drop.i+1} of ${n}</div>
-          </div>
+          <div class="tbar"><span>New word ${drop.i+1} of ${n}</span></div><div class="drop-body">
+          <div class="cat cat-${c.category}">${catLabel[c.category]||c.category}</div>
+          <div class="hanzi ${hzSize(c)}">${c.hanzi}</div>
+          <div class="pinyin">${tonePinyin(c.pinyin)}${speakBtn(c.hanzi + '。' + c.example, true)}</div>
+          <div class="literal">Literally: ${c.literal}</div>
+          <div class="drop-date">${landedLabel(c.date_added)}</div>
           <div class="divider"></div>
-          <div class="row"><div class="label">The story</div><div class="drop-story">${full ? c.context : short}${full ? '' : '<button class="drop-more" id="dropMore">read on ›</button>'}</div></div>
-          <div class="row"><div class="label">In the wild</div><div class="ex-zh">${c.example}${speakBtn(c.example, true)}</div><div class="ex-py">${tonePinyin(c.example_pinyin)}</div><div class="ex-en">${c.example_translation}</div></div>
+          <div class="row"><div class="label">The story</div><div class="drop-story">${full ? c.context : short}${full ? '' : '<button class="drop-more bare" id="dropMore">Read on</button>'}</div></div>
+          <div class="row"><div class="label">In the wild</div>${exampleHTML(c)}</div>
           <div class="row" id="dropMeaning">${open
-            ? `<div class="label">So it means</div><div class="meaning">${c.meaning}</div>${c.meaning_zh?`<div class="meaning-zh">${c.meaning_zh}</div>`:''}`
+            ? `<div class="label">So it means</div><div class="short">${gloss(c)}</div><div class="meaning" style="margin-top:6px">${c.meaning}</div>${c.meaning_zh?`<div class="meaning-zh">${c.meaning_zh}</div>`:''}`
             : `<button class="drop-guess" id="dropGuess">猜到了吗？ Got a guess? Tap for the meaning</button>`}</div>
-        </div>
+        </div></div>
         <div class="drop-nav">
           <button class="ghost" id="dropPrev" ${drop.i ? '' : 'disabled'}>‹ Back</button>
           <button class="primary" id="dropNext">${drop.i === n-1 ? 'Finish ✓' : 'Next word ›'}</button>
@@ -954,7 +1010,6 @@
       const m = document.getElementById('dropMore');
       if (m) m.addEventListener('click', () => { drop.expanded.add(c.id); drop.dir = ''; renderDrop(); });
       bindSwipe(document.getElementById('dropCard'), () => dropStep(1), () => dropStep(-1));
-      document.getElementById('footer').textContent = c.hanzi + ' · ' + c.pinyin;
       updateStats();
     }
     function renderDropEnd(){
@@ -962,12 +1017,12 @@
       const n = drop.words.length, left = dropUnread().length;
       buildQueue();
       const lead = Math.min(LEAD_NEW, queue.filter(c => !state[c.id] && meta.drop.read[c.id]).length);
-      const recap = drop.words.map(c => `<div class="shelf-item"><span class="shelf-hanzi">${c.hanzi}</span><span>${tonePinyin(c.pinyin)}</span><span class="shelf-gloss">${c.meaning}</span></div>`).join('');
+      const recap = drop.words.map(c => `<div class="shelf-item"><span class="shelf-hanzi">${c.hanzi}</span><span>${tonePinyin(c.pinyin)}</span><span class="shelf-gloss">${gloss(c)}</span></div>`).join('');
       main.innerHTML = `<div class="wrap">
         ${dropTop(n, n)}
         <div class="drop-card drop-end from-r" id="dropCard">
-          <div class="seal">已阅</div>
-          <h2>${left ? '这一批看完了 · Batch done' : '都看完了 · All caught up'}</h2>
+          <div class="tbar"><span>Today’s stories</span></div><div class="drop-body"><div class="seal">已阅</div>
+          <h2>${left ? '这一批看完了 Batch done' : '都看完了 All caught up'}</h2>
           <p>${drop.review ? `${n} stor${n===1?'y':'ies'} re-read.`
             : `${n} new word${n===1?'':'s'} met${drop.got ? ` · +${drop.got*DROP_XP} XP` : ''}. That counts as showing up today 🔥`}</p>
           <div class="list-left">${recap}</div>
@@ -979,7 +1034,7 @@
             ${!left && lead ? `<button class="primary" id="dropStudy">Make them stick · ${lead} card${lead===1?'':'s'} first up</button>` : ''}
             <button class="ghost" id="dropDone">${left || lead ? 'Done for now' : 'Back to Today'}</button>
           </div>
-        </div>
+        </div></div>
       </div>`;
       document.getElementById('dropClose').addEventListener('click', closeDrop);
       document.getElementById('dropDone').addEventListener('click', closeDrop);
@@ -988,7 +1043,6 @@
       const study = document.getElementById('dropStudy');
       if (study) study.addEventListener('click', () => { drop = null; startSession(); });
       bindSwipe(document.getElementById('dropCard'), () => {}, () => dropStep(-1));
-      document.getElementById('footer').textContent = `${deck.length} words in your deck`;
       updateStats();
     }
     // Dashboard greeting: the waiting drop, or (once caught up) the latest
@@ -998,8 +1052,8 @@
       if (!unread.length){
         const latest = [...deck].sort(sorters.new).slice(0, 5);
         if (!latest.length) return '';
-        return `<div class="panel"><h3>最近到货 · Latest arrivals</h3>${
-          latest.map((c, i) => `<div class="shelf-item tappable" data-latest="${i}"><span class="shelf-hanzi">${c.hanzi}</span><span>${tonePinyin(c.pinyin)}</span><span class="shelf-gloss">${c.meaning}</span></div>`).join('')
+        return `<div class="panel"><h3>最近到货 Latest arrivals</h3>${
+          latest.map((c, i) => `<div class="shelf-item tappable" data-latest="${i}"><span class="shelf-hanzi">${c.hanzi}</span><span>${tonePinyin(c.pinyin)}</span><span class="shelf-gloss">${gloss(c)}</span></div>`).join('')
         }<div class="shelf-note">✓ You’ve read everything new. Tap a word for its story — the next drop lands around ${nextDropTime()} each morning.</div></div>`;
       }
       const batch = unread.slice(0, DROP_SIZE), n = unread.length;
@@ -1007,14 +1061,14 @@
       const recent = unread.every(c => c.date_added >= todayKey());
       const title = recent ? `${n} new word${n===1?'':'s'} landed this morning`
         : `${n} new word${n===1?'':'s'} since you were last here`;
-      const sub = recent ? '' : `<div class="drop-sub">${days} day${days===1?'':'s'} of drops${n > batch.length ? ` · freshest ${batch.length} first` : ''}</div>`;
+      const sub = recent ? '' : `<div class="drop-sub">${days} day${days===1?'':'s'} of drops${n > batch.length ? `, newest ${batch.length} first` : ''}</div>`;
       const top = batch[0];
       return `<div class="panel drop-hero">
-        <div class="drop-kicker">新词到货 · ${recent ? 'Today’s drop' : 'While you were away'}</div>
+        <h3>新词到货 ${recent ? 'New today' : 'While you were away'}</h3>
         <div class="drop-title">${title}</div>${sub}
-        <div class="drop-tiles">${batch.map((c, i) => `<span class="drop-tile cat-${c.category}" style="animation-delay:${i*70}ms">${c.hanzi}</span>`).join('')}</div>
-        <div class="drop-tease"><b>${top.hanzi}</b> — ${lede(top.context, 120)}</div>
-        <button class="primary start-btn" id="dropOpen">Read the stories · ${readTime(batch.length)}</button>
+        <div class="drop-tiles">${batch.map(c => `<span class="drop-tile cat-${c.category}">${c.hanzi}</span>`).join('')}</div>
+        <div class="drop-tease"><b>${top.hanzi}</b>: ${gloss(top)}</div>
+        <button class="primary start-btn" id="dropOpen">Read the stories (${readTime(batch.length)})</button>
       </div>`;
     }
     function bindDropPanel(){
@@ -1025,11 +1079,17 @@
     }
 
     // ---------- study queue (rationed) ----------
+    // Preferences only reorder new words; nothing is ever hidden. A starter gets
+    // the oldest entries first, which are the best-known words in the deck.
+    function prefRank(c){ const t = meta.prefs && meta.prefs.topics; return t && t.length && !t.includes(c.category) ? 1 : 0; }
+    function isStarter(){ return !!meta.prefs && meta.prefs.level === 'starter'; }
     function quotaLeft(){ return Math.max(0, NEW_PER_DAY - (meta.newIntro[todayKey()] || 0)); }
     function dueCards(){ const t = now(); return deck.filter(c => { const s = state[c.id]; return s && s.due <= t; }); }
     function freshCards(){
       return deck.filter(c => !state[c.id])
-        .sort((a,b) => (b.date_added||'').localeCompare(a.date_added||'') || a._i - b._i);
+        .sort((a,b) => prefRank(a) - prefRank(b)
+          || (isStarter() ? (a.date_added||'').localeCompare(b.date_added||'') : (b.date_added||'').localeCompare(a.date_added||''))
+          || a._i - b._i);
     }
     function buildQueue(){
       const t = now();
@@ -1039,7 +1099,7 @@
       // The newest arrivals open the session, ahead of the review backlog, so
       // a short visit still meets them. Order only — scheduling is untouched.
       const from = dropWindowStart();
-      const lead = fresh.filter(c => (c.date_added||'') >= from).slice(0, LEAD_NEW);
+      const lead = (isStarter() ? [] : fresh).filter(c => (c.date_added||'') >= from).slice(0, LEAD_NEW);
       const rest = fresh.filter(c => !lead.includes(c));
       // Cards just marked Again are due a minute later; keep them at the back of
       // the session so it can't end (or pay the done bonus) before they're relearnt.
@@ -1049,7 +1109,7 @@
     }
     function updateStats(){
       const ri = rankIndex(meta.xp);
-      const line2 = `🔥${streak()} · Lv.${ri+1} ${RANKS[ri].hanzi}`;
+      const line2 = `🔥${streak()} &nbsp;Lv.${ri+1} ${RANKS[ri].hanzi}`;
       let line1;
       if (mode === 'study') line1 = session
         ? `<b>${queue.length}</b> left today`
@@ -1071,41 +1131,56 @@
 
     function renderStudy(){ drop ? renderDrop() : session ? renderSession() : renderDashboard(); }
 
-    function renderPinGate(){
+    // First visit: straight into the words, no sign-in. Two optional questions
+    // set the order new words arrive in; also reachable later from Me.
+    function isNewcomer(){ return !syncPin() && !meta.prefs && !Object.keys(state).length && !Object.keys(meta.activity).length; }
+    function renderWelcome(editing){
       const main = document.getElementById('main');
       main.className = 'study';
       document.getElementById('grades').classList.add('hidden');
       document.getElementById('progressWrap').classList.add('hidden');
-      main.innerHTML = `<div class="wrap"><div class="panel" style="text-align:center">
-        <div style="font-size:38px;font-weight:800;margin:8px 0 2px">网语</div>
-        <h3 style="margin-bottom:4px">云同步 · Cloud sync</h3>
-        <p style="color:var(--muted);font-size:14px;line-height:1.5;margin:8px 0 14px">
-          Enter your PIN and your streak, XP and review schedule<br>appear on this device.
-          First time? Pick a PIN — it becomes yours.</p>
-        <input class="search" id="gatePin" type="text" autocomplete="off" placeholder="Your PIN (4+ characters)" style="text-align:center;width:100%">
-        <div class="btn-row" style="justify-content:center;margin-top:12px">
-          <button class="primary" id="gateGo">Continue ☁️</button>
-        </div>
-        <div class="btn-row" style="justify-content:center">
-          <button class="ghost" id="gateSkip">Skip — keep progress on this device only</button>
-        </div>
-      </div></div>`;
-      document.getElementById('footer').textContent = '网语 · Netizen Vocab';
-      const input = document.getElementById('gatePin');
-      input.focus();
-      const go = () => {
-        const v = (input.value || '').trim();
-        if (v.length < 4){ toast('PIN needs at least 4 characters'); return; }
-        setPin(v);
-        render();
-        syncPull(true, true);
-      };
-      document.getElementById('gateGo').addEventListener('click', go);
-      input.addEventListener('keydown', e => { if (e.key === 'Enter') go(); });
-      document.getElementById('gateSkip').addEventListener('click', () => {
-        try { localStorage.setItem(SKIP_KEY, '1'); } catch {}
-        render();
+      const p = meta.prefs || { level:'starter', topics:[] };
+      let level = p.level; const topics = new Set(p.topics);
+      const cats = Object.keys(catLabel);
+      main.innerHTML = `<div class="wrap">${editing ? '' : deskSVG()}
+        <div class="panel welcome">
+          <h3>${editing ? 'New words you get' : '欢迎光临 Welcome'}</h3>
+          ${editing ? '' : '<h2>Learn the Chinese people really use online</h2><p>Slang, memes and jokes, a few words a day. Try it now, no account needed.</p>'}
+          <div class="label">How much Chinese internet slang do you know?</div>
+          <div class="chips wrapped">
+            <button class="chip" data-level="starter">Starting out</button>
+            <button class="chip" data-level="seasoned">I know the famous ones</button>
+          </div>
+          <div class="label">What would you like first? (optional)</div>
+          <div class="chips wrapped">${cats.map(c => `<button class="chip" data-topic="${c}">${catLabel[c]}</button>`).join('')}</div>
+          <div class="btn-row" style="margin-top:18px"><button class="primary" id="welcomeGo">${editing ? 'Save' : 'Show me my first words'}</button></div>
+          ${editing || !SYNC_URL ? '' : `<details class="more" style="margin-top:14px"><summary>I already have a PIN</summary>
+            <div class="find-row"><input class="search" id="gatePin" type="text" autocomplete="off" placeholder="Your PIN"><button class="ghost" id="gateGo">Load</button></div></details>`}
+        </div></div>`;
+      main.scrollTop = 0;
+      const paint = () => main.querySelectorAll('.chip').forEach(b => {
+        const on = b.dataset.level ? b.dataset.level === level : topics.has(b.dataset.topic);
+        b.classList.toggle('active', on); b.setAttribute('aria-pressed', on);
       });
+      paint();
+      main.querySelectorAll('.chip').forEach(b => b.addEventListener('click', () => {
+        if (b.dataset.level) level = b.dataset.level;
+        else topics.has(b.dataset.topic) ? topics.delete(b.dataset.topic) : topics.add(b.dataset.topic);
+        paint();
+      }));
+      document.getElementById('welcomeGo').addEventListener('click', () => {
+        meta.prefs = { level, topics:[...topics] };
+        if (!editing) meta.drop.since = todayKey(); // nothing landed "while they were away"
+        saveMeta();
+        if (editing){ renderMe(); toast('Saved'); } else startSession();
+      });
+      const go = document.getElementById('gateGo');
+      if (go) go.addEventListener('click', () => {
+        const v = document.getElementById('gatePin').value.trim();
+        if (v.length < 4){ toast('A PIN has at least 4 characters'); return; }
+        setPin(v); render(); syncPull(true, true);
+      });
+      updateStats();
     }
 
     function renderDashboard(){
@@ -1123,21 +1198,22 @@
       const storageWarn = storageOK ? '' :
         `<div class="warn-banner">⚠️ This browser is blocking storage — progress will NOT save here. See the Me tab.</div>`;
       const syncNudge = (SYNC_URL && !syncPin()) ?
-        `<div class="sync-nudge">☁️ New: your progress can now follow you across devices — set a PIN in <b>Me → 云同步</b></div>` : '';
+        `<div class="sync-nudge">☁️ Your progress can follow you across devices: set a PIN in <b>Me</b>, under Cloud sync</div>` : '';
 
       main.innerHTML = `<div class="wrap">
         ${storageWarn}${syncNudge}
+        ${deskSVG()}
         ${waiting ? dropHTML : ''}
-        <div class="panel" style="text-align:center">
-          <h3>今日 · Today</h3>
+        <div class="panel">
+          <h3>今日 Today</h3>
           <div class="dash-counts">
             <div class="dash-count"><b>${due}</b>reviews due</div>
             <div class="dash-count newc"><b>${newAvail}</b>new words</div>
-            <div class="dash-count"><b style="color:var(--hard)">${streak()}</b>🔥 streak</div>
+            <div class="dash-count"><b>${streak()}</b>day streak</div>
           </div>
           ${sessionSize
-            ? `<button class="${waiting ? 'ghost' : 'primary'} start-btn" id="startBtn">开始 · Start today's session (${sessionSize})</button>`
-            : `<p style="padding:14px 0 4px;color:var(--muted)">🎉 Nothing due — you're done for today.<br>Come back tomorrow, or test yourself in Quiz.</p>`}
+            ? `<button class="${waiting ? 'ghost' : 'primary'} start-btn" id="startBtn">开始 Start today’s session (${sessionSize})</button>`
+            : `<p style="padding:14px 0 4px;color:var(--muted)">🎉 Nothing due. You’re done for today.<br>Come back tomorrow, or test yourself in Quiz.</p>`}
         </div>
         ${waiting ? '' : dropHTML}
         ${inboxPanel()}
@@ -1146,13 +1222,13 @@
       if (b) b.addEventListener('click', startSession);
       bindDropPanel();
       bindInbox();
-      document.getElementById('footer').textContent = `${deck.length} words in your deck`;
       updateStats();
     }
 
     function startSession(){
       buildQueue();
       if (!queue.length){ session = null; renderDashboard(); return; }
+      undoStep = null;
       session = { size: queue.length, reviewed: 0, introduced: 0 };
       renderSession();
     }
@@ -1167,17 +1243,20 @@
       const dayAfter = dueInDays(2);
       const dueTom = deck.filter(c => { const st = state[c.id]; return st && st.due > now() && st.due < dayAfter; }).length;
       const newTom = Math.min(NEW_PER_DAY, freshCards().length);
-      main.innerHTML = `<div class="wrap"><div class="empty">
+      main.innerHTML = `<div class="wrap">
+        ${undoStep ? '<div class="undo-row"><button class="ghost" id="undoBtn">↶ Undo last answer</button></div>' : ''}
+        <div class="panel empty"><h3>今日打卡 Done for today</h3>
         <h2>🎉 今日打卡完成</h2>
         <p>Session done: ${s.reviewed} card${s.reviewed===1?'':'s'} reviewed, ${s.introduced} new word${s.introduced===1?'':'s'} met.</p>
-        <p style="font-size:13px">Tomorrow: ~${dueTom} review${dueTom===1?'':'s'} + up to ${newTom} new. Come back then — no cramming. 松弛感.</p>
+        <p style="font-size:13px">Tomorrow: ~${dueTom} review${dueTom===1?'':'s'} + up to ${newTom} new. No cramming. 松弛感.</p>
         <div class="q-actions" style="margin-top:14px">
           <button class="ghost" id="doneBack">Back to Today</button>
           <button class="primary" id="doneQuiz">Try a Quiz</button>
         </div></div></div>`;
+      const ub = document.getElementById('undoBtn');
+      if (ub) ub.addEventListener('click', undoGrade);
       document.getElementById('doneBack').addEventListener('click', renderStudy);
       document.getElementById('doneQuiz').addEventListener('click', () => setMode('quiz'));
-      document.getElementById('footer').textContent = `${deck.length} words in your deck`;
       updateStats();
     }
 
@@ -1193,21 +1272,30 @@
       current = queue[0];
       progress.style.width = Math.max(0, 100*(1 - queue.length/(session.size||1))) + '%';
       const c = current;
-      main.innerHTML = `<div class="wrap"><div class="card" id="flip">
-          ${speakBtn(c.hanzi + '。' + c.example)}
-          <span class="cat cat-${c.category}">${catLabel[c.category]||c.category}</span>
-          <div class="hanzi">${c.hanzi}</div>
-          <div class="pinyin">${tonePinyin(c.pinyin)}</div>
-          <div class="tap-hint" id="hint">tap to reveal</div>
-          <div class="back" id="back">
-            <div class="divider"></div>
-            <div class="row"><div class="label">Meaning</div><div class="meaning">${c.meaning}</div>${c.meaning_zh?`<div class="meaning-zh">${c.meaning_zh}</div>`:''}<div class="literal">lit. ${c.literal}</div></div>
-            <div class="row"><div class="label">Example</div><div class="ex-zh">${c.example}${speakBtn(c.example, true)}</div><div class="ex-py">${tonePinyin(c.example_pinyin)}</div><div class="ex-en">${c.example_translation}</div></div>
-            <div class="row"><div class="label">Where it comes from</div><div class="context">${c.context}</div></div>
-          </div></div></div>`;
+      const nick = nickFor(c.id);
+      main.innerHTML = `<div class="wrap">
+        ${undoStep ? '<div class="undo-row"><button class="ghost" id="undoBtn">↶ Undo last answer</button></div>' : ''}
+        <div class="card" id="flip">
+          <div class="tbar"><span>网语聊天室: ${catLabel[c.category]||c.category}</span></div>
+          <div class="chatlog">
+            <div class="sys">${nick} has joined the room</div>
+            <div class="msg">${avatar(nick)}<div class="who">${nick}</div><div>
+              <div class="hanzi ${hzSize(c)}">${c.hanzi}</div>
+              <div class="back pinyin-line"><div class="pinyin">${tonePinyin(c.pinyin)}${speakBtn(c.hanzi, true)}</div></div>
+            </div></div>
+            <div class="back" id="back">
+              <div class="msg">${avatar('网语')}<div class="who me">网语</div><div class="short">${gloss(c)}</div></div>
+              <div class="msg">${avatar(nick)}<div class="who">${nick}</div><div>${exampleHTML(c)}</div></div>
+              <details class="more"><summary>Full meaning and origin</summary>${detailHTML(c)}</details>
+            </div>
+          </div>
+          <div class="tap-hint" id="hint">Say it aloud, then tap to check</div>
+        </div></div>`;
+      main.scrollTop = 0;
+      const ub = document.getElementById('undoBtn');
+      if (ub) ub.addEventListener('click', undoGrade);
       document.getElementById('flip').addEventListener('click', flip);
       grades.classList.add('hidden');
-      document.getElementById('footer').textContent = c.hanzi + ' · ' + c.pinyin;
       document.getElementById('l-hard').textContent = intervalLabel(c.id,1);
       document.getElementById('l-ok').textContent = intervalLabel(c.id,2);
       document.getElementById('l-good').textContent = intervalLabel(c.id,3);
@@ -1216,13 +1304,32 @@
     function flip(){
       if (showingBack) return;
       showingBack = true;
-      document.getElementById('back').classList.add('show');
+      document.querySelectorAll('.back').forEach(b => b.classList.add('show'));
       document.getElementById('hint').style.display = 'none';
       document.getElementById('grades').classList.remove('hidden');
+    }
+    // One step back: puts the card, XP, streak and new-word count back as they
+    // were before the last grade.
+    let undoStep = null;
+    function undoGrade(){
+      if (!undoStep) return;
+      const u = undoStep; undoStep = null;
+      if (u.card) state[u.id] = JSON.parse(u.card); else delete state[u.id];
+      meta = normaliseMeta(JSON.parse(u.meta));
+      saveState(); saveMeta();
+      session = u.session;
+      buildQueue();
+      const c = deck.find(x => x.id === u.id);
+      queue = [c, ...queue.filter(x => x.id !== u.id)];
+      mode = 'study';
+      renderSession();
+      toast('Undone. Grade it again.');
     }
     function doGrade(q){
       if (!current) return;
       const firstMeeting = !state[current.id];
+      undoStep = { id: current.id, card: state[current.id] ? JSON.stringify(state[current.id]) : null,
+        meta: JSON.stringify(meta), session: { ...session } };
       grade(current.id, q);
       if (firstMeeting){
         meta.newIntro[todayKey()] = (meta.newIntro[todayKey()] || 0) + 1;
@@ -1241,18 +1348,20 @@
 
     // ---------- render: quiz ----------
     let quiz = null; // { qs:[{type,word,options,answer}], i, score, done }
+    const shuffle = a => { for (let i=a.length-1;i>0;i--){ const j = Math.floor(Math.random()*(i+1)); [a[i],a[j]] = [a[j],a[i]]; } return a; };
+    // Only words already met — studied, or read in the drop.
+    function metWords(){ return deck.filter(c => state[c.id] || meta.drop.read[c.id]); }
+    const QUIZ_MIN = 4;
     function makeQuiz(){
-      const pool = [...deck].sort(() => Math.random()-0.5).slice(0, Math.min(8, deck.length));
+      const pool = shuffle(metWords()).slice(0, 8);
       const qs = pool.map(w => {
-        const others = deck.filter(o => o.id !== w.id).sort(() => Math.random()-0.5).slice(0,3);
+        // Prefer wrong answers from the same category, so they're believable.
+        const others = shuffle(deck.filter(o => o.id !== w.id && gloss(o) !== gloss(w)));
+        const wrong = [...others.filter(o => o.category === w.category), ...others.filter(o => o.category !== w.category)].slice(0, 3);
         const types = ['h2m','m2h'];
-        if (w.example && w.example.includes(w.hanzi)) types.push('blank');
+        if (w.example.includes(w.hanzi)) types.push('blank');
         const type = types[Math.floor(Math.random()*types.length)];
-        let options, answer;
-        if (type === 'h2m'){ options = [w, ...others].map(o => o.meaning); answer = w.meaning; }
-        else { options = [w, ...others].map(o => o.hanzi); answer = w.hanzi; }
-        options.sort(() => Math.random()-0.5);
-        return { type, word:w, options, answer };
+        return { type, word:w, options: shuffle([w, ...wrong]) };
       });
       return { qs, i:0, score:0, done:false, answered:false };
     }
@@ -1261,84 +1370,78 @@
       main.className = 'quiz';
       document.getElementById('grades').classList.add('hidden');
       document.getElementById('progressWrap').classList.add('hidden');
-      document.getElementById('footer').textContent = 'Quiz · earn XP, no effect on your review schedule';
-
-      if (deck.length < 4){
-        main.innerHTML = '<div class="wrap"><div class="empty"><h2>Need more words</h2><p>The quiz needs at least 4 words in the deck.</p></div></div>';
-        return;
-      }
+      updateStats();
       if (!quiz){
-        main.innerHTML = `<div class="wrap"><div class="empty">
-          <h2>测验 · Quiz</h2>
-          <p>Eight quick questions drawn from your own deck.<br>Hanzi → meaning, meaning → hanzi, and fill-the-blank.</p>
-          <button class="primary" id="qstart">开始 · Start</button></div></div>`;
-        document.getElementById('qstart').addEventListener('click', () => { quiz = makeQuiz(); renderQuiz(); });
-        updateStats();
+        const n = metWords().length, ready = n >= QUIZ_MIN;
+        main.innerHTML = `<div class="wrap"><div class="panel empty"><h3>测验 Quiz</h3>
+          <h2>${ready ? 'Do you still remember them?' : 'Meet a few words first'}</h2>
+          <p>${ready ? `${Math.min(8, n)} questions on words you’ve already met. Earns XP and doesn’t change your reviews.`
+            : `The quiz only uses words you’ve met. You have ${n} so far and need ${QUIZ_MIN}.`}</p>
+          <button class="primary" id="qstart">${ready ? '开始 Start' : 'Go to Study'}</button></div></div>`;
+        document.getElementById('qstart').addEventListener('click', () => {
+          if (!ready) return setMode('study');
+          quiz = makeQuiz(); renderQuiz();
+        });
         return;
       }
       if (quiz.done){
         const pct = quiz.score / quiz.qs.length;
         const verdict = pct >= 0.9 ? 'yyds！绝绝子！' : pct >= 0.7 ? '不错不错 👍' : pct >= 0.5 ? '还行，加油！' : '别内耗，再来一轮！';
-        main.innerHTML = `<div class="wrap"><div class="q-result">
+        main.innerHTML = `<div class="wrap"><div class="panel q-result"><h3>测验 Result</h3>
           <div class="q-verdict">${verdict}</div>
-          <div class="q-score">${quiz.score}<span style="font-size:22px;color:var(--muted)">/${quiz.qs.length}</span></div>
-          <div class="q-xp">+${quiz.score*10 + (pct>=0.8?10:0)} XP earned</div>
+          <div class="q-score">${quiz.score}/${quiz.qs.length}</div>
+          <div class="q-xp">+${quiz.xp || 0} XP earned</div>
           <div class="q-actions">
-            <button class="primary" id="qagain">再来一轮</button>
+            <button class="primary" id="qagain">再来一轮 Again</button>
             <button class="ghost" id="qback">Back to Study</button>
           </div></div></div>`;
         document.getElementById('qagain').addEventListener('click', () => { quiz = makeQuiz(); renderQuiz(); });
         document.getElementById('qback').addEventListener('click', () => setMode('study'));
-        updateStats();
         return;
       }
-      const q = quiz.qs[quiz.i];
-      const w = q.word;
-      let promptHTML, typeLabel, optCls;
-      if (q.type === 'h2m'){
-        typeLabel = 'What does this mean?';
-        promptHTML = `<div class="q-prompt-hanzi">${w.hanzi}</div><div class="q-prompt-py">${tonePinyin(w.pinyin)}</div>`;
-        optCls = '';
-      } else if (q.type === 'm2h'){
-        typeLabel = 'Which word is this?';
-        promptHTML = `<div class="q-prompt-text">${w.meaning}</div>`;
-        optCls = 'hz';
-      } else {
-        typeLabel = 'Fill the blank';
-        promptHTML = `<div class="q-prompt-text" style="font-size:20px">${w.example.split(w.hanzi).join('<span style="color:var(--red);font-weight:800">＿＿</span>')}</div>
-          <div class="q-prompt-py" style="margin-top:8px">${w.example_translation}</div>`;
-        optCls = 'hz';
-      }
+      const q = quiz.qs[quiz.i], w = q.word;
+      const [ask, prompt] = q.type === 'h2m' ? ['What does this mean?', `<div class="q-prompt-hanzi">${w.hanzi}</div>`]
+        : q.type === 'm2h' ? ['Which word is this?', `<div class="q-prompt-text">${gloss(w)}</div>`]
+        : ['Fill the gap', `<div class="q-prompt-text">${w.example.split(w.hanzi).join('<span class="hl">＿＿</span>')}</div><div class="q-prompt-py">${w.example_translation}</div>`];
       main.innerHTML = `<div class="wrap">
-        <div class="q-progress">${quiz.i+1} / ${quiz.qs.length} · score ${quiz.score}</div>
-        <div class="q-card"><div class="q-type">${typeLabel}</div>${promptHTML}</div>
-        <div class="opts">${q.options.map(o => `<button class="opt ${optCls}" data-v="${o.replace(/"/g,'&quot;')}">${o}</button>`).join('')}</div>
+        <div class="q-card"><div class="tbar"><span>测验 Question ${quiz.i+1} of ${quiz.qs.length}</span></div>
+          <div class="chatlog"><div class="q-type">${ask}</div>${prompt}</div></div>
+        <div class="opts">${q.options.map(o => `<button class="opt ${q.type === 'h2m' ? '' : 'hz'}" data-id="${o.id}">${q.type === 'h2m' ? gloss(o) : o.hanzi}</button>`).join('')}</div>
+        <div id="qafter" aria-live="polite"></div>
       </div>`;
+      main.scrollTop = 0;
       main.querySelectorAll('.opt').forEach(btn => btn.addEventListener('click', () => answerQuiz(btn)));
-      updateStats();
     }
+    // The answer stays up until Next, so a mistake can be read.
     function answerQuiz(btn){
       if (quiz.answered) return;
       quiz.answered = true;
-      const q = quiz.qs[quiz.i];
-      const right = btn.dataset.v === q.answer;
+      const w = quiz.qs[quiz.i].word;
+      const right = btn.dataset.id === w.id;
       document.querySelectorAll('.opt').forEach(b => {
         b.disabled = true;
-        if (b.dataset.v === q.answer) b.classList.add('correct');
+        if (b.dataset.id === w.id) b.classList.add('correct');
       });
       if (!right) btn.classList.add('wrong');
       if (right) quiz.score++;
+      quiz.xp = (quiz.xp || 0) + (right ? 10 : 2);
       logActivity();
       addXP(right ? 10 : 2);
-      setTimeout(() => {
-        quiz.i++; quiz.answered = false;
-        if (quiz.i >= quiz.qs.length){
-          quiz.done = true;
-          const pct = quiz.score/quiz.qs.length;
-          if (pct >= 0.8){ addXP(10); confetti(); }
-        }
-        renderQuiz();
-      }, right ? 650 : 1400);
+      const el = document.getElementById('qafter');
+      el.innerHTML = `<div class="q-after"><b>${w.hanzi}</b> ${w.pinyin}${speakBtn(w.hanzi, true)}<br>${gloss(w)}
+        <button class="ghost" id="qnext">${quiz.i === quiz.qs.length-1 ? 'See your score' : 'Next question'}</button></div>`;
+      const next = document.getElementById('qnext');
+      next.addEventListener('click', quizNext);
+      next.focus({ preventScroll:true });
+      el.scrollIntoView({ block:'nearest' });
+    }
+    function quizNext(){
+      quiz.i++; quiz.answered = false;
+      if (quiz.i >= quiz.qs.length){
+        quiz.done = true;
+        if (quiz.score/quiz.qs.length >= 0.8){ quiz.xp += 10; addXP(10); confetti(); }
+      }
+      renderQuiz();
     }
 
     // ---------- live search boxes ----------
@@ -1367,7 +1470,7 @@
       if (searchText){
         const norm = s => (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
         const q = norm(searchText);
-        return norm(c.hanzi).includes(q) || norm(c.pinyin).includes(q) || norm(c.meaning).includes(q) || norm(c.meaning_zh).includes(q);
+        return norm(c.hanzi).includes(q) || norm(c.pinyin).includes(q) || norm(c.short).includes(q) || norm(c.meaning).includes(q) || norm(c.meaning_zh).includes(q);
       }
       return true;
     }
@@ -1378,75 +1481,76 @@
       category: (a,b) => (catLabel[a.category]||a.category).localeCompare(catLabel[b.category]||b.category) || a.pinyin.localeCompare(b.pinyin),
       known: (a,b) => { const ra=(state[a.id]?.reps)||0, rb=(state[b.id]?.reps)||0; return ra-rb || (state[a.id]?.interval||0)-(state[b.id]?.interval||0); }
     };
+    const BROWSE_PAGE = 40;
+    let browseShown = BROWSE_PAGE, browseOptsOpen = false;
+    function browseRow(c){
+      const k = knowLevel(c.id);
+      return `<div class="item" data-id="${c.id}" tabindex="0" role="button" aria-expanded="false">
+        <div class="item-head"><span class="item-hanzi">${c.hanzi}</span><span class="item-py">${tonePinyin(c.pinyin)}</span><span class="item-spacer"></span><span class="dot ${k.cls}" title="${k.label}"></span></div>
+        <div class="item-meaning">${gloss(c)}</div><div class="item-body"></div></div>`;
+    }
     function renderBrowse(){
       const main = document.getElementById('main');
       main.className = 'browse';
       document.getElementById('grades').classList.add('hidden');
       document.getElementById('progressWrap').classList.add('hidden');
-      document.getElementById('footer').textContent = `${deck.length} words in your deck`;
 
       const cats = ['all', ...Array.from(new Set(deck.map(c=>c.category)))];
       const chips = cats.map(cat =>
         `<button class="chip ${cat===filterCat?'active':''}" data-cat="${cat}">${cat==='all'?'All':(catLabel[cat]||cat)}</button>`
       ).join('');
 
-      const rows = deck.filter(passesFilter).sort(sorters[sortBy]).map(c => {
-        const k = knowLevel(c.id);
-        return `<div class="item" data-id="${c.id}">
-            <div class="item-head">
-              <span class="item-hanzi">${c.hanzi}</span>
-              <span class="item-py">${tonePinyin(c.pinyin)}</span>
-              <span class="item-spacer"></span>
-              <span class="item-tag cat-${c.category}">${catLabel[c.category]||c.category}</span>
-              <span class="dot ${k.cls}" title="${k.label}"></span>
-            </div>
-            <div class="item-meaning">${c.meaning}</div>
-            <div class="item-body">
-              <div class="row"><div class="label">Meaning</div><div class="meaning">${c.meaning}</div>${c.meaning_zh?`<div class="meaning-zh">${c.meaning_zh}</div>`:''}<div class="literal">lit. ${c.literal}</div></div>
-              <div class="row"><div class="label">Example</div><div class="ex-zh">${c.example}${speakBtn(c.example, true)}</div><div class="ex-py">${tonePinyin(c.example_pinyin)}</div><div class="ex-en">${c.example_translation}</div></div>
-              <div class="row"><div class="label">Where it comes from</div><div class="context">${c.context}</div></div>
-              <div class="row"><div class="label">Status</div><div class="meaning">${k.label}${speakBtn(c.hanzi, true)}</div></div>
-            </div>
-          </div>`;
-      }).join('');
-
+      const words = deck.filter(passesFilter).sort(sorters[sortBy]);
       main.innerHTML = `<div class="wrap">
         <div class="toolbar">
-          <input class="search" id="search" type="search" placeholder="搜索 · search hanzi, pinyin or meaning" value="${searchText.replace(/"/g,'&quot;')}">
-          <div class="sort-row">
-            <label for="sort">Sort</label>
+          <input class="search" id="search" type="search" aria-label="Search words" placeholder="搜索 Search hanzi, pinyin, meaning" value="${searchText.replace(/"/g,'&quot;')}">
+          <div class="chips">${chips}</div>
+          <details class="options" id="browseOpts" ${browseOptsOpen ? 'open' : ''}><summary>Sort, filter and export</summary><div class="options-body">
+            <div class="sort-row"><label for="sort">Sort by</label>
             <select id="sort">
               <option value="new">Newest added</option>
               <option value="old">Oldest added</option>
               <option value="pinyin">Pinyin A–Z</option>
               <option value="category">Category</option>
               <option value="known">Least known first</option>
-            </select>
-          </div>
-          <div class="chips">${chips}</div>
-          <div class="chips">
-            <button class="chip ${hidePrinted?'active':''}" id="hidePrinted" title="Leave out words already on a printed glossary — applies to the list and to exports">Hide printed (${deck.filter(c=>c.printed).length})</button>
-          </div>
-          <div class="export-row">
-            <span class="label">Export</span>
-            <button class="export-btn" id="exportCsv" title="Download the words shown as a CSV (opens in Excel)">Excel (CSV)</button>
-            <button class="export-btn" id="exportXml" title="Download the words shown as XML">XML</button>
-          </div>
+            </select></div>
+            <div><button class="chip ${hidePrinted?'active':''}" id="hidePrinted" aria-pressed="${hidePrinted}" title="Leave out words already on a printed glossary, in the list and in exports">Hide printed (${deck.filter(c=>c.printed).length})</button></div>
+            <div class="export-row"><span>Export these ${words.length}</span>
+              <button class="export-btn" id="exportCsv">Excel (CSV)</button>
+              <button class="export-btn" id="exportXml">XML</button></div>
+          </div></details>
         </div>
-        <div class="list">${rows || '<div class="empty">Nothing matches.</div>'}</div>
+        ${words.length ? `<div class="list" id="wordList">${words.slice(0, browseShown).map(browseRow).join('')}</div>` : '<div class="panel empty" id="wordList"><h3>No matches</h3><p>Try fewer letters, or choose All.</p></div>'}
+        ${words.length > browseShown ? `<button class="more-btn" id="showMore">Show more (${words.length - browseShown} left)</button>` : ''}
       </div>`;
 
       const sel = document.getElementById('sort');
       sel.value = sortBy;
-      sel.addEventListener('change', e => { sortBy = e.target.value; renderBrowse(); });
-      bindLiveSearch(document.getElementById('search'), v => { searchText = v; renderBrowse(); });
-      main.querySelectorAll('.chip[data-cat]').forEach(ch => ch.addEventListener('click', () => { filterCat = ch.dataset.cat; renderBrowse(); }));
-      document.getElementById('hidePrinted').addEventListener('click', () => { hidePrinted = !hidePrinted; renderBrowse(); });
+      sel.addEventListener('change', e => { sortBy = e.target.value; browseShown = BROWSE_PAGE; renderBrowse(); });
+      bindLiveSearch(document.getElementById('search'), v => { searchText = v; browseShown = BROWSE_PAGE; renderBrowse(); });
+      main.querySelectorAll('.chip[data-cat]').forEach(ch => ch.addEventListener('click', () => { filterCat = ch.dataset.cat; browseShown = BROWSE_PAGE; renderBrowse(); }));
+      document.getElementById('hidePrinted').addEventListener('click', () => { hidePrinted = !hidePrinted; browseShown = BROWSE_PAGE; renderBrowse(); });
       document.getElementById('exportCsv').addEventListener('click', () => exportDeck('csv'));
       document.getElementById('exportXml').addEventListener('click', () => exportDeck('xml'));
-      main.querySelectorAll('.item').forEach(it => it.addEventListener('click', e => {
-        if (!e.target.closest('.speak')) it.classList.toggle('open');
-      }));
+      const list = document.getElementById('wordList');
+      list.addEventListener('click', e => {
+        const it = e.target.closest('.item');
+        if (!it || e.target.closest('.speak') || e.target.closest('.item-body')) return;
+        const body = it.querySelector('.item-body');
+        if (!body.innerHTML){
+          const c = deck.find(x => x.id === it.dataset.id);
+          body.innerHTML = `<div class="row">${exampleHTML(c)}</div>${detailHTML(c)}<div class="kv">${catLabel[c.category]||c.category}, ${knowLevel(c.id).label.toLowerCase()} ${speakBtn(c.hanzi, true)}</div>`;
+        }
+        it.setAttribute('aria-expanded', it.classList.toggle('open'));
+      });
+      list.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('item')){ e.preventDefault(); e.target.click(); } });
+      const more = document.getElementById('showMore');
+      if (more) more.addEventListener('click', () => {
+        list.insertAdjacentHTML('beforeend', words.slice(browseShown, browseShown + BROWSE_PAGE).map(browseRow).join(''));
+        browseShown += BROWSE_PAGE;
+        if (browseShown >= words.length) more.remove(); else more.textContent = `Show more (${words.length - browseShown} left)`;
+      });
+      document.getElementById('browseOpts').addEventListener('toggle', e => { browseOptsOpen = e.target.open; });
       updateStats();
     }
 
@@ -1454,7 +1558,7 @@
     // Columns to export, in order. Edward will refine this list / structure later.
     // `sources` is an array of {url, note, lang}; it's flattened per format below
     // (one delimited cell in CSV, nested <source> elements in XML).
-    const EXPORT_COLUMNS = ['id','hanzi','pinyin','literal','meaning','meaning_zh','example','example_pinyin','example_translation','context','category','date_added','printed','sources'];
+    const EXPORT_COLUMNS = ['id','hanzi','pinyin','literal','short','meaning','meaning_zh','example','example_pinyin','example_translation','context','category','date_added','printed','sources'];
 
     // Flatten the sources array into a single CSV cell: "note — url (lang)" per
     // source, joined by " | ". Empty string if none.
@@ -1578,7 +1682,6 @@
       main.querySelectorAll('.item').forEach(it => it.addEventListener('click', e => {
         if (!e.target.closest('.speak')) it.classList.toggle('open');
       }));
-      document.getElementById('footer').textContent = `${set.items.length} entries · reference only, not reviewed`;
       updateStats();
     }
 
@@ -1588,7 +1691,6 @@
       main.className = 'me';
       document.getElementById('grades').classList.add('hidden');
       document.getElementById('progressWrap').classList.add('hidden');
-      document.getElementById('footer').textContent = '网语 · your netizen journey';
 
       const ri = rankIndex(meta.xp);
       const rank = RANKS[ri], next = RANKS[ri+1];
@@ -1618,7 +1720,7 @@
 
       main.innerHTML = `<div class="wrap">
         <div class="panel">
-          <h3>Netizen rank</h3>
+          <h3>我的等级 Netizen rank</h3>
           <div class="rank-row">
             <div>
               <div class="rank-hanzi">${rank.hanzi}</div>
@@ -1628,22 +1730,23 @@
             <span class="lv-badge">Lv.${ri+1} · ${meta.xp} XP</span>
           </div>
           <div class="xpbar"><div style="width:${pct}%"></div></div>
-          <div class="xp-caption"><span>${rank.hanzi}</span><span>${next ? next.xp - meta.xp + ' XP to ' + next.hanzi : 'MAX — 永远的神'}</span></div>
+          <div class="xp-caption"><span>${rank.hanzi}</span><span>${next ? next.xp - meta.xp + ' XP to ' + next.hanzi : 'top rank'}</span></div>
+          <div class="shelf-next">${DESK_ITEMS[ri] ? `Next for your desk: <b>${DESK_ITEMS[ri]}</b>, when you reach ${next.hanzi}.` : 'Your desk has everything on it.'}</div>
         </div>
 
         <div class="panel">
-          <h3>打卡 · Streak</h3>
-          <div class="streak-row"><span class="streak-num">🔥 ${streak()}</span><span class="streak-cap">day${streak()===1?'':'s'} in a row — study daily to keep the flame alive</span></div>
+          <h3>打卡 Streak</h3>
+          <div class="streak-row"><span class="odo">${String(streak()).padStart(3,'0').split('').map(n => `<i>${n}</i>`).join('')}</span><span class="streak-cap">day${streak()===1?'':'s'} in a row. Study daily to keep it going.</span></div>
           <div class="heat">${heat}</div>
         </div>
 
         <div class="panel">
-          <h3>今日一词 · Word of the day</h3>
+          <h3>今日一词 Word of the day</h3>
           <div class="wotd" id="wotd">
             <span class="wotd-hanzi">${w.hanzi}</span>
             <div class="wotd-body">
               <div>${tonePinyin(w.pinyin)}</div>
-              <div class="wotd-meaning">${w.meaning}</div>
+              <div class="wotd-meaning">${gloss(w)}</div>
             </div>
             ${speakBtn(w.hanzi + '。' + w.example, true)}
           </div>
@@ -1654,20 +1757,20 @@
           ${barRow('Known', counts.known, 'var(--known)')}
           ${barRow('Learning', counts.learning, 'var(--learning)')}
           ${barRow('New', counts.new, 'var(--new)')}
-          <div class="cat-counts">${Object.entries(catCounts).map(([c,n]) => `<span>${catLabel[c]||c} · ${n}</span>`).join('')}</div>
+          <div class="cat-counts">${Object.entries(catCounts).map(([c,n]) => `<span>${catLabel[c]||c} ${n}</span>`).join('')}</div>
         </div>
 
         ${SYNC_URL ? `<div class="panel">
-          <h3>云同步 · Cloud sync</h3>
+          <h3>云同步 Cloud sync</h3>
           ${syncPin() ? `
             <div class="kv">Status: <b id="syncLine">${syncLabel()}</b></div>
-            <div class="kv" style="color:var(--muted);font-size:12px">Saves to the cloud moments after every change; loads wherever you enter the same PIN. Last-writer wins.</div>
+            <div class="kv" style="color:var(--muted);font-size:13px">Saves to the cloud moments after every change; loads wherever you enter the same PIN. Last-writer wins.</div>
             <div class="btn-row">
               <button class="ghost" id="syncNow">Sync now</button>
               <button class="ghost" id="syncOff">Turn off on this device</button>
             </div>`
           : `
-            <div class="kv" style="color:var(--muted);font-size:12px">Pick a PIN — 4+ characters, a word plus digits is best (e.g. mango88). Enter the same PIN on any device and your streak, XP and review schedule follow you. Don’t reuse a password you care about.</div>
+            <div class="kv" style="color:var(--muted);font-size:13px">Pick a PIN — 4+ characters, a word plus digits is best (e.g. mango88). Enter the same PIN on any device and your streak, XP and review schedule follow you. Don’t reuse a password you care about.</div>
             <input class="search" id="pinInput" type="text" autocomplete="off" placeholder="Choose your PIN">
             <div class="btn-row"><button class="primary" id="syncOn">Enable sync</button></div>`}
         </div>` : ''}
@@ -1676,7 +1779,7 @@
           <h3>Storage &amp; backup</h3>
           ${storageOK ? '' : '<div class="warn-banner">⚠️ Storage is blocked in this browser context — progress cannot save here.</div>'}
           <div class="kv">Running as: <b>${isStandalone() ? 'installed app (home screen)' : 'browser tab'}</b></div>
-          <div class="kv" style="color:var(--muted);font-size:12px">The installed app and the browser keep <i>separate</i> progress on iPhone — pick one and stick to it.</div>
+          <div class="kv" style="color:var(--muted);font-size:13px">The installed app and the browser keep <i>separate</i> progress on iPhone — pick one and stick to it.</div>
           <div class="kv">Last saved: <b>${meta.lastSaved ? new Date(meta.lastSaved).toLocaleString() : '— nothing saved yet'}</b></div>
           <div class="btn-row">
             <button class="ghost" id="backupBtn">Copy backup</button>
@@ -1684,6 +1787,12 @@
           </div>
           <textarea class="backup-area" id="backupArea" style="display:none"></textarea>
           <div class="btn-row" id="loadRow" style="display:none"><button class="primary" id="loadBtn">Load backup</button></div>
+        </div>
+
+        <div class="panel">
+          <h3>New words you get</h3>
+          <div class="kv">${meta.prefs ? `Level: <b>${isStarter() ? 'Starting out' : 'I know the famous ones'}</b><br>Topics first: <b>${meta.prefs.topics.length ? meta.prefs.topics.map(t => catLabel[t]).join(', ') : 'a bit of everything'}</b>` : 'Newest words first, from every category.'}</div>
+          <div class="btn-row"><button class="ghost" id="prefsBtn">Change level and topics</button></div>
         </div>
 
         <div class="panel">
@@ -1710,6 +1819,7 @@
         ta.style.display='block'; ta.value=''; ta.placeholder='Paste your backup here, then press Load';
         document.getElementById('loadRow').style.display='flex'; ta.focus();
       });
+      document.getElementById('prefsBtn').addEventListener('click', () => renderWelcome(true));
       const syncOn = document.getElementById('syncOn');
       if (syncOn) syncOn.addEventListener('click', () => {
         const v = (document.getElementById('pinInput').value || '').trim();
@@ -1750,6 +1860,7 @@
       document.getElementById('moreBtn').classList.toggle('active', !!REF_MODES[m]);
       if (m === 'study'){ buildQueue(); }
       if (m !== 'quiz') quiz = null;
+      if (m !== 'study') undoStep = null;
       drop = null; // leaving (or re-tapping Study) closes the story reader
       refSearch = ''; // each mode opens on a fresh, unfiltered list
       render();
@@ -1785,8 +1896,10 @@
         const opts = document.querySelectorAll('.opt');
         const i = parseInt(e.key,10)-1;
         if (opts[i]) answerQuiz(opts[i]);
-      }
+      } else if (mode === 'quiz' && quiz && quiz.answered && e.key === 'Enter' && e.target.id !== 'qnext'){ quizNext(); }
     });
+
+    document.querySelectorAll('[data-ico]').forEach(b => b.insertAdjacentHTML('afterbegin', icon(b.dataset.ico)));
 
     // ---------- load ----------
     document.addEventListener('visibilitychange', () => { if (document.hidden) flushSync(); else syncPull(); });
@@ -1794,7 +1907,7 @@
     fetch('vocab.json?_=' + Date.now()).then(r => r.json()).then(data => {
       deck = defang(data).filter(c => SLUG.test(c.id) && SLUG.test(c.category)).map((c,i) => ({ ...c, _i:i }));
       buildQueue();
-      if (needsPinGate()){ renderPinGate(); }
+      if (isNewcomer()) renderWelcome();
       else { render(); syncPull(); }
     }).catch(err => {
       document.getElementById('main').innerHTML = '<div class="wrap"><div class="empty"><h2>Couldn\'t load vocab</h2><p>'+err+'</p></div></div>';

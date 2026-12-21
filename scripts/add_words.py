@@ -22,10 +22,11 @@ from pathlib import Path
 # String fields — every one required and non-empty. `sources` is handled
 # separately below because it is an array, not a string.
 REQUIRED = [
-    "id", "hanzi", "pinyin", "literal", "meaning", "meaning_zh",
+    "id", "hanzi", "pinyin", "literal", "short", "meaning", "meaning_zh",
     "example", "example_pinyin", "example_translation", "context",
     "category", "date_added",
 ]
+SHORT_MAX = 60  # characters; it has to fit a quiz button on a phone
 CATEGORIES = {"slang", "social", "meme", "abbreviation", "news", "chengyu"}
 SOURCE_LANGS = {"zh", "en"}
 
@@ -95,6 +96,10 @@ def validate(entry, i):
     if entry["category"] not in CATEGORIES:
         errs.append(f"entry {i} ({entry['hanzi']}): category '{entry['category']}' "
                     f"not one of {sorted(CATEGORIES)}")
+    if len(entry["short"]) > SHORT_MAX:
+        errs.append(f"entry {i} ({entry['hanzi']}): 'short' is {len(entry['short'])} characters, max {SHORT_MAX}")
+    if re.search(r"[\u3400-\u9fff]", entry["short"]):
+        errs.append(f"entry {i} ({entry['hanzi']}): 'short' must be plain English, no hanzi (it's a quiz prompt)")
     if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", entry["date_added"]):
         errs.append(f"entry {i} ({entry['hanzi']}): date_added must be YYYY-MM-DD")
     # Optional: the date this word went out on a printed glossary. Set by hand
