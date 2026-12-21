@@ -344,6 +344,61 @@
     .confetti-bit { position: fixed; top: -30px; z-index: 60; pointer-events: none; font-size: 22px; animation: drop linear forwards; }
     @keyframes drop { to { transform: translateY(105vh) rotate(720deg); opacity: .9; } }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .confetti-bit { display: none; } .toast { opacity: 1; } }
+
+    /* ---- calmer pass: flat surfaces, one accent per screen ---- */
+    :root { --desk: #35757c; --face: #eeebe2; --card: #fbf8ef; --ink: #23231f; --muted: #57564f; --line: #dcd8cb; --title1: #2a559f; --sticky: #fbe48a; --edge: #6b685d; }
+    @media (prefers-color-scheme: dark) { :root { --desk: #16242c; --face: #26313a; --card: #1d262e; --ink: #e6e4dc; --muted: #a9b1b6; --line: #3a4751; --title1: #2b4f8c; --sticky: #d8c05c; --edge: #55636f; } }
+    body { background-image: none; }
+    header, .panel > h3, .tbar { background: var(--title1); }
+    .panel > h3::after, .tbar::after { display: none; }
+    .chat-win .tbar::after { display: block; }
+    .panel, .card, .q-card, .drop-card, .item, header, .taskbar, .sidebar, .grades, .toolbar,
+    .tab, .grade, .chip, .opt, .speak, .sb-item, button.primary, button.ghost, .export-btn, .more-btn, .options summary,
+    .sunk, .search, select, .dash-count, .backup-area, .chatlog, .tab.active, .chip.active, .options[open] summary { box-shadow: none; }
+    .panel, .card, .q-card, .drop-card { filter: none; box-shadow: 3px 3px 0 rgba(0,0,0,.16); }
+    .grade, .chip, .opt, .sb-item, button.primary, button.ghost, .export-btn, .more-btn, .options summary { box-shadow: 0 2px 0 var(--edge); }
+    .speak { border-color: transparent; background: transparent; }
+    .chatlog, .drop-body, .q-card .chatlog { border: 0; margin: 0; }
+    .card .tbar, .q-card .tbar, .drop-card .tbar { margin: 0; }
+    .chatlog { padding: 18px 16px; }
+    .dash-count { background: transparent; border: 0; }
+    .taskbar { gap: 0; padding-top: 0; }
+    .tab { border: 0; border-top: 3px solid transparent; background: none; min-height: 52px; }
+    .tab.active { background: none; border-top-color: var(--title1); }
+    .drop-tile:nth-child(n) { transform: none; box-shadow: none; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+    .sync-nudge { background: var(--face); color: var(--ink); }
+    .chip.active { background: var(--title1); color: #fff; }
+    .grade { border-top-width: 4px; }
+
+    /* ---- easier reading, dyslexia included: wide plain letters, room between
+       lines and words, soft contrast, left-aligned, no italics or capitals ---- */
+    :root {
+      --read: Verdana, "DejaVu Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+      --ui: Verdana, "DejaVu Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    body { font-size: 16px; line-height: 1.5; word-spacing: .08em; letter-spacing: .01em; }
+    .hanzi, .ex-zh, .meaning-zh, .item-hanzi, .q-prompt-hanzi, .opt.hz, .shelf-hanzi { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; letter-spacing: .03em; word-spacing: 0; }
+    .short { font-size: 19px; line-height: 1.5; }
+    .meaning, .context, .drop-story, .ref-note, .ref-gloss, .ex-en, .kv, .welcome p, .empty p, .drop-end p { font-size: 16px; line-height: 1.65; text-align: left; }
+    .empty .primary { width: 100%; } .panel.empty { text-align: left; }
+    .meaning p, .context p { margin: 0 0 .9em; }
+    .meaning-zh { line-height: 1.75; margin-top: 10px; }
+    .ex-zh { font-size: 20px; line-height: 1.65; }
+    .ex-py { font-size: 15px; line-height: 1.6; margin-top: 8px; color: var(--muted); }
+    .ex-en { margin-top: 8px; }
+    .label { font-size: 14px; margin-bottom: 6px; color: var(--ink); }
+    .row { margin: 20px 0; }
+    .msg { margin-bottom: 22px; }
+    .item { padding: 13px 14px; }
+    .item-meaning { font-size: 15px; line-height: 1.5; margin-top: 3px; white-space: normal; }
+    .opt { font-size: 16px; line-height: 1.5; }
+    .sys, .who, .tab, .grade small, .q-type, .drop-date, .xp-caption, .dash-count, .legend small { font-size: 13px; }
+    .literal, .drop-sub, .streak-cap, .rank-desc, .sb-sub, .sb-foot, .shelf-note, .wotd-meaning { font-size: 15px; line-height: 1.5; }
+    .listen { display: inline-flex; align-items: center; min-height: 42px; margin: 6px 0 0; padding: 8px 14px; font: 14px var(--ui); background: var(--face); color: var(--ink); border: 1px solid var(--edge); width: auto; height: auto; }
+    #toasts { top: calc(env(safe-area-inset-top) + 3px); }
+    .toast { box-shadow: none; padding: 6px 14px; }
+    .drop-tile.cat-chengyu { color: var(--ink) !important; }
+    .hl.keep { white-space: nowrap; }
   </style>
 </head>
 <body>
@@ -688,12 +743,21 @@
     // entries; the fallback covers one that slipped through without it.
     function gloss(c){ return c.short || lede(c.meaning, 60); }
     function exampleHTML(c){
-      const zh = c.example.split(c.hanzi).join(`<span class="hl">${c.hanzi}</span>`);
-      return `<div class="ex-zh">${zh}${speakBtn(c.example, true)}</div><div class="ex-py">${tonePinyin(c.example_pinyin)}</div><div class="ex-en">${c.example_translation}</div>`;
+      const zh = c.example.split(c.hanzi).join(`<span class="hl ${[...c.hanzi].length < 7 ? 'keep' : ''}">${c.hanzi}</span>`);
+      return `<div class="ex-zh">${zh}${speakBtn(c.example, true)}</div><div class="ex-py">${c.example_pinyin}</div><div class="ex-en">${c.example_translation}</div>`;
+    }
+    // Long passages are broken at sentence ends into short paragraphs.
+    function paras(text){
+      const out = [''];
+      for (const p of text.match(/[\s\S]+?(?:[.!?][)'"’”]*(?=\s+[A-Z'"‘“\u4e00-\u9fff《#])|[。！？][”’）]*|$)/g) || [text]){
+        if (out[out.length-1].length > 170) out.push('');
+        out[out.length-1] += p;
+      }
+      return out.filter(p => p.trim()).map(p => `<p>${p.trim()}</p>`).join('');
     }
     function detailHTML(c){
-      return `<div class="row"><div class="label">In full</div><div class="meaning">${c.meaning}</div>${c.meaning_zh?`<div class="meaning-zh">${c.meaning_zh}</div>`:''}<div class="literal">Literally: ${c.literal}</div></div>
-        <div class="row"><div class="label">Where it comes from</div><div class="context">${c.context}</div></div>`;
+      return `<div class="row"><div class="label">In full</div><div class="meaning">${paras(c.meaning)}</div><button class="speak listen" data-lang="en-GB" data-say="${esc(c.meaning)}">🔊 Read it to me</button>${c.meaning_zh?`<div class="meaning-zh">${c.meaning_zh}</div>`:''}<div class="literal">Literally: ${c.literal}</div></div>
+        <div class="row"><div class="label">Where it comes from</div><div class="context">${paras(c.context)}</div></div>`;
     }
     function inboxPanel(){
       if (!SYNC_URL) return '';
@@ -771,11 +835,11 @@
     }
 
     // ---------- speech ----------
-    function speak(text){
+    function speak(text, lang = 'zh-CN'){
       if (!('speechSynthesis' in window)) { toast('Speech not supported on this browser'); return; }
       const u = new SpeechSynthesisUtterance(text);
-      u.lang = 'zh-CN'; u.rate = 0.85;
-      const v = speechSynthesis.getVoices().find(v => v.lang && v.lang.toLowerCase().startsWith('zh'));
+      u.lang = lang; u.rate = 0.85;
+      const v = speechSynthesis.getVoices().find(v => v.lang && v.lang.toLowerCase().startsWith(lang.slice(0, 2)));
       if (v) u.voice = v;
       speechSynthesis.cancel();
       speechSynthesis.speak(u);
@@ -786,7 +850,7 @@
     }
     document.addEventListener('click', e => {
       const b = e.target.closest('.speak');
-      if (b){ e.stopPropagation(); speak(b.dataset.say); }
+      if (b){ e.stopPropagation(); speak(b.dataset.say, b.dataset.lang); }
     }, true);
 
     // ---------- pixel art: icons, avatars, the desk ----------
@@ -829,7 +893,7 @@
       const lv = rankIndex(meta.xp), night = new Date().getHours() < 6 || new Date().getHours() >= 19;
       const seed = parseInt(todayKey().replace(/-/g,''),10) % deck.length, w = deck[seed];
       const n = [...w.hanzi].length, fs = Math.min(26, 104 / Math.max(n, 1));
-      const has = i => lv > i;
+      const has = i => i === 7 ? lv > 7 : lv > i && i >= lv - 4; // the newest four, so it stays tidy
       const k = '#17171a';
       return `<div class="desk"><svg viewBox="0 0 366 168" role="img" aria-label="A computer desk. On the screen, today’s word: ${w.hanzi}">
         <g stroke="${k}" stroke-width="1.5" stroke-linejoin="round">
@@ -842,7 +906,7 @@
         <path d="M126 137h112l7 12H119z" fill="#e9e4d2"/></g>
         <path d="M131 141h100M128 145h107" stroke="#8d8a7e" stroke-width="2" stroke-dasharray="6 2"/>
         <circle cx="241" cy="109" r="2.5" fill="#4fe06a"/><path d="M118 109h22" stroke="#8d8a7e" stroke-width="2"/>
-        <text x="183" y="36" text-anchor="middle" font-size="10" fill="#7fd6c8" font-family="Tahoma,Verdana,sans-serif">今日一词 word of the day</text>
+        <text x="183" y="36" text-anchor="middle" font-size="10" fill="#7fd6c8" font-family="Tahoma,Verdana,sans-serif">word of the day</text>
         <text x="183" y="${68 + fs*0.1}" text-anchor="middle" font-size="${fs}" font-weight="700" fill="#eafff8">${w.hanzi}</text>
         <text x="183" y="91" text-anchor="middle" font-size="${w.pinyin.length > 24 ? 7 : 11}" fill="#ffe768">${w.pinyin}</text>
         <g transform="rotate(-5 100 40)"><path d="M90 30h30v28H90z" fill="#ffe768"/><text x="105" y="42" text-anchor="middle" font-size="8.5" fill="#3a3000">不要</text><text x="105" y="53" text-anchor="middle" font-size="8.5" fill="#3a3000">熬夜!</text></g>
@@ -864,7 +928,7 @@
     function toast(msg){
       const t = document.createElement('div');
       t.className = 'toast'; t.textContent = msg;
-      document.getElementById('toasts').appendChild(t);
+      document.getElementById('toasts').replaceChildren(t); // one at a time
       setTimeout(() => t.remove(), 2800);
     }
     function confetti(){
@@ -992,7 +1056,7 @@
           <div class="literal">Literally: ${c.literal}</div>
           <div class="drop-date">${landedLabel(c.date_added)}</div>
           <div class="divider"></div>
-          <div class="row"><div class="label">The story</div><div class="drop-story">${full ? c.context : short}${full ? '' : '<button class="drop-more bare" id="dropMore">Read on</button>'}</div></div>
+          <div class="row"><div class="label">The story</div><div class="drop-story">${full ? paras(c.context) : short}${full ? '' : '<button class="drop-more bare" id="dropMore">Read on</button>'}</div></div>
           <div class="row"><div class="label">In the wild</div>${exampleHTML(c)}</div>
           <div class="row" id="dropMeaning">${open
             ? `<div class="label">So it means</div><div class="short">${gloss(c)}</div><div class="meaning" style="margin-top:6px">${c.meaning}</div>${c.meaning_zh?`<div class="meaning-zh">${c.meaning_zh}</div>`:''}`
@@ -1108,8 +1172,6 @@
       queue = [...learning, ...lead, ...due, ...rest, ...pending];
     }
     function updateStats(){
-      const ri = rankIndex(meta.xp);
-      const line2 = `🔥${streak()} &nbsp;Lv.${ri+1} ${RANKS[ri].hanzi}`;
       let line1;
       if (mode === 'study') line1 = session
         ? `<b>${queue.length}</b> left today`
@@ -1118,7 +1180,7 @@
       else if (mode === 'browse') line1 = `<b>${deck.filter(passesFilter).length}</b> shown`;
       else if (REF_MODES[mode]) line1 = `<b>${reference ? reference[REF_MODES[mode]].items.length : 0}</b> entries`;
       else line1 = `<b>${meta.xp}</b> XP`;
-      document.getElementById('stats').innerHTML = line1 + '<br>' + line2;
+      document.getElementById('stats').innerHTML = line1;
     }
 
     // ---------- render: study ----------
@@ -1275,10 +1337,9 @@
       const nick = nickFor(c.id);
       main.innerHTML = `<div class="wrap">
         ${undoStep ? '<div class="undo-row"><button class="ghost" id="undoBtn">↶ Undo last answer</button></div>' : ''}
-        <div class="card" id="flip">
+        <div class="card chat-win" id="flip">
           <div class="tbar"><span>网语聊天室: ${catLabel[c.category]||c.category}</span></div>
           <div class="chatlog">
-            <div class="sys">${nick} has joined the room</div>
             <div class="msg">${avatar(nick)}<div class="who">${nick}</div><div>
               <div class="hanzi ${hzSize(c)}">${c.hanzi}</div>
               <div class="back pinyin-line"><div class="pinyin">${tonePinyin(c.pinyin)}${speakBtn(c.hanzi, true)}</div></div>
@@ -1486,7 +1547,7 @@
     function browseRow(c){
       const k = knowLevel(c.id);
       return `<div class="item" data-id="${c.id}" tabindex="0" role="button" aria-expanded="false">
-        <div class="item-head"><span class="item-hanzi">${c.hanzi}</span><span class="item-py">${tonePinyin(c.pinyin)}</span><span class="item-spacer"></span><span class="dot ${k.cls}" title="${k.label}"></span></div>
+        <div class="item-head"><span class="item-hanzi">${c.hanzi}</span><span class="item-py">${c.pinyin}</span><span class="item-spacer"></span><span class="dot ${k.cls}" title="${k.label}"></span></div>
         <div class="item-meaning">${gloss(c)}</div><div class="item-body"></div></div>`;
     }
     function renderBrowse(){
@@ -1731,7 +1792,7 @@
           </div>
           <div class="xpbar"><div style="width:${pct}%"></div></div>
           <div class="xp-caption"><span>${rank.hanzi}</span><span>${next ? next.xp - meta.xp + ' XP to ' + next.hanzi : 'top rank'}</span></div>
-          <div class="shelf-next">${DESK_ITEMS[ri] ? `Next for your desk: <b>${DESK_ITEMS[ri]}</b>, when you reach ${next.hanzi}.` : 'Your desk has everything on it.'}</div>
+          <div class="shelf-next">${DESK_ITEMS[ri] ? `Next for your desk: <b>${DESK_ITEMS[ri]}</b>, when you reach ${next.hanzi}.` : 'You’ve earned everything for your desk.'}</div>
         </div>
 
         <div class="panel">
