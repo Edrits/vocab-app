@@ -143,7 +143,7 @@
     .back { display: none; }
     .back.show { display: block; }
 
-    details.more { margin-top: 4px; border-top: 1px dotted var(--lo); padding-top: 4px; }
+    .more { margin-top: 4px; border-top: 1px dotted var(--lo); padding-top: 4px; }
     details.more summary { cursor: pointer; font: 700 14px var(--ui); color: var(--t4); padding: 9px 0; list-style-position: inside; }
     .row { margin: 12px 0; }
     .label { font: 700 12px var(--ui); color: var(--muted); margin-bottom: 3px; }
@@ -322,8 +322,6 @@
     @keyframes dropInL { from { transform: translateX(-26px); } }
     .drop-date { font: 12px var(--ui); color: var(--muted); margin-top: 6px; }
     .drop-story { font-size: 16px; line-height: 1.6; }
-    .drop-more { color: var(--t4); font-size: 14px; font-weight: 700; padding: 6px 4px; cursor: pointer; }
-    .drop-guess { width: 100%; border: 1px dashed var(--edge); background: var(--sticky); color: var(--stickyink); padding: 13px; font-size: 14px; font-weight: 700; cursor: pointer; }
     .drop-nav { position: sticky; bottom: 0; display: flex; gap: 6px; margin-top: auto; padding: 8px 0; background: var(--desk); }
     .drop-nav button { flex: 1; }
     .drop-nav .ghost { flex: 0 0 30%; }
@@ -755,8 +753,8 @@
       }
       return out.filter(p => p.trim()).map(p => `<p>${p.trim()}</p>`).join('');
     }
-    function detailHTML(c){
-      return `<div class="row"><div class="label">In full</div><div class="meaning">${paras(c.meaning)}</div><button class="speak listen" data-lang="en-GB" data-say="${esc(c.meaning)}">🔊 Read it to me</button>${c.meaning_zh?`<div class="meaning-zh">${c.meaning_zh}</div>`:''}<div class="literal">Literally: ${c.literal}</div></div>
+    function detailHTML(c, literal = true){
+      return `<div class="row"><div class="label">In full</div><div class="meaning">${paras(c.meaning)}</div><button class="speak listen" data-lang="en-GB" data-say="${esc(c.meaning)}">🔊 Read it to me</button>${c.meaning_zh?`<div class="meaning-zh">${c.meaning_zh}</div>`:''}${literal ? `<div class="literal">Literally: ${c.literal}</div>` : ''}</div>
         <div class="row"><div class="label">Where it comes from</div><div class="context">${paras(c.context)}</div></div>`;
     }
     function inboxPanel(){
@@ -948,15 +946,15 @@
     // ---------- the drop: new words, story first ----------
     // The morning fetch adds a few words a day. Rather than leaving them to
     // surface at the back of a review session, the dashboard greets you with
-    // whatever landed since you last looked, read as short stories (where the
-    // word comes from, then how it's used, then what it means). Reading one
+    // whatever landed since you last looked, read one card at a time (meaning,
+    // example, then where the word comes from). Reading one
     // counts as having seen it and as showing up for the day, but never
     // touches the review schedule: the word stays a new card until it's studied.
     const DROP_WINDOW = 14; // days; older unread words just wait in Study
     const DROP_SIZE = 6;    // words per sitting
     const LEAD_NEW = 3;     // recent new cards that open a study session
     const DROP_XP = 3;
-    let drop = null;        // { words, i, revealed:Set, expanded:Set, got, review, dir } — null = not reading
+    let drop = null;        // { words, i, got, review, dir } — null = not reading
     function dropWindowStart(){ return shiftDay(todayKey(), -DROP_WINDOW); }
     function isUnread(c){
       const d = meta.drop;
@@ -994,7 +992,7 @@
     function readTime(n){ const s = n * 25; return s < 50 ? 'under a minute' : 'about ' + Math.round(s/60) + ' min'; }
     function openDrop(words, review, startAt){
       if (!words.length) return;
-      drop = { words, i: startAt || 0, revealed: new Set(), expanded: new Set(), got: 0, review: !!review, dir: 'from-r' };
+      drop = { words, i: startAt || 0, got: 0, review: !!review, dir: 'from-r' };
       renderDrop();
       document.getElementById('main').scrollTop = 0;
     }
@@ -1007,16 +1005,6 @@
       drop.i = to; drop.dir = n > 0 ? 'from-r' : 'from-l';
       renderDrop();
       document.getElementById('main').scrollTop = 0;
-    }
-    function dropReveal(){
-      if (!drop || drop.i >= drop.words.length) return;
-      const c = drop.words[drop.i];
-      if (drop.revealed.has(c.id)) return;
-      drop.revealed.add(c.id); drop.dir = '';
-      markRead(c);
-      renderDrop();
-      const el = document.getElementById('dropMeaning');
-      if (el && el.scrollIntoView) el.scrollIntoView({ block:'nearest', behavior:'smooth' });
     }
     function bindSwipe(el, onLeft, onRight){
       let x0 = null, y0 = 0;
@@ -1043,9 +1031,6 @@
       if (drop.i >= drop.words.length) return renderDropEnd();
       const main = dropChrome();
       const c = drop.words[drop.i], n = drop.words.length;
-      const open = drop.revealed.has(c.id);
-      const short = lede(c.context);
-      const full = drop.expanded.has(c.id) || short === c.context;
       main.innerHTML = `<div class="wrap">
         ${dropTop(n, drop.i)}
         <div class="drop-card ${drop.dir}" id="dropCard">
@@ -1056,11 +1041,9 @@
           <div class="literal">Literally: ${c.literal}</div>
           <div class="drop-date">${landedLabel(c.date_added)}</div>
           <div class="divider"></div>
-          <div class="row"><div class="label">The story</div><div class="drop-story">${full ? paras(c.context) : short}${full ? '' : '<button class="drop-more bare" id="dropMore">Read on</button>'}</div></div>
-          <div class="row"><div class="label">In the wild</div>${exampleHTML(c)}</div>
-          <div class="row" id="dropMeaning">${open
-            ? `<div class="label">So it means</div><div class="short">${gloss(c)}</div><div class="meaning" style="margin-top:6px">${c.meaning}</div>${c.meaning_zh?`<div class="meaning-zh">${c.meaning_zh}</div>`:''}`
-            : `<button class="drop-guess" id="dropGuess">Show the meaning</button>`}</div>
+          <div class="row"><div class="short">${gloss(c)}</div></div>
+          <div class="row"><div class="label">Example</div>${exampleHTML(c)}</div>
+          ${detailHTML(c, false)}
         </div></div>
         <div class="drop-nav">
           <button class="ghost" id="dropPrev" ${drop.i ? '' : 'disabled'}>‹ Back</button>
@@ -1070,9 +1053,6 @@
       document.getElementById('dropClose').addEventListener('click', closeDrop);
       document.getElementById('dropPrev').addEventListener('click', () => dropStep(-1));
       document.getElementById('dropNext').addEventListener('click', () => dropStep(1));
-      const g = document.getElementById('dropGuess'); if (g) g.addEventListener('click', dropReveal);
-      const m = document.getElementById('dropMore');
-      if (m) m.addEventListener('click', () => { drop.expanded.add(c.id); drop.dir = ''; renderDrop(); });
       bindSwipe(document.getElementById('dropCard'), () => dropStep(1), () => dropStep(-1));
       updateStats();
     }
@@ -1347,7 +1327,7 @@
             <div class="back" id="back">
               <div class="msg">${avatar('网语')}<div class="who me">网语</div><div class="short">${gloss(c)}</div></div>
               <div class="msg">${avatar(nick)}<div class="who">${nick}</div><div>${exampleHTML(c)}</div></div>
-              <details class="more"><summary>Full meaning and origin</summary>${detailHTML(c)}</details>
+              <div class="more">${detailHTML(c)}</div>
             </div>
           </div>
           <div class="tap-hint" id="hint">Say it aloud, then tap to check</div>
@@ -1948,7 +1928,6 @@
       if (mode === 'study' && drop){
         if (e.key === 'ArrowRight') dropStep(1);
         else if (e.key === 'ArrowLeft') dropStep(-1);
-        else if (e.code === 'Space'){ e.preventDefault(); dropReveal(); }
         else if (e.key === 'Escape') closeDrop();
       } else if (mode === 'study' && session){
         if (e.code === 'Space'){ e.preventDefault(); flip(); }
