@@ -116,9 +116,52 @@
     .desk svg { width: 100%; height: auto; }
     .cat svg { margin: 14px auto 10px; max-width: 100%; }
     .desk-cat { cursor: pointer; }
-    .blink { opacity: 0; animation: blink 6s step-end infinite; }
-    @keyframes blink { 0%, 100% { opacity: 0; } 94% { opacity: 1; } 97% { opacity: 0; } }
-    @media (prefers-reduced-motion: reduce) { .blink { animation: none; } }
+    /* The cat. Long rests between small movements, so he never pulls the eye off the words. */
+    .fr2, .fr3, .fr4, .blink { opacity: 0; }
+    .blink { animation: blink 6s step-end infinite; }
+    @keyframes blink { 0%, 97%, 100% { opacity: 0; } 94% { opacity: 1; } }
+    .pose-hang .fr1 { animation: rest 8s step-end infinite; }
+    .pose-hang .fr2 { animation: flickA 8s step-end infinite; }
+    .pose-hang .fr3 { animation: flickB 8s step-end infinite; }
+    @keyframes rest { 0%, 76%, 100% { opacity: 1; } 60% { opacity: 0; } }
+    @keyframes flickA { 0%, 64%, 72%, 100% { opacity: 0; } 60%, 68% { opacity: 1; } }
+    @keyframes flickB { 0%, 68%, 76%, 100% { opacity: 0; } 64%, 72% { opacity: 1; } }
+    .pose-type .fr1 { animation: typeRest 6s step-end infinite; }
+    .pose-type .fr2 { animation: typeA 6s step-end infinite; }
+    .pose-type .fr3 { animation: typeB 6s step-end infinite; }
+    @keyframes typeRest { 0%, 74%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes typeA { 0%, 54%, 62%, 70%, 100% { opacity: 0; } 50%, 58%, 66% { opacity: 1; } }
+    @keyframes typeB { 0%, 58%, 66%, 74%, 100% { opacity: 0; } 54%, 62%, 70% { opacity: 1; } }
+    .pose-sit .fr1 { animation: sitRest 7s step-end infinite; }
+    .pose-sit .fr2 { animation: sitTail 7s step-end infinite; }
+    .pose-sit .fr3, .pose-ear .fr2 { animation: earFlick 7s step-end infinite; }
+    .pose-ear .fr1 { animation: earRest 7s step-end infinite; }
+    @keyframes sitRest { 0%, 47%, 57%, 78%, 100% { opacity: 1; } 40%, 50%, 75% { opacity: 0; } }
+    @keyframes sitTail { 0%, 47%, 57%, 100% { opacity: 0; } 40%, 50% { opacity: 1; } }
+    @keyframes earFlick { 0%, 78%, 100% { opacity: 0; } 75% { opacity: 1; } }
+    @keyframes earRest { 0%, 78%, 100% { opacity: 1; } 75% { opacity: 0; } }
+    .pose-nap .fr1, .pose-napFlat .fr1 { animation: earRest 11s step-end infinite; }
+    .pose-nap .fr2, .pose-napFlat .fr2 { animation: earFlick 11s step-end infinite; }
+    .pose-walk .fr1 { animation: stepA .5s step-end infinite; }
+    .pose-walk .fr2 { animation: stepB .5s step-end infinite; }
+    @keyframes stepA { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes stepB { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+    .stroll { animation: stroll 8s linear both; }
+    @keyframes stroll { from { transform: translateX(364px); } 99% { transform: translateX(0); opacity: 1; } to { transform: translateX(0); opacity: 0; } }
+    .arrive { animation: arrive 8s step-end both; }
+    @keyframes arrive { from { opacity: 0; } to { opacity: 1; } }
+    .peek { animation: peek 9s ease-in-out infinite; }
+    @keyframes peek { 0%, 70%, 90%, 100% { transform: translateY(0); } 76%, 84% { transform: translateY(20px); } }
+    .hop.go { animation: hop .4s ease-out; }
+    @keyframes hop { 40% { transform: translateY(-7px); } }
+    .breathe, .pose-sprawl { animation: breathe 4s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
+    @keyframes breathe { 50% { transform: scaleY(1.035); } }
+    .zzz { animation: zzz 4s ease-in-out infinite; }
+    @keyframes zzz { 0%, 100% { opacity: .25; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .desk *, .cat * { animation: none !important; }
+      .stroll { display: none; }
+    }
     .steam { animation: steam 3s ease-in-out infinite; }
     @keyframes steam { 50% { transform: translateY(-3px); opacity: .35; } }
 
@@ -874,24 +917,91 @@
       me: ['....kkkk....','...kyyyyk...','..kykyykyk..','..kyyyyyyk..','..kykkkkyk..','...kyyyyk...','..kkkkkkkk..','.kbbbbbbbbk.','kbbkbbbbkbbk','kbbkbbbbkbbk','kkkkkkkkkkkk','............'],
       guide: ['.kkkk.kkkk..','krrrrkrrrrk.','krwwwkwwwrk.','krwkwkwkwrk.','krwwwkwwwrk.','krwkwkwkwrk.','krwwwkwwwrk.','krwkwkwkwrk.','krwwwkwwwrk.','krrrrkrrrrk.','.kkkkkkkkk..','............']
     };
-    // Edward's cat, the app's mascot. He lives in few places on purpose: on the desk
-    // monitor, beside the app's own chat messages, and wherever there is nothing to do.
+    // Edward's cat, the app's mascot. He lives in few places on purpose: somewhere on the
+    // desk, beside the app's own chat messages, and wherever there is nothing to do.
+    // Each pose is [pixels every frame shares, frame 1 only, frame 2 only, …].
     const CAT = {
-      face: ['..kk............kk..','.kpdk..........kdpk.','.kppdk........kdppk.','.kppddkkkkkkkkddppk.','.kpddddddwwddddddpk.','.kdddddwwwwwddddddk.','kdddwwwwwwwwwddddddk','kdwwekkewwwwekkedddk','kwwwkwkkwwwwkwkkdddk','kwwwkkkkwwwwkkkkdddk','kwwwekkewwwwekkedddk','kwwwwwwwwppwwwwdddwk','.kwwwwwkwkkwkwwwwwk.','..kwwwwwkwwkwwwwwk..','...kkwwwwwwwwwwkk...','.....kkkkkkkkkk.....'],
-      loaf: ['..kk............kk............................','.kpdk..........kdpk...........................','.kppdk........kdppk...........................','.kppddkkkkkkkkddppk...........................','.kpddddddwwddddddpk....kkkkk..................','.kdddddwwwwwddddddkkkkkdddddkkkkk.............','kdddwwwwwwwwwddddddkdddddddddddddkkk..........','kdwwekkewwwwekkedddkddddddddddddddddk.........','kwwwkwkkwwwwkwkkdddkdddddddddddddddddk........','kwwwkkkkwwwwkkkkdddkddddddddddddddddddk.......','kwwwekkewwwwekkedddkdddddddddddddddddddk......','kwwwwwwwwppwwwwdddwkdddddddddddddddddwddk.....','.kwwwwwkwkkwkwwwwwkdddddddddddddddwwwwwwk.....','..kwwwwwkwwkwwwwwkdddddddddddddddwwwwwwwk.....','...kkwwwwwwwwwwkkddddddddddddddddwwwwwwwkkk...','...kwkkkkkkkkkkwwddddddddddddddddwwwwddddddk..','...kwwwwwwwwwwwwwdddddddddddddddwwwwwddddddk..','...kwwwwwwwwwwwwwddddddddddddddddwwwwddddddk..','....kwwwwkkwwwwkkkkkkkkkkkkkkkkkkkkkkkkkdddk..','....kwwwwkkwwwwk.......................kdddk..','....kwccwkkwccwk.......................kdddk..','.....kkkk..kkkk........................kdddk..','.......................................kdddk..','.......................................kdddk..','.......................................kdddk..','.......................................kdddk..','........................................kdddk.','........................................kdddk.','.........................................kdddk','.........................................kdddk','..........................................kkk.'],
-      asleep: ['..kk............kk............................','.kpdk..........kdpk...........................','.kppdk........kdppk...........................','.kppddkkkkkkkkddppk...........................','.kpddddddwwddddddpk....kkkkk..................','.kdddddwwwwwddddddkkkkkdddddkkkkk.............','kdddwwwwwwwwwddddddkdddddddddddddkkk..........','kdwwwwwwwwwwdddddddkddddddddddddddddk.........','kwwwwwwwwwwwdddddddkdddddddddddddddddk........','kwwwkwwkwwwwkddkdddkddddddddddddddddddk.......','kwwwwkkwwwwwwkkddddkdddddddddddddddddddk......','kwwwwwwwwppwwwwdddwkdddddddddddddddddwddk.....','.kwwwwwkwkkwkwwwwwkdddddddddddddddwwwwwwk.....','..kwwwwwkwwkwwwwwkdddddddddddddddwwwwwwwk.....','...kkwwwwwwwwwwkkddddddddddddddddwwwwwwwkkk...','...kwkkkkkkkkkkwwddddddddddddddddwwwwddddddk..','...kwwwwwwwwwwwwwdddddddddddddddwwwwwddddddk..','...kwwwwwwwwwwwwwddddddddddddddddwwwwddddddk..','....kwwwwkkwwwwkkkkkkkkkkkkkkkkkkkkkkkkkdddk..','....kwwwwkkwwwwk.......................kdddk..','....kwccwkkwccwk.......................kdddk..','.....kkkk..kkkk........................kdddk..','.......................................kdddk..','.......................................kdddk..','.......................................kdddk..','.......................................kdddk..','........................................kdddk.','........................................kdddk.','.........................................kdddk','.........................................kdddk','..........................................kkk.'],
-      sprawl: ['........kk....................................................','.......kwwkkkk................................................','......kpwwwwwwkkkk............................................','.....kwwwpwwwwwwwwkkkkk.......................................','......kpwpwwwwwwwwwwwwwkkkk...................................','.......kwwwwwwwwwwwwwwwwwddkkkk...............................','........kkkkwwwwwwwwwwwwwddddddk..............................','............kkkkwwwwwwwwwdddddddk.............................','..............kkkkkkkwwwddddkkdddkkkkkkkkkkkk.................','.............kpdk....kkkkddkdpkddddddddddddddkkk..............','.............kppdk.......kkdppkdddddddddddddddddkk............','.............kppddkkkkkkkkddppkdddddddddddddddddddk...........','.............kpddddddwwddddddpkddddddddddddddddwwwwkk.........','.............kdddddwwwwwddddddkwwwwwwwwwwwwwwwwwwwwddk........','............kdddwwwwwwwwwddddddkwwwwwwwwwwwwwwwwwwwddk........','............kdwwwwwwwwwwdddddddkwwwwwwwwwwwwwwwwwwwdddk.......','............kwwwwwwwwwwwdddddddkwwwwwwwwwwwwwwwwwwwdddk.......','............kwwwkwwkwwwwkddkdddkwwwwwwwwwwwwwwwwwwwdddk.......','............kwwwwkkwwwwwwkkddddkwwwwwwwwwwwwwwwwwwddddk.......','............kwwwwwwwwppwwwwdddwkwwwwwwwwwwwwwwwwwdddddk.......','.............kwwwwwkwkkwkwwwwwkwwwwwwwwwwwwwwwwwdddddddkk.....','..............kwwwwwkwwkwwwwwkwwwwwwwwwwwwwwwwwwwddddddddkk...','...............kkwwwwwwwwwwkkwwwwwwwwwwwwwwwwwwwwwdddddddddk..','.................kkkkkkkkkkwwwwwwwwwwwwwwwwwwwwwwwkkddddddddk.','..............kkkkkwwwwwwwwwwwwwwwwwwwwwwwwwwwwwkk..kkdddddddk','.............kwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwk.....kdddddk.','............kpwwwwwwwwwwwwwwwwwwwwkwwwwwwwwwwwwwk....kdddddk..','...........kwwwpwwwwwwwwwwwwwkkkkkkwwwwwwwwwwwkk.....kddddk...','............kpwpwwwwwwkkkkkkk.....kwwwwwwkkkkk.......kdddk....','.............kwwkkkkkk.............kkkkkk.............kkk.....']
+      hang: [['..kk............kk','.kpdk..........kdpk','.kppdk........kdppk','.kppddkkkkkkkkddppk','.kpddddddwwddddddpk....kkkkk','.kdddddwwwwwddddddkkkkkdddddkkkkk','kdddwwwwwwwwwddddddkdddddddddddddkkk','kdwwekkewwwwekkedddkddddddddddddddddk','kwwwkwkkwwwwkwkkdddkdddddddddddddddddk','kwwwkkkkwwwwkkkkdddkddddddddddddddddddk','kwwwekkewwwwekkedddkdddddddddddddddddddk','kwwwwwwwwppwwwwdddwkddddddddddddddddddddk','.kwwwwwkwkkwkwwwwwkddddddddddddddddwwwwwk','..kwwwwwkwwkwwwwwkddddddddddddddddwwwwwwk','...kkwwwwwwwwwwkkddddddddddddddddwwwwwwwk','...kwkkkkkkkkkkwwddddddddddddddddwwwwwdddkk','...kwwwwwwwwwwwwwddddddddddddddddwwwwwdddddk','...kwwwwwwwwwwwwwddddddddddddddddwwwwwdddddk','....kwwwwkkwwwwkkkkkkkkkkkkkkkkkkkkkkkkkdddk','....kwwwwkkwwwwk.......................kdddk','....kwccwkkwccwk.......................kdddk','.....kkkk..kkkk........................kdddk','........................................ddd','.........................................d','.........................................d'], ['','','','','','','','','','','','','','','','','','','','','','','.......................................k...k','.......................................kd.dk','.......................................kd.dk','.......................................kdddk','.......................................kddddk','........................................kdddk','........................................kdddk','........................................kdddk','.........................................kkk'], ['','','','','','','','','','','','','','','','','','','','','','','......................................kd...k','......................................kdd.k','...................................kkkddd.k','..................................kddddddk','..................................kddddddk','..................................kddddkk','...................................kkkk'], ['','','','','','','','','','','','','','','','','','','','','','.............................................kkk','.......................................k...dkdddk','........................................k.ddkdddk','........................................k.ddddddk','.........................................kdddddk','.........................................kdddddk','..........................................kkkkk']],
+      type: [['..kk............kk','.kpdk..........kdpk','.kppdk........kdppk','.kppddkkkkkkkkddppk','.kpddddddwwddddddpk....kkkkk','.kdddddwwwwwddddddkkkkkdddddkkkkk','kdddwwwwwwwwwddddddkdddddddddddddkkk','kdwwekkewwwwekkedddkddddddddddddddddk','kwwwkwkkwwwwkwkkdddkdddddddddddddddddk','kwwwkkkkwwwwkkkkdddkddddddddddddddddddk','kwwwekkewwwwekkedddkdddddddddddddddddddk','kwwwwwwwwppwwwwdddwkddddddddddddddddddddk','.kwwwwwkwkkwkwwwwwkddddddddddddddddwwwwwk','..kwwwwwkwwkwwwwwkddddddddddddddddwwwwwwk','...kkwwwwwwwwwwkkddddddddddddddddwwwwwwwkkkkkkkk....k','...kwkkkkkkkkkkwwddddddddddddddddwwwwwddddddddddddd','...kwwwwwwwwwwwwwddddddddddddddddwwwwwddddddddddddd','...kwwwwwwwwwwwwwddddddddddddddddwwwwwddddddddddd','....kw..wkkw..wkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk'], ['','','','','','','','','','','','.................................................kkk','................................................kdddk','................................................kdddk','................................................dddd','...................................................k','...................................................k','.................................................kk','......ww....ww','....kwwwwkkwwwwk','....kwccwkkwccwk','.....kkkk..kkkk'], ['','','','','','','','','','','','','','','................................................kkkk','...................................................ddk','...................................................ddk','.................................................ddddk','......cc....ww...................................kkkk','.....kkkk.kwwwwk','..........kwccwk','...........kkkk'], ['','','','','','','','','','','','.................................................kkk','................................................kdddk','................................................kdddk','................................................dddd','...................................................k','...................................................k','.................................................kk','......ww....cc','....kwwwwk.kkkk','....kwccwk','.....kkkk']],
+      nap: [['..kk............kk','.kpdk..........kdpk','.kppdk........kdppk','.kppddkkkkkkkkddppk','.kpddddddwwddddddpk....kkkkk','.kdddddwwwwwddddddkkkkkdddddkkkkk','kdddwwwwwwwwwddddddkdddddddddddddkkk','kdwwwwwwwwwwdddddddkddddddddddddddddk','kwwwwwwwwwwwdddddddkdddddddddddddddddk','kwwwkwwkwwwwkddkdddkddddddddddddddddddk','kwwwwkkwwwwwwkkddddkdddddddddddddddddddk','kwwwwwwwwppwwwwdddwkddddddddddddddddddddk','.kwwwwwkwkkwkwwwwwkddddddddddddddddwwwwwk','..kwwwwwkwwkwwwwwkddddddddddddddddwwwwwwk','...kkwwwwwwwwwwkkddddddddddddddddwwwwwwwk','...kwkkkkkkkkkkwwddddddddddddddddwwwwwdddkk','...kwwwwwwwwwwwwwddddddddddddddddwwwwwdddddk','...kwwwwwwwwwwwwwddddddddddddddddwwwwwdddddk','....kwwwwkkwwwwkkkkkkkkkkkkkkkkkkkkkkkkkdddk','....kwwwwkkwwwwk.......................kdddk','....kwccwkkwccwk.......................kdddk','.....kkkk..kkkk........................kdddk','........................................dddk','........................................dd','........................................dd','........................................d','........................................d','........................................k'], ['','','','','','','','','','','','','','','','','','','','','','','.......................................k','.......................................k..dk','.......................................k..dk','.......................................k.ddk','.......................................k.dddk','.........................................dddk','........................................kdddk','........................................kdddk','.........................................kkk'], ['','','','','','','','','','','','','','','','','','','','','','','......................................kd','......................................kd..k','...................................kkkdd..k','..................................kddddd.k','..................................kddddd.k','..................................kddddk','...................................kkkk']],
+      napFlat: [['..kk............kk','.kpdk..........kdpk','.kppdk........kdppk','.kppddkkkkkkkkddppk','.kpddddddwwddddddpk....kkkkk','.kdddddwwwwwddddddkkkkkdddddkkkkk','kdddwwwwwwwwwddddddkdddddddddddddkkk','kdwwwwwwwwwwdddddddkddddddddddddddddk','kwwwwwwwwwwwdddddddkdddddddddddddddddk','kwwwkwwkwwwwkddkdddkddddddddddddddddddk','kwwwwkkwwwwwwkkddddkdddddddddddddddddddk','kwwwwwwwwppwwwwdddwkddddddddddddddddddddk','.kwwwwwkwkkwkwwwwwkddddddddddddddddwwwwwk','..kwwwwwkwwkwwwwwkddddddddddddddddwwwwwwk','...kkwwwwwwwwwwkkddddddddddddddddwwwwwwwkkkkkkkk....k','...kwkkkkkkkkkkwwddddddddddddddddwwwwwddddddddddddd','...kwwwwwwwwwwwwwddddddddddddddddwwwwwddddddddddddd','...kwwwwwwwwwwwwwddddddddddddddddwwwwwddddddddddd','....kwwwwkkwwwwkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk','....kwwwwkkwwwwk','....kwccwkkwccwk','.....kkkk..kkkk'], ['','','','','','','','','','','','.................................................kkk','................................................kdddk','................................................kdddk','................................................dddd','...................................................k','...................................................k','.................................................kk'], ['','','','','','','','','','','','','','','................................................kkkk','...................................................ddk','...................................................ddk','.................................................ddddk','.................................................kkkk']],
+      sit: [['..................kk','...k.............kdpk','....p...........kdppk','...kppd.kkkkkkkkddppk','...kpddddddwwddddddpk','...kdddddwwwwwddddddk','..kdddwwwwwwwwwddddddk','..kdwwekkewwwwekkedddk','..kwwwkwkkwwwwkwkkdddk','..kwwwkkkkwwwwkkkkdddk','..kwwwekkewwwwekkedddk','..kwwwwwwwwppwwwwdddwk','...kwwwwwkwkkwkwwwwwk','....kwwwwwkwwkwwwwwk','.....kkwwwwwwwwwwkk','......kkkkkkkkkkkk','......kwwwwwwwwwwkk','.....kdwwwwwwwwwwddk','....kddwwwwwwwwwwdddk','...kdddwwwwwwwwwwddddk','...kdddwwwwwwwwwwddddk','..kddddwwwwwwwwwwdddddk','..kddddwwwwwwwwwwwddddk','..kddddwwwwwwwwwwwddddk','..kdddwwwwwwwwwwwwddddk','..kdddwwwwwwwwwwwwddddk','..kdddwwwwwwwwwwwwddddk','..kdddwwwwwwwwwwwdddddk','..kdddwwwwwkwwwwwdddddk','..kdddwwwwwkwwwwwdddddkkkk....k','...kddwwwwwkwwwwwdddddddddddd','...kddwwwwwkwwwwwdddddddddddd','....kdwwccwkwwccwdddddddddd','.....kkkkkkkkkkkkkkkkkkkkkk'], ['....kk','....pdk','...k.pdk','.......d','','','','','','','','','','','','','','','','','','','','','','','...........................kkk','..........................kdddk','..........................kdddk','..........................dddd','.............................k','.............................k','...........................kk'], ['....kk','....pdk','...k.pdk','.......d','','','','','','','','','','','','','','','','','','','','','','','','','','..........................kkkk','.............................ddk','.............................ddk','...........................ddddk','...........................kkkk'], ['','..k.k','..kp.kk','.......k','','','','','','','','','','','','','','','','','','','','','','','...........................kkk','..........................kdddk','..........................kdddk','..........................dddd','.............................k','.............................k','...........................kk']],
+      walk: [['','','.kp..............pk..........................k','.kppd..........dppk........................dd','.kp.dd........dd.pk......................kddd','.k.dddd..ww.ddddd.k......................kddd','..dd...wwwww.ddddd.......................kdddk','kd......wwww....dddk.....................kdddk','k.ww..k.wwww..k.dddk....................kddddk','kwwwk.kkwwwwk.kkdddkdddddddddddd.......kkdddk','kwww.kk.wwww.kk.dddkddddddddddddddd..kkdddddk','kwww....w..w....dd.kddddddddddddddddddddddkk','..wwwww.w..w.ww.....ddddddddddddddddddddddk','...wwww......wwww..dddddddddddddddddddddkk','.....www.ww.www...ddddddddddddddddddddddk','.................dddddddddddddddddddddddk','.....kkk.......wwdddddddddddddddddddddddk','........wwwwwwwww.ddddddddddddddddddddd','........wwwwwwwww.dddddddddddddddddddddk','........wwwwwwwww.ddddddddddddddddddd','........w.....www..ddddddddddddd...d','........w.....w...k..........w.....w','........w.....w..........k...w.....w','........w.....w..............w.....w','........w.....w..............w.....w','........w.....w..............w.....w','.........k.....k..............k.....k'], ['..kk............kk','.kpdk..........kdpk.......................kkk','...pdk........kdp........................kddd','.....dkkkkkkkkd..........................kd..k','...d..dddwwddd..d............................k','..d....ww..w.....d...........................k','kd..www.....w.....dk','..wwekke....ekke....kkkkkkkkkkkk','.w..kw.k....kw.k....ddddddddddddkkk','.....k.......k..................dddkk','....e..e....e..e...................dd','....wwww.pp.wwwd..w','.k.....k.kk.k..wwwkd','..k....wkwwkw....kd','...kk...w..w...kkd','.....kkkkkkkkkkww','........wwwwwww','....kwww.........w.....................k','....kwww.........w','....kwww.........w...................ddk','....kwww.kkkkk...wk.............kkk.dddk','....kwww.k...k.www.kkkkkkkwww.kk..k.wwwk','....kwww.k...k.wwwk.......www.k...k.wwwk','....kwww.k...k.wwwk......kwww.k...k.wwwk','....kwww.k...k.wwwk......kwww.k...k.wwwk','....kwww.k...k.wwwk......kwww.k...k.wwwk','....kwwww.....k.kk.......kwwww.....k.kk','.....kkkk.................kkkk'], ['','..kk............kk','...dk..........kd..........................kk','.....k........k...........................k..dk','...p..kkkkkkkk..p............................dk','..p....dd..d.....p...........................dk','.k..ddd.....d.....k','..ddwwww....wddd','.d..ek.e....ek.e....kkkkkkkkkkkk','.....w.......w..................kkk','....k..k....k..k...................kk','....ekke.ww.ekke..d','kw.....w.pp.w..dddwk','.kw....kwkkwk....wk','..kww...k..k...wwk','...kkwwwwwwwwwwkk','........kkkkkkk','.......k.........d.....................dk','.......k.........d','.......k.........d...................kk','.......k.wwwww...dd.............ddd.k','.......k.wwwww.kkk.dddddddddd.wwwww.k','.......k.wwwww.k...kkkkkk.kkk.wwwww.k','.......k.wwwww.k............k.wwwww.k','.......k.wwwww.k............k.wwwww.k','.......k.wwwww.k............k.wwwww.k','........k.kwwww..............k.kwwww','...........kkkk.................kkkk']],
+      sprawl: [['........kk','.......kwwkkkk','......kpwwwwwwkkkk','.....kwwwpwwwwwwwwkkkkk','......kpwpwwwwwwwwwwwwwkkkk','.......kwwwwwwwwwwwwwwwwwddkkkk','........kkkkwwwwwwwwwwwwwddddddk','............kkkkwwwwwwwwwdddddddk','..............kkkkkkkwwwddddkkdddkkkkkkkkkkkk','.............kpdk....kkkkddkdpkddddddddddddddkkk','.............kppdk.......kkdppkdddddddddddddddddkk','.............kppddkkkkkkkkddppkdddddddddddddddddddk','.............kpddddddwwddddddpkddddddddddddddddwwwwkk','.............kdddddwwwwwddddddkwwwwwwwwwwwwwwwwwwwwddk','............kdddwwwwwwwwwddddddkwwwwwwwwwwwwwwwwwwwddk','............kdwwwwwwwwwwdddddddkwwwwwwwwwwwwwwwwwwwdddk','............kwwwwwwwwwwwdddddddkwwwwwwwwwwwwwwwwwwwdddk','............kwwwkwwkwwwwkddkdddkwwwwwwwwwwwwwwwwwwwdddk','............kwwwwkkwwwwwwkkddddkwwwwwwwwwwwwwwwwwwddddk','............kwwwwwwwwppwwwwdddwkwwwwwwwwwwwwwwwwwdddddk','.............kwwwwwkwkkwkwwwwwkwwwwwwwwwwwwwwwwwdddddddkk','..............kwwwwwkwwkwwwwwkwwwwwwwwwwwwwwwwwwwddddddddkk','...............kkwwwwwwwwwwkkwwwwwwwwwwwwwwwwwwwwwdddddddddk','.................kkkkkkkkkkwwwwwwwwwwwwwwwwwwwwwwwkkddddddddk','..............kkkkkwwwwwwwwwwwwwwwwwwwwwwwwwwwwwkk..kkdddddddk','.............kwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwwk.....kdddddk','............kpwwwwwwwwwwwwwwwwwwwwkwwwwwwwwwwwwwk....kdddddk','...........kwwwpwwwwwwwwwwwwwkkkkkkwwwwwwwwwwwkk.....kddddk','............kpwpwwwwwwkkkkkkk.....kwwwwwwkkkkk.......kdddk','.............kwwkkkkkk.............kkkkkk.............kkk']],
+      face: [['..kk............kk','.kpdk..........kdpk','.kppdk........kdppk','.kppddkkkkkkkkddppk','.kpddddddwwddddddpk','.kdddddwwwwwddddddk','kdddwwwwwwwwwddddddk','kdwwekkewwwwekkedddk','kwwwkwkkwwwwkwkkdddk','kwwwkkkkwwwwkkkkdddk','kwwwekkewwwwekkedddk','kwwwwwwwwppwwwwdddwk','.kwwwwwkwkkwkwwwwwk','..kwwwwwkwwkwwwwwk','...kkwwwwwwwwwwkk','.....kkkkkkkkkk']],
+      ear: [['................kk','.k.............kdpk','..p...........kdppk','.kppd.kkkkkkkkddppk','.kpddddddwwddddddpk','.kdddddwwwwwddddddk','kdddwwwwwwwwwddddddk','kdwwekkewwwwekkedddk','kwwwkwkkwwwwkwkkdddk','kwwwkkkkwwwwkkkkdddk','kwwwekkewwwwekkedddk','kwwwwwwwwppwwwwdddwk','.kwwwwwkwkkwkwwwwwk','..kwwwwwkwwkwwwwwk','...kkwwwwwwwwwwkk','.....kkkkkkkkkk'], ['..kk','..pdk','.k.pdk','.....d'], ['','k.k','kp.kk','.....k']]
     };
-    function cat(pose, width){ return `<div class="cat cat-${pose}">${pixels(CAT[pose], width)}</div>`; }
-    // The same pixels as a <g>, for drawing him inside another svg. One path per colour.
-    function catGroup(pose, x, y, scale){
+    // One path per colour, so he can be drawn inside another svg. CSS flips the .fr frames.
+    function catPaths(rows){
       const d = {};
-      CAT[pose].forEach((row, py) => [...row].forEach((p, px) => { if (p !== '.') d[p] = (d[p] || '') + `M${px} ${py}h1v1h-1z`; }));
-      return `<g transform="translate(${x} ${y}) scale(${scale})" shape-rendering="crispEdges">${Object.entries(d).map(([p, path]) => `<path fill="${PX[p]}" d="${path}"/>`).join('')}</g>`;
+      rows.forEach((row, y) => [...row].forEach((p, x) => { if (p !== '.') d[p] = (d[p] || '') + `M${x} ${y}h1v1h-1z`; }));
+      return Object.entries(d).map(([p, path]) => `<path fill="${PX[p]}" d="${path}"/>`).join('');
+    }
+    function catGroup(pose, x, y, scale, extra = ''){
+      const [base, ...frames] = CAT[pose];
+      return `<g transform="translate(${x} ${y}) scale(${scale})" shape-rendering="crispEdges"><g class="pose-${pose}">${catPaths(base)}${
+        frames.map((f, i) => `<g class="fr fr${i + 1}">${catPaths(f)}</g>`).join('')}${extra}</g></g>`;
+    }
+    const catBlink = x => `<g class="blink" transform="translate(${x} 0)"><path d="M4 7h4v4h-4z" fill="#fff"/><path d="M12 7h4v4h-4z" fill="${PX.d}"/><path d="M4 9h4v1h-4zM12 9h4v1h-4z" fill="${PX.k}"/></g>`;
+    function cat(pose, w, h, width){
+      return `<div class="cat"><svg viewBox="0 0 ${w} ${h}" width="${width}" height="${width * h / w}" aria-hidden="true">${catGroup(pose, 0, 0, 1)}</svg></div>`;
+    }
+
+    // Where he is on the desk. Picked when the app opens (or comes back after a while),
+    // never the same place twice running. At night he only naps.
+    const CAT_SPOTS = ['monitor', 'keyboard', 'peek', 'sit', 'stroll'], CAT_NAPS = ['monitor', 'keyboard'];
+    const STROLL_MS = 8000;
+    const catNapping = () => { const h = new Date().getHours(); return h >= 23 || h < 7; };
+    let catSpot = '', catSince = 0;
+    function placeCat(){
+      let last = '';
+      try { last = localStorage.getItem('netizen-vocab-cat') || ''; } catch {}
+      const spots = (catNapping() ? CAT_NAPS : CAT_SPOTS).filter(x => x !== last);
+      catSpot = spots[Math.floor(Math.random() * spots.length)];
+      catSince = Date.now();
+      try { localStorage.setItem('netizen-vocab-cat', catSpot); } catch {}
+    }
+    function deskCat(){
+      if (!catSpot || (catNapping() && !CAT_NAPS.includes(catSpot))) placeCat();
+      const nap = catNapping();
+      const wrap = (x, y, w, h, inner) => `<g class="desk-cat"><path d="M${x} ${y}h${w}v${h}h-${w}z" fill="transparent"/><g class="${nap ? 'breathe' : 'hop'}">${inner}</g>${
+        nap ? `<g class="zzz" font-weight="700" fill="#fff" font-family="Verdana,sans-serif"><text x="${x - 6}" y="${y + 18}" font-size="10">z</text><text x="${x - 16}" y="${y + 9}" font-size="13">Z</text></g>` : ''}</g>`;
+      const on = { behind:'', monitor:'', front:'', where:'' };
+      if (catSpot === 'monitor'){
+        on.where = 'on the monitor';
+        on.monitor = wrap(164, -26, 100, 60, nap ? catGroup('nap', 164, -26, 2) : catGroup('hang', 164, -26, 2, catBlink(0)));
+      } else if (catSpot === 'keyboard'){
+        on.where = 'on the keyboard';
+        on.front = wrap(134, 104, 108, 44, nap ? catGroup('napFlat', 134, 105, 2) : catGroup('type', 134, 105, 2, catBlink(0)));
+      } else if (catSpot === 'peek'){
+        on.where = 'peeking over the monitor';
+        on.behind = `<g class="desk-cat"><g class="hop"><g class="peek">${catGroup('ear', 163, -14, 2, catBlink(0))}</g></g></g>`;
+        on.monitor = `<g class="desk-cat" stroke="#17171a" stroke-width="2" fill="#fff" shape-rendering="crispEdges"><path d="M157 8h11v10h-11zM199 8h11v10h-11z"/></g>`;
+      } else {
+        const gone = Date.now() - catSince, walking = catSpot === 'stroll' && gone < STROLL_MS;
+        on.where = 'on the desk';
+        const lag = ` style="animation-delay:-${gone}ms"`;
+        on.front = (walking ? `<g class="stroll"${lag}>${catGroup('walk', 4, 96, 2)}</g>` : '') +
+          `<g${walking ? ` class="arrive"${lag}` : ''}>${wrap(4, 80, 64, 70, catGroup('sit', 2, 80, 2, catBlink(2)))}</g>`;
+      }
+      return { ...on, nap };
     }
     const MEOWS = ['喵～', '喵？', '摸鱼中，勿扰', '再学一个嘛', '铲屎官，饭呢？', '今天也要松弛'];
     document.addEventListener('click', e => {
-      if (e.target.closest('.desk-cat')) toast(MEOWS[Math.floor(Math.random() * MEOWS.length)]);
+      if (!e.target.closest('.desk-cat')) return;
+      const nap = catNapping(), typing = catSpot === 'keyboard' ? ['asdfghjkl；；；', '喵喵喵喵喵喵喵'] : [];
+      const lines = nap ? ['呼噜…呼噜…', '别吵，睡着呢'] : [...MEOWS, ...typing];
+      toast(lines[Math.floor(Math.random() * lines.length)]);
+      document.querySelectorAll('.desk .hop').forEach(h => { h.classList.remove('go'); h.getBoundingClientRect(); h.classList.add('go'); });
+    });
+    // An installed app is often resumed, not reloaded: treat ten minutes away as a new visit.
+    let hiddenAt = 0;
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden){ hiddenAt = Date.now(); return; }
+      if (!hiddenAt || Date.now() - hiddenAt < 600000) return;
+      placeCat();
+      const desk = document.querySelector('.desk');
+      if (desk) desk.outerHTML = deskSVG();
     });
     function icon(name){ return pixels(ICONS[name], 22); }
 
@@ -919,13 +1029,14 @@
       const seed = parseInt(todayKey().replace(/-/g,''),10) % deck.length, w = deck[seed];
       const n = [...w.hanzi].length, fs = Math.min(26, 104 / Math.max(n, 1));
       const has = i => i === 7 ? lv > 7 : lv > i && i >= lv - 4; // the newest four, so it stays tidy
-      const k = '#17171a', hour = new Date().getHours(), napping = hour >= 23 || hour < 7;
-      return `<div class="desk"><svg viewBox="0 -28 366 196" role="img" aria-label="A computer desk with a grey and white cat ${napping ? 'asleep' : 'sitting'} on the monitor. On the screen, today’s word: ${w.hanzi}">
+      const k = '#17171a', kitty = deskCat();
+      return `<div class="desk"><svg viewBox="0 -28 366 196" role="img" aria-label="A computer desk with a grey and white cat ${kitty.nap ? 'asleep ' : ''}${kitty.where}. On the screen, today’s word: ${w.hanzi}">
         <g stroke="${k}" stroke-width="1.5" stroke-linejoin="round">
         <path d="M14 14h64v52H14z" fill="#e9e4d2"/><path d="M18 18h56v44H18z" fill="${night ? '#16264f' : '#9fdcf5'}"/>
         ${night ? '<path d="M58 25a8 8 0 1 0 8 11a9 9 0 0 1-8-11z" fill="#ffe768"/>' : '<circle cx="60" cy="32" r="7" fill="#ffd23e"/>'}
         <path d="M18 62V48h9v-9h10v12h8V44h11v9h9v-6h9v15z" fill="${night ? '#2b3f77' : '#5f8fa8'}"/><path d="M46 18v44" fill="none"/>
         <path d="M0 146h366v22H0z" fill="#a8682f"/><path d="M0 146h366v6H0z" fill="#c98745"/>
+        </g>${kitty.behind}<g stroke="${k}" stroke-width="1.5" stroke-linejoin="round">
         <path d="M112 12h142v104H112z" fill="#d9d4c3"/><path d="M122 21h122v80H122z" fill="#0f2f3a"/>
         <path d="M152 116h62l8 14h-78z" fill="#c4bfad"/><path d="M130 130h106v5H130z" fill="#d9d4c3"/>
         <path d="M126 137h112l7 12H119z" fill="#e9e4d2"/></g>
@@ -947,9 +1058,7 @@
         ${has(5) ? '<path d="M314 74l3-8h12l3 8z" fill="#b9b6aa"/><path d="M317 66l3-32h6l3 32z" fill="#ff7bb0"/><circle cx="323" cy="57" r="4" fill="#ffe768"/><circle cx="324" cy="45" r="2.5" fill="#ffe768"/>' : ''}
         ${has(6) ? '<path d="M340 69h18v5h-18zM341 63h16v6h-16zM340 57h18v6h-18z" fill="#4c8fe0"/><path d="M341 63h16v6h-16z" fill="#2f9e55"/>' : ''}
         </g>
-        <g class="desk-cat"><path d="M148-28h112v70h-112z" fill="transparent"/>${catGroup(napping ? 'asleep' : 'loaf', 164, -26, 2)}
-          ${napping ? '<g font-size="11" font-weight="700" fill="#fff" font-family="Verdana,sans-serif"><text x="150" y="-6">z</text><text x="141" y="-15" font-size="14">Z</text></g>' : `<g class="blink" shape-rendering="crispEdges"><path d="M172-12h8v8h-8z" fill="#fff"/><path d="M188-12h8v8h-8z" fill="${PX.d}"/><path d="M172-8h8v2h-8zM188-8h8v2h-8z" fill="${k}"/></g>`}
-        </g></svg></div>`;
+        ${kitty.monitor}${kitty.front}</svg></div>`;
     }
 
     // ---------- toasts + confetti ----------
@@ -1318,7 +1427,7 @@
       main.innerHTML = `<div class="wrap">
         ${undoStep ? '<div class="undo-row"><button class="ghost" id="undoBtn">↶ Undo last answer</button></div>' : ''}
         <div class="panel empty"><h3>今日打卡 Done for today</h3>
-        ${cat('sprawl', 200)}<h2>🎉 今日打卡完成</h2>
+        ${cat('sprawl', 62, 30, 200)}<h2>🎉 今日打卡完成</h2>
         <p>Session done: ${s.reviewed} card${s.reviewed===1?'':'s'} reviewed, ${s.introduced} new word${s.introduced===1?'':'s'} met.</p>
         <p style="font-size:13px">Tomorrow: ~${dueTom} review${dueTom===1?'':'s'} + up to ${newTom} new. No cramming. 松弛感.</p>
         <div class="q-actions" style="margin-top:14px">
@@ -1591,7 +1700,7 @@
               <button class="export-btn" id="exportXml">XML</button></div>
           </div></details>
         </div>
-        ${words.length ? `<div class="list" id="wordList">${words.slice(0, browseShown).map(browseRow).join('')}</div>` : '<div class="panel empty" id="wordList"><h3>No matches</h3>'+cat('face', 72)+'<p>Try fewer letters, or choose All.</p></div>'}
+        ${words.length ? `<div class="list" id="wordList">${words.slice(0, browseShown).map(browseRow).join('')}</div>` : '<div class="panel empty" id="wordList"><h3>No matches</h3>'+cat('ear', 20, 16, 72)+'<p>Try fewer letters, or choose All.</p></div>'}
         ${words.length > browseShown ? `<button class="more-btn" id="showMore">Show more (${words.length - browseShown} left)</button>` : ''}
       </div>`;
 
@@ -1778,7 +1887,7 @@
             ${kinds.map(k => chip('kind', k.id, k.label, inGroup.filter(x => x.it.kind === k.id).length, refKind === k.id)).join('')}
           </div>` : ''}
         </div>
-        ${sections || `<div class="panel empty"><h3>No matches</h3>${cat('face', 72)}<p>${filtered && found.length ? 'Nothing in this type, but there are matches elsewhere.' : 'Try fewer letters.'}</p>${filtered && found.length ? '<button class="primary" id="refAll">Search all types</button>' : ''}</div>`}
+        ${sections || `<div class="panel empty"><h3>No matches</h3>${cat('ear', 20, 16, 72)}<p>${filtered && found.length ? 'Nothing in this type, but there are matches elsewhere.' : 'Try fewer letters.'}</p>${filtered && found.length ? '<button class="primary" id="refAll">Search all types</button>' : ''}</div>`}
       </div>`;
 
       bindLiveSearch(document.getElementById('refSearch'), v => { refSearch = v; renderReference(key); });
