@@ -1,13 +1,5 @@
 [
   {
-    "hanzi": "牢大",
-    "reason": "unverified",
-    "first_seen": "2026-11-23",
-    "last_seen": "2026-11-23",
-    "sightings": 1,
-    "note": "On memecub 近期热梗榜 2026-11-23 (▲2). Kobe Bryant nickname meme (dark humour around his death, 'man! what can I say'); Bilibili-heavy, loaded/edgy. Not sourced today — needs a real explainer and a check on whether it's too tasteless for a card."
-  },
-  {
     "hanzi": "黑猫鼓掌",
     "reason": "unverified",
     "first_seen": "2026-11-24",
@@ -398,5 +390,21 @@
     "last_seen": "2026-12-20",
     "sightings": 1,
     "note": "'Gu-ology': tongue-in-cheek label for the online dissection of everything Eileen Gu says/posts, amid backlash linked to the Liang Jiecai case (What's on Weibo 2026-12-19). Tied to one person; add only if X学 for obsessive scrutiny of a celebrity becomes a recognised pattern."
+  },
+  {
+    "hanzi": "大睡理论",
+    "reason": "too-new",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "sightings": 1,
+    "note": "Baidu hot search 2026-12-21 '“大睡理论”火到国外': 冯骥's advice to answer AI anxiety by spending AI-saved time sleeping/resting/socialising (字母榜 via 36氪/虎嗅 m.huxiu.com/article/4913748.html, 2026-12-15). One commentary source; add if it becomes a general label."
+  },
+  {
+    "hanzi": "烧心套餐",
+    "reason": "niche",
+    "first_seen": "2026-12-21",
+    "last_seen": "2026-12-21",
+    "sightings": 1,
+    "note": "Derivative of deck word 不烧心: anything that leaves you feeling cheated (预制菜冒充现炒, filter-heavy 民宿); 新周刊 2026 keywords and 光明网 2026-10-22. Probably covered by 不烧心; add only if it gains independent life."
   }
 ]

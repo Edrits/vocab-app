@@ -12293,5 +12293,62 @@
         "lang": "en"
       }
     ]
+  },
+  {
+    "id": "zifei-shangban",
+    "hanzi": "自费上班",
+    "pinyin": "zìfèi shàngbān",
+    "literal": "own-expense · go to work",
+    "meaning": "'Working at your own expense': paying out of your own pocket for the AI subscriptions and tokens you need to do your job, because the employer won't fund them but still expects AI-level output. Wry, self-pitying; also put as 倒贴上班 ('paying to go to work').",
+    "meaning_zh": "打工人自掏腰包购买AI会员、Token等工具来完成本职工作。公司不报销或压缩AI预算，却按AI提效后的标准要求产出，于是上班反而要倒贴钱。带自嘲和无奈，也说“倒贴上班”。",
+    "example": "公司不报销Token，我每月花三百块买AI会员，纯属自费上班。",
+    "example_pinyin": "Gōngsī bù bàoxiāo Token, wǒ měi yuè huā sānbǎi kuài mǎi AI huìyuán, chúnshǔ zìfèi shàngbān.",
+    "example_translation": "The company won't reimburse tokens, so I spend 300 yuan a month on AI subscriptions — I'm literally paying to go to work.",
+    "context": "A 2026 AI-era workplace phrase. As token-metered AI became part of everyday office work, reports through the autumn described workers paying for it themselves: a TMTPost piece in September 2026 called the AI era 'the first era of working at your own expense' (第一个自费上班的时代), and a DT商业观察 report (TMTPost, 12 November 2026) titled 自费买token，打工人开始“倒贴上班” profiled a teacher spending about ¥1,000 a month on GPT, Claude and Gemini and a fund manager spending ¥3,000, noting it isn't only programmers but admin staff, lawyers and students. 新周刊's 2026 keywords round-up (December) lists 自费上班 under Token next to 囤Token and 烧Token. The sting is the inversion: work is supposed to pay you, but keeping up with AI-boosted expectations now costs you.",
+    "category": "slang",
+    "date_added": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://tech.ifeng.com/c/8wXfSiKgjQL",
+        "note": "凤凰网科技/钛媒体《AI办公，自费上班打工人的第一笔“首付”》2026-09-19",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.tmtpost.com/8202951.html",
+        "note": "钛媒体/DT商业观察《自费买token，打工人开始“倒贴上班”》2026-11-12",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.ifeng.com/c/8ytbu4Iamgj",
+        "note": "凤凰网转《新周刊》2026年度十大关键词（Token 条目提到自费上班）",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "fan-zhengliu",
+    "hanzi": "反蒸馏",
+    "pinyin": "fǎn zhēngliú",
+    "literal": "anti- · distil",
+    "meaning": "'Anti-distillation': workers' counter-move against being 'distilled' into an AI clone of themselves — deliberately writing their notes and documents so they look complete but leave out the real know-how, or seeding them with traps, so any AI copy trained on them comes out hollow.",
+    "meaning_zh": "打工人对抗“被蒸馏”的做法：为防止公司用自己的聊天记录、文档做出AI分身（如“同事.skill”）来取代自己，故意把工作材料写成看似完整专业、实则抽掉核心经验的“清洗版”，甚至埋入陷阱污染训练数据，给自己留退路。",
+    "example": "听说公司要做同事.skill，我连夜给自己的工作文档做了反蒸馏。",
+    "example_pinyin": "Tīngshuō gōngsī yào zuò tóngshì.skill, wǒ liányè gěi zìjǐ de gōngzuò wéndàng zuò le fǎn zhēngliú.",
+    "example_translation": "I heard the company's making a 'colleague.skill', so I stayed up all night anti-distilling my work docs.",
+    "context": "The backlash half of the 2026 同事.skill craze (deck words 蒸馏 and 同事.skill). After an engineer's GitHub project for turning a colleague's chat logs and documents into an AI 'skill' went viral in spring 2026, 反蒸馏 became a hot word in its own right: 青年志 (reposted by 虎嗅, May 2026) reports AI product manager 邓小闲 publishing a 反蒸馏.skill on GitHub that gathered 2,200 stars in three weeks, alongside 50+ similar projects — some produce 'cleaned' versions of work material with the core knowledge stripped out, others inject fake persona and factual traps to poison future training data. 新周刊's end-of-year keywords (December 2026) describe it as rewriting work points into 'correct but useless' boilerplate to leave yourself a way out. Commentators doubt it works much, but the word captures the anxiety of 'a prompt passed down three generations; the person leaves, the skill stays'.",
+    "category": "slang",
+    "date_added": "2026-12-21",
+    "sources": [
+      {
+        "url": "https://www.huxiu.com/article/4860478.html",
+        "note": "虎嗅转青年志《同事.skill 之后：谁在真正“蒸馏”打工人？》2026-05-22",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.ifeng.com/c/8ytbu4Iamgj",
+        "note": "凤凰网转《新周刊》2026年度十大关键词（蒸馏条目，反蒸馏.skill）",
+        "lang": "zh"
+      }
+    ]
   }
 ]
