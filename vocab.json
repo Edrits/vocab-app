@@ -12399,5 +12399,123 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "zhi-ji-jealousy",
+    "hanzi": "忮忌",
+    "pinyin": "zhì jì",
+    "literal": "忮 spiteful, resentful + 忌 envy, begrudge",
+    "short": "'jealousy', respelt to drop the 'woman' radical",
+    "meaning": "Jealousy: a feminist respelling of the everyday word 嫉妒 (jídù). Both characters of 嫉妒 contain the 'woman' radical 女; 忮忌 swaps in characters built on 'heart' instead. Writing it signals a stance, so it is loaded: supporters see a small act of respect, critics see language policing or an inexact synonym.",
+    "meaning_zh": "“嫉妒”的替代写法。“嫉妒”两个字都带女字旁，一些女性网友认为这等于把负面情绪归到女性头上，因此改写成不带女字旁的“忮忌”。用这个词往往带有表明立场的意味：支持者认为是尊重，反对者认为词义不完全对等，或者是在强制改词。",
+    "example": "看到朋友升职，我承认我有点忮忌了。",
+    "example_pinyin": "Kàndào péngyou shēngzhí, wǒ chéngrèn wǒ yǒudiǎn zhì jì le.",
+    "example_translation": "Seeing my friend get promoted, I admit I felt a bit jealous.",
+    "context": "The word itself is old, found in classical prose, but its new life is feminist. In March 2025 a 27-year-old RedNote blogger, Wuwu, posted a video telling viewers to own up to 忮忌 as a clue to what they want; months later she was flooded with abuse, including jeers that she was making up words. By 2026 it was part of a wider push against sexist wording (老天奶 for 老天爷 is another example). A November 2026 article on 虎嗅 says the game 无限暖暖 changed its text and vocabulary apps added the word at users' request. Critics object that 忮 is fiercer and narrower than plain jealousy.",
+    "category": "social",
+    "date_added": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://www.huxiu.com/article/4903507.html",
+        "note": "虎嗅/印客美学《“嫉妒”两个字都带女字旁，该不该改掉？》2026-11-06",
+        "lang": "zh"
+      },
+      {
+        "url": "https://pekingquack.substack.com/p/from-zhi-ji-to-lao-deng-how-chinese",
+        "note": "Peking Quack: From 忮忌 to 老登, how Chinese feminists are rewriting language (2025-09-19)",
+        "lang": "en"
+      },
+      {
+        "url": "https://read.mangmang.run/p/c62",
+        "note": "莽莽《「反辱女词」网络运动：是书写平等还是文化审查？》2026-06-23",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "zhiye-beizhairen",
+    "hanzi": "职业背债人",
+    "pinyin": "zhíyè bēizhàirén",
+    "literal": "职业 professional + 背 carry on the back + 债 debt + 人 person",
+    "short": "someone paid to take on another person's debt",
+    "meaning": "A 'professional debt-carrier': someone who, for a cut of the money, takes out loans or assumes debts in their own name with no intention or means of repaying. Brokers dress up their paperwork, split the cash and leave them blacklisted, and sometimes prosecuted for loan fraud.",
+    "meaning_zh": "以自己的名义替别人贷款或承担债务、从中拿一笔报酬的人。他们从一开始就没打算还，也没有能力还。中介负责包装资料、骗取贷款并分走大头，背债人则沦为失信被执行人，还可能构成贷款诈骗罪。",
+    "example": "中介说当职业背债人来钱快，其实是把自己的后半辈子卖了。",
+    "example_pinyin": "Zhōngjiè shuō dāng zhíyè bēizhàirén lái qián kuài, qíshí shì bǎ zìjǐ de hòubànbèizi mài le.",
+    "example_translation": "The broker says being a professional debt-carrier is quick money, but really you're selling the rest of your life.",
+    "context": "A grey-market job with its own jargon. Recruiters post coded ads about 'collecting' houses or cars and sort people by credit record: 白户 (blank, never borrowed, the most prized), 花户 (patchy) and 黑户 (blacklisted). A first-person account from April 2024 sold it as 'selling your credit beats selling your blood'. China's financial regulator issued a warning in July 2025, and 人民日报 ran an exposé that December. The related verb 背贷 (to carry a loan for someone) hit Baidu's hot list on 22 December 2026, over 41 staff in Xi'an who had signed truck loans totalling about 50 million yuan for their employer and were left being chased by the bank.",
+    "category": "slang",
+    "date_added": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_32127707",
+        "note": "澎湃新闻转人民日报：聚焦“职业背债人”黑色产业链，2025-12-08",
+        "lang": "zh"
+      },
+      {
+        "url": "https://chinadigitaltimes.net/chinese/706823.html",
+        "note": "中国数字时代转显微故事《我是“职业背债人”：卖血不如卖征信，干一票就上岸》2024-04",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261222A061PP00",
+        "note": "腾讯新闻：41名员工“替公司背贷”5000万元始末，2026-12-22",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "shuangchu-kuangxi",
+    "hanzi": "双厨狂喜",
+    "pinyin": "shuāng chú kuángxǐ",
+    "literal": "双 double + 厨 'kitchen' (= obsessive fan) + 狂喜 wild joy",
+    "short": "bliss when two things you're a fan of cross over",
+    "meaning": "The thrill a fan gets when two of their favourite things (shows, games, characters, stars) turn up together, as in a crossover or collaboration. The number can change: N厨狂喜 is for when a whole pile of fandoms collide.",
+    "meaning_zh": "同时喜欢两部作品、两个角色或两位偶像的粉丝，看到它们同框或联动时欣喜若狂。“厨”指狂热粉丝。数量可以替换，很多作品一起联动时就说“N厨狂喜”。",
+    "example": "我最爱的游戏和最爱的动画联动了，双厨狂喜！",
+    "example_pinyin": "Wǒ zuì ài de yóuxì hé zuì ài de dònghuà liándòng le, shuāng chú kuángxǐ!",
+    "example_translation": "My favourite game is doing a crossover with my favourite anime. Double-fan bliss!",
+    "context": "Nothing to do with kitchens. 厨 comes from Japanese net slang, where a word for 'kitchen' sounds like one for 'middle-schooler' and became a jibe at nerdy types; in Chinese it softened to mean a devoted fan. The phrase was a familiar sight in Bilibili's on-screen comments by 2021, when an English-language Shenzhen news site ran an explainer on it. It is still going: in December 2026, when the poster for Bilibili's New Year's Eve gala appeared to mix League of Legends, 凡人修仙传, 喜羊羊 and the Avengers, fans called it N厨狂喜.",
+    "category": "slang",
+    "date_added": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://www.amazingshenzhen.com.cn/content/2021-05/24/content_24239315.htm",
+        "note": "EyeShenzhen 'Catch Phrase': 双厨狂喜 explained (2021-05-24)",
+        "lang": "en"
+      },
+      {
+        "url": "https://www.163.com/dy/article/LE6LPEQB0556CA3E.html",
+        "note": "网易订阅：2026 B站跨年海报IP联动被网友称为“N厨狂喜”，2026-12-15",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "qing-jun-ru-weng",
+    "hanzi": "请君入瓮",
+    "pinyin": "qǐng jūn rù wèng",
+    "literal": "请 invite + 君 sir + 入 enter + 瓮 large jar",
+    "short": "to give someone a taste of their own medicine",
+    "meaning": "'Kindly step into the jar, sir': to turn a person's own method against them. The point is the reversal, with the schemer caught by the very scheme they thought up.",
+    "meaning_zh": "比喻用某人整治别人的办法来整治他自己，也就是“以其人之道，还治其人之身”。重点在于反制：想出这招的人，最后自己尝到了这招的滋味。",
+    "example": "他最爱截图挂人，这次网友请君入瓮，把他的黑历史也挂了出来。",
+    "example_pinyin": "Tā zuì ài jiétú guà rén, zhè cì wǎngyǒu qǐng jūn rù wèng, bǎ tā de hēi lìshǐ yě guà le chūlái.",
+    "example_translation": "He loves shaming people with screenshots; this time netizens gave him a taste of his own medicine and posted his own embarrassing past.",
+    "context": "A black-comic Tang dynasty story. 周兴 and 来俊臣 were two of Empress Wu Zetian's most feared interrogators. When 周兴 was accused of plotting treason, 来俊臣 asked him to dinner and casually sought advice on prisoners who wouldn't confess. Easy, said 周兴: put them in a big jar and light charcoal around it. 来俊臣 had a jar heated, announced the charge and invited his guest to climb in. 周兴 confessed on the spot. Online, the nearest slang is the deck word 回旋镖 (a boomerang), but that one can come back by itself; here somebody deliberately springs the trap.",
+    "category": "chengyu",
+    "date_added": "2026-12-22",
+    "sources": [
+      {
+        "url": "https://www.iscbj.com/lessons/qingjunruweng",
+        "note": "ISCBJ Browse Culture: 请君入瓮 origin story and meaning",
+        "lang": "en"
+      },
+      {
+        "url": "https://biweekly.huayuworld.org/Material/284/Text",
+        "note": "全球華文網雙週刊：請君入甕 故事",
+        "lang": "zh"
+      }
+    ]
   }
 ]

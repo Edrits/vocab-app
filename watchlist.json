@@ -1,21 +1,5 @@
 [
   {
-    "hanzi": "黑猫鼓掌",
-    "reason": "unverified",
-    "first_seen": "2026-11-24",
-    "last_seen": "2026-11-24",
-    "sightings": 1,
-    "note": "Listed in 2026 meme round-ups (search summary) as a reaction image for fake applause / sarcastic, perfunctory cheering. 2026-11-24 search found no origin or real explainer (only unrelated 'black cat zoning out' KYM pages)."
-  },
-  {
-    "hanzi": "义母",
-    "reason": "unverified",
-    "first_seen": "2026-11-24",
-    "last_seen": "2026-11-24",
-    "sightings": 1,
-    "note": "Weibo hot search 2026-11-23 '健身房老板这是义母啊' — jokey 'adoptive mother' for a doting older woman/boss figure. Meaning and origin not confirmed 2026-11-24."
-  },
-  {
     "hanzi": "AI脑雾",
     "reason": "unverified",
     "first_seen": "2026-11-25",
@@ -398,5 +382,13 @@
     "last_seen": "2026-12-21",
     "sightings": 1,
     "note": "Derivative of deck word 不烧心: anything that leaves you feeling cheated (预制菜冒充现炒, filter-heavy 民宿); 新周刊 2026 keywords and 光明网 2026-10-22. Probably covered by 不烧心; add only if it gains independent life."
+  },
+  {
+    "hanzi": "服美役",
+    "reason": "backfill",
+    "first_seen": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "sightings": 1,
+    "note": "'Serving beauty duty': feminist term for the unpaid labour of looking pretty (pun on 服兵役/劳役); opposite 脱美役. Discussed since c. 2021 with links to Korea's 6B4T (界面 m.jiemian.com/article/9919216.html, 2023-08); now also applied to straight men (虎嗅 huxiu.com/article/4870326.html, 2026-06-25). Both opened 2026-12-22; held only because 忮忌 went in the same day."
   }
 ]
