@@ -130,8 +130,9 @@ and push (push to `main` = deploy via GitHub Pages).
 ```
 The `group` values map to the sections in order — `opening` (开口 · Getting started),
 `linking` (接话 · Keeping it going), `reacting` (反应 · Reacting), `hedging` (缓冲 ·
-Softening it), `closing` (收尾 · Wrapping up), `frame` (句式 · Spoken frames) and
-`fast` (连读 · Said fast). Pick the section by the phrase's conversational *function*.
+Softening it), `closing` (收尾 · Wrapping up), `frame` (句式 · Spoken frames),
+`fast` (连读 · Said fast) and `accent` (口音 · Regional accents). Pick the section by the
+phrase's conversational *function*.
 
 - **`frame`** is for spoken sentence patterns with a slot — 怎么也……不, 再……也……,
   说什么也……, 爱……不……. Write the `hanzi` with `……` marking the gap, and put a filled
@@ -142,6 +143,10 @@ Softening it), `closing` (收尾 · Wrapping up), `frame` (句式 · Spoken fram
 - **`kind`** splits the large `reacting` group for the app's filters, and the script
   requires it there: `agree` (可不是嘛), `surprise` (真的假的), `realise` (我说呢), `pushback`
   (得了吧), `grumble` (别提了), `describe` (打太极). Leave it off for every other group.
+
+- **`accent`** is for ordinary words that a regional accent makes hard to recognise:
+  你吃什么 heard as 'nǐ cī sénme'. Write `hanzi` and `pinyin` in the standard form and put
+  the accented sound in `gloss` and `blend`. One entry per sound swap, on a common phrase.
 
 ## The optional `blend` field
 Set `blend` when a phrase is habitually **slurred in quick speech** so it doesn't sound like

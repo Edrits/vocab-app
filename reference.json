@@ -344,6 +344,10 @@
       {
         "id": "fast",
         "label": "连读 · Said fast"
+      },
+      {
+        "id": "accent",
+        "label": "口音 · Regional accents"
       }
     ],
     "items": [
@@ -3745,6 +3749,1222 @@
           }
         ],
         "kind": "surprise"
+      },
+      {
+        "hanzi": "我们",
+        "pinyin": "wǒmen",
+        "gloss": "‘wom’, sometimes just ‘m’: we, us",
+        "group": "fast",
+        "note": "One of the most squeezed words in everyday talk. In one study of recorded chat in Taiwan, 85% of the 我们 came out as a single syllable. The clue is the closed-lips m: no ordinary Mandarin syllable ends in m, so if you hear one, think 们. When a speaker stresses “we”, both syllables come back.",
+        "blend": "我们 (wǒmen) → ‘wom’. The e and n of men go; listen for lips closing on m.",
+        "example": "—你们几点到？ —我们大概七点吧。",
+        "example_pinyin": "—Nǐmen jǐ diǎn dào? —Wǒmen dàgài qī diǎn ba.",
+        "example_translation": "—What time are you getting here? —Around seven, I think.",
+        "sources": [
+          {
+            "url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/e2a77c2d20f0d50a1475710a3eeaa999.pdf",
+            "note": "Tseng (2021), study of recorded Taiwan Mandarin conversation: 我们 is a single merged syllable in 85% of cases, often heard as ‘wom’ or a bare m",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "他们",
+        "pinyin": "tāmen",
+        "gloss": "‘tam’: they, them",
+        "group": "fast",
+        "note": "Works just like 我们: the two syllables close up into one that ends in m. In one study of recorded chat in Taiwan, that happened 83% of the time. That m is all that separates “they” from 他, “he”, so missing it changes who the story is about. After words like 把 or 跟, the t can fade as well, leaving something like ‘ham’ or just ‘ha’.",
+        "blend": "他们 (tāmen) → ‘tam’. Easy to mishear as plain 他 (tā).",
+        "example": "—他们还来吗？ —他们说堵车了。",
+        "example_pinyin": "—Tāmen hái lái ma? —Tāmen shuō dǔchē le.",
+        "example_translation": "—Are they still coming? —They said they’re stuck in traffic.",
+        "sources": [
+          {
+            "url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/e2a77c2d20f0d50a1475710a3eeaa999.pdf",
+            "note": "Tseng (2021), study of recorded Taiwan Mandarin conversation: 他们 is a single merged syllable in 83% of cases, heard as ‘tam’",
+            "lang": "en"
+          },
+          {
+            "url": "https://jsc.cc.ntu.edu.tw/~karchung/pubs/Contractions_Chung.pdf",
+            "note": "Chung (2006), study of contraction in Taiwan Mandarin speech: lists tā plus a bare m, and forms without the t after words such as 把 and 跟",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "因为",
+        "pinyin": "yīnwèi",
+        "gloss": "‘yī-wei’, at its quickest just ‘yi’: because",
+        "group": "fast",
+        "note": "The n in the middle drops and the rest slides together. The evidence for this comes from recorded speech in Taiwan. It shrinks most when the speaker is only linking one thought to the next. When the reason really matters, it is said more fully. If you miss it, you may hear a reason and not realise it was one.",
+        "blend": "因为 (yīnwèi) → ‘yī-wei’ → ‘yi’. The second syllable is light and easy to miss.",
+        "example": "—你昨天怎么没来？ —因为我睡过头了。",
+        "example_pinyin": "—Nǐ zuótiān zěnme méi lái? —Yīnwèi wǒ shuì guòtóu le.",
+        "example_translation": "—Why didn’t you come yesterday? —Because I overslept.",
+        "sources": [
+          {
+            "url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/e2a77c2d20f0d50a1475710a3eeaa999.pdf",
+            "note": "Tseng (2021), study of recorded Taiwan Mandarin conversation: 因为 is one merged syllable in 67% of cases, and shrinks most when it is not giving a real cause",
+            "lang": "en"
+          },
+          {
+            "url": "https://jsc.cc.ntu.edu.tw/~karchung/pubs/Contractions_Chung.pdf",
+            "note": "Chung (2006), study of contraction in Taiwan Mandarin speech: lists 因为 with the n gone and the two syllables run together",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "所以",
+        "pinyin": "suǒyǐ",
+        "gloss": "‘suei’: so, which means",
+        "group": "fast",
+        "note": "Two syllables become one quick glide, a bit like English “sway”. In one study of recorded chat in Taiwan, 91% of the 所以 were a single syllable. It often opens a sentence, so it can be over before you have tuned in. A drawn-out 所以…… is different: the speaker is thinking, or waiting for you to finish the thought.",
+        "blend": "所以 (suǒyǐ) → ‘suei’. Close to 岁 (suì), but low rather than falling.",
+        "example": "—外面下大雨呢。 —所以我们不去了？",
+        "example_pinyin": "—Wàimiàn xià dàyǔ ne. —Suǒyǐ wǒmen bú qù le?",
+        "example_translation": "—It’s pouring out there. —So we’re not going?",
+        "sources": [
+          {
+            "url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/e2a77c2d20f0d50a1475710a3eeaa999.pdf",
+            "note": "Tseng (2021), study of recorded Taiwan Mandarin conversation: 所以 is one merged syllable in 91% of cases, often heard as ‘swei’",
+            "lang": "en"
+          },
+          {
+            "url": "https://jsc.cc.ntu.edu.tw/~karchung/pubs/Contractions_Chung.pdf",
+            "note": "Chung (2006), study of contraction in Taiwan Mandarin speech: lists 所以 squeezed into one low syllable",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "觉得",
+        "pinyin": "juéde",
+        "gloss": "‘jué’ with a longer vowel: think, feel",
+        "group": "fast",
+        "note": "In recorded chat in Taiwan, the 得 often melts away and the é simply lasts a little longer. It is usually heard as 我觉得, said quickly before the opinion itself. People also tuck 我觉得 onto the end of a sentence, where it is quieter still. The useful part is what sits next to it, so let this one wash past.",
+        "blend": "觉得 (juéde) → ‘jué—’. The d goes; a stretched vowel is what is left of 得.",
+        "example": "—这件怎么样？ —我觉得有点大。",
+        "example_pinyin": "—Zhè jiàn zěnmeyàng? —Wǒ juéde yǒudiǎn dà.",
+        "example_translation": "—What about this one? —I think it’s a bit big.",
+        "sources": [
+          {
+            "url": "https://www.ling.sinica.edu.tw/upload/researcher_manager_result/e2a77c2d20f0d50a1475710a3eeaa999.pdf",
+            "note": "Tseng (2021), study of recorded Taiwan Mandarin conversation: 觉得 is one merged syllable in 65% of cases, often with a lengthened vowel standing in for 得",
+            "lang": "en"
+          },
+          {
+            "url": "https://jsc.cc.ntu.edu.tw/~karchung/pubs/Contractions_Chung.pdf",
+            "note": "Chung (2006), study of contraction in Taiwan Mandarin speech: says 我觉得 added at the end of a statement is said weakly",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "大家",
+        "pinyin": "dàjiā",
+        "gloss": "‘dà-yā’ or one long ‘daa’: everyone",
+        "group": "fast",
+        "note": "The j softens to a y, or goes completely and leaves one long a. A Beijing speaker says their own 大家好 always comes out as ‘dà-yā hǎo’ unless they take care over it. In casual speech in Taiwan it often shrinks further, to a single long syllable. Hosts and vloggers open with 大家好, so it is a good one to practise on.",
+        "blend": "大家 (dàjiā) → ‘dà-yā’ → ‘daa’. A long a before 好 or 都 is probably 大家.",
+        "example": "大家都到了吧？那咱们开始。",
+        "example_pinyin": "Dàjiā dōu dào le ba? Nà zánmen kāishǐ.",
+        "example_translation": "Is everyone here? Right, let’s start.",
+        "sources": [
+          {
+            "url": "https://languagelog.ldc.upenn.edu/nll/?p=42657",
+            "note": "Language Log post quoting a speaker who says their 大家好 comes out as ‘dà-yā hǎo’",
+            "lang": "en"
+          },
+          {
+            "url": "https://jsc.cc.ntu.edu.tw/~karchung/pubs/Contractions_Chung.pdf",
+            "note": "Chung (2006), study of contraction in Taiwan Mandarin speech: says 大家 is almost always cut to one long ‘ta’ (pinyin da) in casual conversation",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "现在",
+        "pinyin": "xiànzài",
+        "gloss": "‘xian-ai’: now, these days",
+        "group": "fast",
+        "note": "The z between the two syllables can vanish, so the word glides from xian straight into ai. The n goes faint too, leaving a slightly nasal vowel. This happens most when “now” is just setting the scene. If the point is “right now, this minute”, you will hear a clear z. The best evidence is from Taiwan.",
+        "blend": "现在 (xiànzài) → ‘xian-ai’. No z to mark where the second syllable starts.",
+        "example": "—现在走吗？ —现在路上特别堵，等会儿吧。",
+        "example_pinyin": "—Xiànzài zǒu ma? —Xiànzài lùshang tèbié dǔ, děng huìr ba.",
+        "example_translation": "—Shall we go now? —The roads are jammed right now. Let’s wait a bit.",
+        "sources": [
+          {
+            "url": "https://jsc.cc.ntu.edu.tw/~karchung/pubs/Contractions_Chung.pdf",
+            "note": "Chung (2006), study of contraction in Taiwan Mandarin speech: lists 现在 with the z gone and the n reduced to a nasal vowel",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "今天 / 明天",
+        "pinyin": "jīntiān / míngtiān",
+        "gloss": "今儿 (jīnr) / 明儿 (míngr) in Beijing; ‘jī-en’ in Taiwan: today / tomorrow",
+        "group": "fast",
+        "note": "Beijing and Taiwan shorten these in different ways. In Beijing, 天 disappears and 儿 takes its place, giving 今儿 and 明儿. In Taiwan, the t of 今天 can drop out so the two halves slide into one, close to ‘jiān’. If a sentence seems to have no time word, listen for one short beat near the start.",
+        "blend": "Beijing: 今儿 → ‘jyer’, with no n. Taiwan: 今天 → ‘jī-en’, with no t.",
+        "example": "—今儿怎么这么冷啊？ —明儿更冷，多穿点儿。",
+        "example_pinyin": "—Jīnr zěnme zhème lěng a? —Míngr gèng lěng, duō chuān diǎnr.",
+        "example_translation": "—Why’s it so cold today? —Tomorrow’s even colder, so wrap up.",
+        "sources": [
+          {
+            "url": "https://jsc.cc.ntu.edu.tw/~karchung/pubs/Contractions_Chung.pdf",
+            "note": "Chung (2006), study of contraction in Taiwan Mandarin speech: lists 今天 with the t gone and the two syllables joined",
+            "lang": "en"
+          },
+          {
+            "url": "https://chinese-forums.com/forums/topic/62320-reductions-in-fast-chinese-speech",
+            "note": "Forum thread: a learner takes ten minutes to work out that 今儿 is 今天 in a Beijing TV show, and a Beijing speaker quotes a dialect dictionary listing 今儿个 and 明儿个",
+            "lang": "en"
+          },
+          {
+            "url": "https://thechairmansbao.com/?p=515420",
+            "note": "Lists 今儿个 for today and 明儿个 for tomorrow as Beijing speech",
+            "lang": "en"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Erhua",
+            "note": "Gives 今儿 as today, and the rule that n drops while ng turns nasal before the r",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "有点儿 / 一点儿",
+        "pinyin": "yǒudiǎnr / yìdiǎnr",
+        "gloss": "‘yóudiǎr’ / ‘yìdiǎr’ — a bit, a little",
+        "group": "fast",
+        "note": "You learn 点 with a clear n, but in the north that n usually goes. The 儿 replaces it. 有点儿 goes before a feeling or quality and is often a mild complaint: 有点儿贵, a bit pricey. 一点儿 goes after: 便宜一点儿, a bit cheaper. In the south you will often hear plain 有点 and 一点, with the n back.",
+        "blend": "点儿 → ‘dyar’, one beat with a curled r and no n.",
+        "example": "—这菜怎么样？ —有点儿咸，下次少放一点儿盐。",
+        "example_pinyin": "—Zhè cài zěnmeyàng? —Yǒudiǎnr xián, xià cì shǎo fàng yìdiǎnr yán.",
+        "example_translation": "—How’s the food? —A bit salty. Put a little less salt in next time.",
+        "sources": [
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/pronunciation/erhua",
+            "note": "Says the n drops in 一点儿 and 有点儿, giving a sound like diǎr",
+            "lang": "en"
+          },
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/register/dialect-awareness",
+            "note": "Says 一点 without the r is standard too, especially in the south",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "一会儿",
+        "pinyin": "yíhuìr",
+        "gloss": "‘yíhuèr’ or ‘yìhuěr’ — in a bit; for a little while",
+        "group": "fast",
+        "note": "Two beats, not three. Before a verb it usually means “in a bit”: 一会儿说, let’s talk later. After a verb it is a length of time: 坐一会儿, sit for a while. You will hear two tunes: a falling 会 is the mainland dictionary form, and a dipping 会 is the Taiwan standard but common on the mainland too. Both mean the same.",
+        "blend": "会儿 → ‘hwer’, one beat. The tone may fall (huìr) or dip (huǐr).",
+        "example": "—你现在走吗？ —再坐一会儿，一会儿我送你。",
+        "example_pinyin": "—Nǐ xiànzài zǒu ma? —Zài zuò yíhuìr, yíhuìr wǒ sòng nǐ.",
+        "example_translation": "—Are you off now? —Stay a bit longer. I’ll give you a lift in a while.",
+        "sources": [
+          {
+            "url": "https://en.wiktionary.org/wiki/%E4%B8%80%E6%9C%83%E5%85%92",
+            "note": "Gives yíhuìr as the mainland standard and yìhuǐr as the Taiwan standard",
+            "lang": "en"
+          },
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/pronunciation/erhua",
+            "note": "Describes 一会儿 as two syllables plus a curl, not three",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "在哪儿 / 在那儿",
+        "pinyin": "zài nǎr / zài nàr",
+        "gloss": "where is it? / it’s over there",
+        "group": "fast",
+        "note": "哪儿 is 哪里, where. 那儿 is 那里, there. Once 儿 is on the end, only the tone tells them apart: 哪儿 stays low, 那儿 drops sharply. Listen to what follows as well, since a pointing finger or an answer usually settles it. Southern speakers tend to say 哪里 and 那里, which gives you a second beat to listen for.",
+        "blend": "Both are one beat, ‘nar’. Low is where, falling is there.",
+        "example": "—我手机在哪儿呢？ —不就在那儿嘛，桌上。",
+        "example_pinyin": "—Wǒ shǒujī zài nǎr ne? —Bú jiù zài nàr ma, zhuō shang.",
+        "example_translation": "—Where’s my phone? —It’s right there, on the table.",
+        "sources": [
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/pronunciation/erhua",
+            "note": "Says 哪儿 is one syllable and more northern and colloquial than 哪里",
+            "lang": "en"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Erhua",
+            "note": "Says southern speakers often use 哪里 in place of 哪儿",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "好玩儿",
+        "pinyin": "hǎowánr",
+        "gloss": "‘hǎowár’ — fun; funny; interesting",
+        "group": "fast",
+        "note": "Said of places, games, people and odd little stories, so “fun” is only part of it. 这人真好玩儿 means this person is a laugh. The n of 玩 is not sounded at all, which is why 玩儿 on its own is also easy to miss: 出来玩儿 is “come out with us”. Southern speakers often say 好玩, with the n clearly there.",
+        "blend": "玩儿 → ‘wahr’, rising, with an American-style r and no n.",
+        "example": "—那地方好玩儿吗？ —还行，人太多了。",
+        "example_pinyin": "—Nà dìfang hǎowánr ma? —Hái xíng, rén tài duō le.",
+        "example_translation": "—Is it fun there? —It’s all right. Far too busy, though.",
+        "sources": [
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/pronunciation/erhua",
+            "note": "Says the n in 玩儿 is silent, leaving a curled r",
+            "lang": "en"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Erhua",
+            "note": "Gives 好玩儿 as fun, with 好玩 as the usual southern form",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "……啦",
+        "pinyin": "… la",
+        "gloss": "…now! (了 with feeling added)",
+        "group": "frame",
+        "note": "This is 了 and 啊 squashed into one sound. The 了 part tells you something has changed or is done, and the 啊 part adds feeling: cheerful, fussing or fed up. Plain 了 just reports the news. When you hear 啦, look for the 了 meaning first, then listen to the voice for the mood.",
+        "blend": "了 + 啊 becomes one light syllable, 'la'. The open 'a' is your clue: 了 on its own is a duller 'luh'.",
+        "example": "—你怎么还没到？ —来啦来啦，马上！",
+        "example_pinyin": "—Nǐ zěnme hái méi dào? —Lái la lái la, mǎshàng!",
+        "example_translation": "—Why aren’t you here yet? —Coming, coming, nearly there!",
+        "sources": [
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/particles/la-fusion",
+            "note": "Explains 啦 as 了 + 啊 fused, keeping the change-of-state sense and adding feeling",
+            "lang": "en"
+          },
+          {
+            "url": "https://www.dong-chinese.com/dictionary/啦",
+            "note": "Dictionary entry: contraction of 了啊, showing exclamation",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "……嘛",
+        "pinyin": "… ma",
+        "gloss": "…obviously; …come on, you know that",
+        "group": "frame",
+        "note": "It sounds like the question word 吗, but it is not asking anything. 嘛 says “this is obvious” or gently nudges someone to agree. A falling, settled ending points to 嘛, and a lifted one points to 吗. Context helps too: if nobody seems to expect a yes or no, it was probably 嘛. Friendly when coaxing, but it can sound a bit impatient when explaining.",
+        "blend": "嘛 and 吗 are both a light 'ma'. 嘛 tends to drop and settle, 吗 tends to lift.",
+        "example": "—他怎么什么都不会？ —他是新来的嘛，慢慢教。",
+        "example_pinyin": "—Tā zěnme shénme dōu bú huì? —Tā shì xīn lái de ma, mànman jiāo.",
+        "example_translation": "—How come he can’t do anything? —Well, he’s new, isn’t he? Teach him bit by bit.",
+        "sources": [
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/particles/ma-obviousness",
+            "note": "Contrasts falling 嘛 (obvious, coaxing) with lifting 吗 (a real question)",
+            "lang": "en"
+          },
+          {
+            "url": "https://www.italki.com/en/post/question-359191",
+            "note": "Forum answers: 嘛 gives the speaker’s feeling or marks the obvious, 吗 asks",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "……呀 / ……哇 / ……哪",
+        "pinyin": "… ya / … wa / … na",
+        "gloss": "all just 啊, changed by the sound before it",
+        "group": "frame",
+        "note": "These look like three new words, but they are all the same soft 啊. The end of the word before it leaks into it, so 你啊 comes out as “nǐ ya” and 好啊 as “hǎo wa”. The meaning does not change. People often still write 啊 even when they say one of the others, so subtitles may not match what you hear.",
+        "blend": "天啊 is heard as 'tiān na' and 走啊 as 'zǒu wa'. If you catch a stray 'ya', 'wa' or 'na' at the end, try hearing it as 啊.",
+        "example": "—走哇，吃饭去！ —等等我呀！",
+        "example_pinyin": "—Zǒu wa, chīfàn qù! —Děngdeng wǒ ya!",
+        "example_translation": "—Come on, let’s go and eat! —Hey, wait for me!",
+        "sources": [
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/particles/a-exclamation-and-sandhi",
+            "note": "Gives the sound rules with 你啊, 好啊, 走啊 and 天啊, and says 呀, 哇 and 哪 are spellings of 啊",
+            "lang": "en"
+          },
+          {
+            "url": "https://chinese-forums.com/forums/topic/38858-sound-change-of-the-interjection-a",
+            "note": "Learner forum thread listing the changes; the poster says most speakers do it unconsciously",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "……来着",
+        "pinyin": "… láizhe",
+        "gloss": "…again? (I knew it a moment ago)",
+        "group": "frame",
+        "note": "Added to a question when you did know the answer but it has slipped your mind. 他叫什么 asks for a name for the first time, while 他叫什么来着 means “what was his name again?”. It is a polite way to show you have not forgotten completely. It can also end a statement about something that happened earlier. Nothing is “coming” here, so do not hear 来 as the verb.",
+        "blend": "来 is clear and 着 is a weak 'zhuh' tucked in behind it: 'láizhe', said as one word.",
+        "example": "—那家店叫什么来着？ —我也想不起来了。",
+        "example_pinyin": "—Nà jiā diàn jiào shénme láizhe? —Wǒ yě xiǎng bù qǐlái le.",
+        "example_translation": "—What was that shop called again? —I can’t remember either.",
+        "sources": [
+          {
+            "url": "https://en.wiktionary.org/wiki/來著",
+            "note": "Marks it colloquial: asking someone to repeat information, or marking a past action; pinyin láizhe",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "……着呢",
+        "pinyin": "… zhene",
+        "gloss": "really…; …and don’t you doubt it",
+        "group": "frame",
+        "note": "After a describing word, this means “very”, often to correct what the other person thinks. 早着呢 is “there’s ages to go yet” and 好着呢 is “perfectly fine, thanks”. There is no 很 in front to warn you, so the strength only arrives at the end. After an action word, the same sound usually means it is still going on, as in 等着呢, “I’m waiting”.",
+        "blend": "Both syllables are light and quick, 'zhuh-nuh'. The weight sits on the word before: 早 is strong, 着呢 trails off.",
+        "example": "—咱们快到了吧？ —早着呢，你先睡会儿。",
+        "example_pinyin": "—Zánmen kuài dào le ba? —Zǎo zhene, nǐ xiān shuì huìr.",
+        "example_translation": "—We’re nearly there, right? —Nowhere near. Have a nap first.",
+        "sources": [
+          {
+            "url": "https://laoshi.io/grammar/en/786/",
+            "note": "Explains adjective + 着呢 as a strong degree, with 挤着呢, 烫着呢 and 好着呢",
+            "lang": "en"
+          },
+          {
+            "url": "https://www.italki.com/en/post/question-332061",
+            "note": "Forum answers on 还早着呢, reading 着 here as “very” or “quite”",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "……得了",
+        "pinyin": "… déle",
+        "gloss": "let’s just… and be done with it",
+        "group": "frame",
+        "note": "Put after a suggestion, it means “just do that and stop fussing”. 打车得了 is “let’s just get a taxi”. The speaker is picking the easy way out, not the perfect one. It is casual, and can sound offhand if you say it about someone else’s problem. Do not confuse it with 得了吧, which means “oh, give over”.",
+        "blend": "得 rises and 了 is light: 'dé-luh'. It is not 'děi' (must), and the 了 is not a full 'liǎo'.",
+        "example": "—做饭太麻烦了。 —那点外卖得了。",
+        "example_pinyin": "—Zuòfàn tài máfan le. —Nà diǎn wàimài déle.",
+        "example_translation": "—Cooking is such a faff. —Let’s just order in, then.",
+        "sources": [
+          {
+            "url": "https://mandarintemple.com/chinese-grammar/hsk-5/dele-enough",
+            "note": "Explains suggestion + 得了 as “might as well”, read déle with a light second syllable",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "……好不好",
+        "pinyin": "… hǎo bu hǎo",
+        "gloss": "…okay?; or: …actually, thank you very much",
+        "group": "frame",
+        "note": "There are two uses, and the voice tells you which. Said gently after a plan, it really asks “okay?”. Said firmly after a fact, it is not a question at all: it corrects or disagrees, like “it’s nine o’clock, actually”. If someone states something you got wrong and adds 好不好, do not answer 好. The second use is blunt, so it suits friends more than your boss.",
+        "blend": "不 loses its tone and shrinks between the two 好: 'hǎo-b’-hǎo'.",
+        "example": "—你怎么才来？ —我早就到了好不好！",
+        "example_pinyin": "—Nǐ zěnme cái lái? —Wǒ zǎo jiù dào le hǎo bu hǎo!",
+        "example_translation": "—Why are you only just getting here? —Excuse me, I’ve been here for ages!",
+        "sources": [
+          {
+            "url": "https://tdr.lib.ntu.edu.tw/bitstream/123456789/888/1/ntu-108-1.pdf",
+            "note": "National Taiwan University thesis on TV talk-show speech: 好不好 used to correct and disagree, not to ask",
+            "lang": "en"
+          },
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/questions/tag-questions",
+            "note": "Covers the gentle, coaxing 好不好 after a proposal",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "嗯",
+        "pinyin": "èn / én",
+        "gloss": "Falling: mm-hm, I’m with you. Rising: hm? what?",
+        "group": "linking",
+        "note": "The listener’s noise. A falling 嗯 dropped in while you talk means “I’m following, go on”. It does not promise agreement, which is what 对 does. A rising 嗯？ means something is odd, or they want you to explain. Drawn out before an answer, it is just thinking time.",
+        "blend": "Often a hum with the mouth closed, “mm” or “ng”. Listen for the pitch: down is “go on”, up is a question.",
+        "example": "—我昨天去找他了。 —嗯。 —结果他不在。 —嗯？他不是说在家吗？",
+        "example_pinyin": "—Wǒ zuótiān qù zhǎo tā le. —Èn. —Jiéguǒ tā bú zài. —Én? Tā bú shì shuō zài jiā ma?",
+        "example_translation": "—I went round to see him yesterday. —Mm-hm. —And he wasn’t there. —Hm? Didn’t he say he’d be at home?",
+        "sources": [
+          {
+            "url": "https://www.writtenchinese.com/how-to-use-the-chinese-interjection-en/",
+            "note": "Separates falling 嗯 for agreeing or responding from rising 嗯 for curiosity or astonishment",
+            "lang": "en"
+          },
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/pragmatics/backchanneling",
+            "note": "Explains 嗯 as “go on, I’m listening”, without committing to agreement as 对 does",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "啊",
+        "pinyin": "á / à",
+        "gloss": "Rising: huh? what? Falling: ah, right, got it",
+        "group": "reacting",
+        "kind": "surprise",
+        "note": "One sound, with the meaning carried by the pitch. Rising 啊？ means “I didn’t catch that” or “you’re joking”. Falling 啊 means it has clicked, or they have just remembered something. Speakers vary, so go by the feeling as well as the tune. It is separate from the light 啊 on the end of a sentence, as in 好啊.",
+        "blend": "A lone “ah” with its own pitch is a reaction. A weak “a” stuck to the word before it is only softening the sentence.",
+        "example": "—明天的会改到七点了。 —啊？早上七点？ —晚上。 —啊，那还行。",
+        "example_pinyin": "—Míngtiān de huì gǎi dào qī diǎn le. —Á? Zǎoshang qī diǎn? —Wǎnshang. —À, nà hái xíng.",
+        "example_translation": "—Tomorrow’s meeting’s been moved to seven. —What? Seven in the morning? —Evening. —Ah, that’s not so bad then.",
+        "sources": [
+          {
+            "url": "https://mandarintemple.com/chinese-grammar/hsk-4/interjection-a",
+            "note": "Sets out 啊 by pitch, including rising for not catching something and falling for understanding, and notes that speakers vary",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "诶 / 欸",
+        "pinyin": "éi / èi",
+        "gloss": "Hey; oh, wait; here’s a thing",
+        "group": "opening",
+        "note": "A small flag that the talk is about to turn. Rising 诶 often comes just before an unexpected question, or before the twist in a story, so listen hard to what follows. Falling 诶 can call someone or answer them. Held level, it is usually just hesitation. There is no settled way to write it, so subtitles also use 哎.",
+        "blend": "Sounds like English “ay”. It often runs straight into the next words with no pause, as in “éi-nǐ…”.",
+        "example": "—我们周末去爬山吧。 —好啊。诶，你膝盖好了吗？",
+        "example_pinyin": "—Wǒmen zhōumò qù pá shān ba. —Hǎo a. Éi, nǐ xīgài hǎo le ma?",
+        "example_translation": "—Let’s go hiking at the weekend. —Sure. Oh wait, is your knee better?",
+        "sources": [
+          {
+            "url": "https://scholars.lib.ntu.edu.tw/bitstream/123456789/463751/1/68_tsai.pdf",
+            "note": "Study of recorded Taiwan chat: rising ei signals something unexpected is coming; flat is hesitation, falling gets attention or responds",
+            "lang": "en"
+          },
+          {
+            "url": "https://p8nda.com/dictionary/诶",
+            "note": "Dictionary entry listing several tones for 诶, with rising éi for surprise or calling attention as the commonest",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "对对对",
+        "pinyin": "duì duì duì",
+        "gloss": "Yeah, yeah, exactly",
+        "group": "reacting",
+        "kind": "agree",
+        "note": "One quick burst, not three separate answers. It says “I’m with you” or “that’s just what I mean”, often while the other person is still talking. A single 对 is plainer. It can also mean “oh, true, you’re right”, when the speaker drops what they were arguing and accepts your point.",
+        "blend": "Very fast, and the ending gets lost: “dweh-dweh-dweh”, or even “duh-duh-duh”. Hear it as one chunk.",
+        "example": "—就是那家，门口有棵大树的—— —对对对，就是那家！",
+        "example_pinyin": "—Jiù shì nà jiā, ménkǒu yǒu kē dà shù de— —Duì duì duì, jiù shì nà jiā!",
+        "example_translation": "—It’s that place, the one with the big tree out— —Yeah, yeah, yeah, that’s the one!",
+        "sources": [
+          {
+            "url": "https://languagelog.ldc.upenn.edu/nll/?p=13203",
+            "note": "Linguist’s impressions from listening to people in Beijing: 对 is often said three times, the end of the vowel can be short, and one speaker dropped it completely",
+            "lang": "en"
+          },
+          {
+            "url": "https://www.sinosplice.com/life/archives/2006/09/24/the-triple-dui",
+            "note": "Post and reader comments: 对对对 is fired off quickly and is closer to “exactly” or “I completely agree” than to an English “yeah, yeah, yeah”",
+            "lang": "en"
+          },
+          {
+            "url": "https://benjamins.com/online/prag/articles/prag.24005.zha",
+            "note": "Zhang and Qiu, conversation study: speakers use 对对对 to back down from what they said before, once they take in the other person’s point",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "没有没有",
+        "pinyin": "méiyǒu méiyǒu",
+        "gloss": "No, no, not at all",
+        "group": "hedging",
+        "note": "Usually nothing to do with not having something. It bats away a compliment, a worry or a wrong guess, and keeps things friendly. After praise it is more modest than 谢谢. Said once and flatly, 没有 can sound like a plain denial. The quick double sounds warmer.",
+        "blend": "Runs together like “may-yo-may-yo”. When it is said three times, the last one can fade to almost nothing.",
+        "example": "—你是不是生我气了？ —没有没有，我就是有点儿累。",
+        "example_pinyin": "—Nǐ shì bu shì shēng wǒ qì le? —Méiyǒu méiyǒu, wǒ jiùshì yǒudiǎnr lèi.",
+        "example_translation": "—Are you cross with me? —No, no, I’m just a bit tired.",
+        "sources": [
+          {
+            "url": "https://www.fluentu.com/blog/chinese/chinese-vocabulary-responding-flattery/",
+            "note": "Gives 没有没有 as a standard reply to praise, humbler than 谢谢",
+            "lang": "en"
+          },
+          {
+            "url": "https://researchgate.net/profile/Yu-Fang-Wang-3/publication/222534690_Beyond_negation-the_roles_of_meiyou_and_bushi_in_Mandarin_conversation/links/65704a3304ccfe1fa3527d20/Beyond-negation-the-roles-of-meiyou-and-bushi-in-Mandarin-conversation.pdf",
+            "note": "Study finding that 没有 in conversation does more than answer “no” to a question",
+            "lang": "en"
+          },
+          {
+            "url": "https://www.sinosplice.com/life/archives/2006/09/24/the-triple-dui",
+            "note": "A reader comment notes that the last 没有 in 没有没有没有 is often barely audible",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "蛤",
+        "pinyin": "há",
+        "gloss": "Huh?; you what?",
+        "group": "reacting",
+        "kind": "surprise",
+        "note": "Very common in Taiwan. It means “I didn’t hear” or “I can’t believe that”, and some people say it by reflex while they catch up. Loud or with a frown it sounds rude, so 你说什么？ or 不好意思？ is safer at work. Elsewhere, a rising 啊？ does the same job.",
+        "blend": "A short “hah?” that jumps upwards. It is a question, not the start of a laugh.",
+        "example": "—店今天没开。 —蛤？可是我都到门口了。",
+        "example_pinyin": "—Diàn jīntiān méi kāi. —Há? Kěshì wǒ dōu dào ménkǒu le.",
+        "example_translation": "—The shop’s not open today. —Huh? But I’m already at the door.",
+        "sources": [
+          {
+            "url": "https://udn.com/news/story/120912/8058642",
+            "note": "台湾网友讨论“蛤”这个口头禅：有人觉得没礼貌，也有人说是下意识反应，要看语气",
+            "lang": "zh"
+          },
+          {
+            "url": "https://en.wiktionary.org/wiki/蛤",
+            "note": "Gives há as an interjection for doubt or questioning, with 啊 (á) as a synonym",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "就是……就是……",
+        "pinyin": "jiùshì… jiùshì…",
+        "gloss": "It’s, it’s…; a restart you can skip",
+        "group": "linking",
+        "note": "Not a pattern to translate. The speaker has started, stopped and gone back to the same word while they plan the rest. Repeating a word like this is the commonest way people repair a sentence in Mandarin chat. 那个那个 and 我我我 work the same way. Keep the last one and carry on listening from there.",
+        "blend": "You usually hear the whole word both times. The first is often a bit longer and may stop dead, and the second tends to follow with little or no gap: “jiùshì– jiùshì”.",
+        "example": "—他人怎么样？ —就是，就是人挺好的，但话特别少。",
+        "example_pinyin": "—Tā rén zěnmeyàng? —Jiùshì, jiùshì rén tǐng hǎo de, dàn huà tèbié shǎo.",
+        "example_translation": "—What’s he like? —He’s, he’s really nice, just very quiet.",
+        "sources": [
+          {
+            "url": "https://aclanthology.org/Y13-1030.pdf",
+            "note": "Study of recorded Mandarin chat: repeating a word is the commonest repair, and about 6 in 10 repeats follow with no real pause; its examples include 就是…就是 and 那个…那个",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "问题是",
+        "pinyin": "wèntí shì",
+        "gloss": "but the thing is…; the snag is…",
+        "group": "linking",
+        "note": "Often nobody has a “problem” at all. It works like a “but”: the speaker has just allowed one point, and the real objection comes next. If you catch it, listen hard to the following sentence, because that is what they actually think. You will also hear 但问题是 and 可问题是.",
+        "blend": "是 is light and hooks onto 问题, often with a tiny pause after it. It can sound like one three-syllable word.",
+        "example": "—这房子挺好的，离地铁也近。 —好是好，问题是咱租不起啊。",
+        "example_pinyin": "—Zhè fángzi tǐng hǎo de, lí dìtiě yě jìn. —Hǎo shì hǎo, wèntí shì zán zū bu qǐ a.",
+        "example_translation": "—This flat's really nice, and it's near the metro. —It is nice. The thing is, we can't afford the rent.",
+        "sources": [
+          {
+            "url": "https://news.ifeng.com/c/7fdArpt1oJy",
+            "note": "凤凰网《锵锵三人行》文字实录: chat-show transcript with 但问题是 introducing the objection after a point is conceded",
+            "lang": "zh"
+          },
+          {
+            "url": "https://fh.pku.edu.cn/docs/2021-04/20210429104229864382.pdf",
+            "note": "徐晶凝, spoken grammar syllabus paper: lists 问题是 among discourse markers that open or shift a topic",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "关键是",
+        "pinyin": "guānjiàn shì",
+        "gloss": "the main thing is…; and the real point is…",
+        "group": "linking",
+        "note": "Tells you the point that matters most is coming, after some background you can half ignore. In a complaint it often adds the worst part. In relaxed speech it can also be tacked on the end, after the point has already been made: 我没时间啊关键是.",
+        "blend": "At the end of a sentence it is said low and quick with no pause before it. Don't wait for more: it points back to what you just heard.",
+        "example": "—他迟到了？ —迟到就算了，关键是他连个电话都没打。",
+        "example_pinyin": "—Tā chídào le? —Chídào jiù suàn le, guānjiàn shì tā lián ge diànhuà dōu méi dǎ.",
+        "example_translation": "—He was late? —Late I could live with. The real point is he didn't even ring.",
+        "sources": [
+          {
+            "url": "https://news.ifeng.com/c/7fdArpt1oJy",
+            "note": "凤凰网《锵锵三人行》文字实录: a guest grants one point, then uses 关键是 to bring in the main one",
+            "lang": "zh"
+          },
+          {
+            "url": "https://fh.pku.edu.cn/docs/2021-04/20210429104234577478.pdf",
+            "note": "徐晶凝, 中国语文 2019 paper on add-on phrases in talk: gives 因为查不着关键是, with 关键是 at the end",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "你比如说",
+        "pinyin": "nǐ bǐrú shuō",
+        "gloss": "take, for example…; like, say…",
+        "group": "linking",
+        "note": "An example is coming. The 你 does not mean you, the listener. It just pulls you in, so don't go looking for what “you” did. The 说 often drops, leaving 你比如, and 你像 does the same job.",
+        "blend": "你 rises before 比, so it comes out as “ní bǐ rú”, quick and light. The example itself gets the stress.",
+        "example": "—北京吃的真有那么贵吗？ —分地方。你比如说我们楼下那家面馆，十几块钱就吃饱了。",
+        "example_pinyin": "—Běijīng chī de zhēn yǒu nàme guì ma? —Fēn dìfang. Nǐ bǐrú shuō wǒmen lóuxià nà jiā miànguǎn, shí jǐ kuài qián jiù chībǎo le.",
+        "example_translation": "—Is food in Beijing really that expensive? —Depends where. Take the noodle place downstairs from us: ten-odd yuan and you're full.",
+        "sources": [
+          {
+            "url": "https://news.ifeng.com/c/7fdArpt1oJy",
+            "note": "凤凰网《锵锵三人行》文字实录: speakers repeatedly open examples with 你比如, 你比如说 and 你像",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "包括",
+        "pinyin": "bāokuò",
+        "gloss": "and … too; same goes for…",
+        "group": "linking",
+        "note": "The textbook meaning is “include”, but in long speech it often just adds another case, even when nothing earlier could include it. Hear it at the start of a clause and think “and the same goes for…”. 包括我 usually means “me too, by the way”. Very common in interviews.",
+        "blend": "In Taiwan you may also hear it as “bāoguā”.",
+        "example": "—现在年轻人都不爱接电话。 —对，包括我自己，电话一响我就紧张。",
+        "example_pinyin": "—Xiànzài niánqīngrén dōu bú ài jiē diànhuà. —Duì, bāokuò wǒ zìjǐ, diànhuà yì xiǎng wǒ jiù jǐnzhāng.",
+        "example_translation": "—Young people don't like answering the phone these days. —Yeah, me included. The moment it rings I tense up.",
+        "sources": [
+          {
+            "url": "https://ent.sina.cn/original/2016-11-28/detail-ifxyawmp0391617.d.html",
+            "note": "新浪娱乐, interview with actor 范伟: 喝不了酒，包括他们说…, where 包括 adds a related remark, not a member of a group",
+            "lang": "zh"
+          },
+          {
+            "url": "https://news.ifeng.com/c/7fdArpt1oJy",
+            "note": "凤凰网《锵锵三人行》文字实录: 包括 opens a new sentence to add a further case, another earthquake",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "不是说……",
+        "pinyin": "bú shì shuō …",
+        "gloss": "it's not that…; I'm not saying…",
+        "group": "frame",
+        "note": "Clears away a wrong idea before the real point, which usually follows with 是, 而是, 但是 or 就是. Nobody has to have “said” anything: 说 is nearly empty here. Keep listening, because the half you need comes second. With 吗 or 嘛 at the end it flips: 不是说今天开会吗 means “I thought there was a meeting today?”",
+        "blend": "不是 squashes to something like “búr” in quick northern speech, so you may only catch “búr shuō”.",
+        "example": "—你不喜欢他？ —也不是说不喜欢，就是没什么话聊。",
+        "example_pinyin": "—Nǐ bù xǐhuan tā? —Yě bú shì shuō bù xǐhuan, jiù shì méi shénme huà liáo.",
+        "example_translation": "—You don't like him? —It's not that I don't like him, we just don't have much to talk about.",
+        "sources": [
+          {
+            "url": "https://news.ifeng.com/c/7fdArpt1oJy",
+            "note": "凤凰网《锵锵三人行》文字实录: 它不是说一点道理没有，但问题是…, and also 不是说…嘛 checking something heard earlier",
+            "lang": "zh"
+          },
+          {
+            "url": "https://ent.sina.cn/original/2016-11-28/detail-ifxyawmp0391617.d.html",
+            "note": "新浪娱乐, interview with actor 范伟: 不是说观众票房会特别好，但是…, ruling out one reading before the real point",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "我就说 / 他就说",
+        "pinyin": "wǒ jiù shuō / tā jiù shuō",
+        "gloss": "so I said… / so he goes…",
+        "group": "frame",
+        "note": "The “he said, she said” of storytelling. The words that follow are acted out as speech, so 我 and 你 now belong to the person being quoted, not to the storyteller. Lose track of these and you lose who did what. On its own as a reaction, 我就说嘛 is different: “I knew it”.",
+        "blend": "就说 is quick and light. The clue is what follows: a small pause, then a change of voice.",
+        "example": "他问我借钱，我就说我没有，他就说那你帮我问问别人。",
+        "example_pinyin": "Tā wèn wǒ jiè qián, wǒ jiù shuō wǒ méiyǒu, tā jiù shuō nà nǐ bāng wǒ wènwen biérén.",
+        "example_translation": "He asked to borrow money, so I said I haven't got any, and he goes, well, ask around for me then.",
+        "sources": [
+          {
+            "url": "https://www.jiemian.com/article/1839613.html",
+            "note": "界面新闻, first-person account by acting teacher 刘天池: 我就说 introduces the teacher's own quoted words in a story",
+            "lang": "zh"
+          },
+          {
+            "url": "https://www.sinoss.net/upload/resources/file/2024/10/21/37789.pdf",
+            "note": "王苗苗, paper on 我就说: separates the ordinary phrase from the fixed stand-alone reaction",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "我扫你还是你扫我",
+        "pinyin": "wǒ sǎo nǐ háishi nǐ sǎo wǒ",
+        "gloss": "Do I scan your code, or do you scan mine?",
+        "group": "opening",
+        "note": "Said at the till when it is time to pay by phone. The textbook 扫码 (scan the code) disappears, so it sounds as if people are scanning each other. “You” and “me” really mean your phone and mine. Often only half of it is said: 我扫你 means get your payment code up, and 你扫我 means point your camera at the shop’s code.",
+        "blend": "Both halves have nearly the same tune. If you hear only half, the first word decides: wǒ sǎo nǐ from the till means they scan you.",
+        "example": "—一共二十三。我扫你还是你扫我？ —我扫你吧。",
+        "example_pinyin": "—Yígòng èrshísān. Wǒ sǎo nǐ háishi nǐ sǎo wǒ? —Wǒ sǎo nǐ ba.",
+        "example_translation": "—That’s twenty-three. Shall I scan yours, or will you scan mine? —I’ll scan yours.",
+        "sources": [
+          {
+            "url": "https://post.smzdm.com/p/aeolqq24/",
+            "note": "Article on phone payment naming this as one of the lines heard most at street stalls and shopping centres",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "在这儿吃还是打包",
+        "pinyin": "zài zhèr chī háishi dǎbāo",
+        "gloss": "Eat in or take away?",
+        "group": "opening",
+        "note": "The counter question at noodle shops, bakeries and fast-food places. It often comes with no “please” and no “you”, and may shrink to 这儿吃还是打包. Textbooks teach 打包 as boxing up leftovers, but here it simply means takeaway. 带走 does the same job. To answer, repeat your half: 这儿吃 or 打包.",
+        "blend": "In quick northern speech the shi of 还是 can fade to a light “r” sound. Catch chī and dǎbāo and you have the question.",
+        "example": "—一碗牛肉面。 —在这儿吃还是打包？ —打包，谢谢。",
+        "example_pinyin": "—Yì wǎn niúròumiàn. —Zài zhèr chī háishi dǎbāo? —Dǎbāo, xièxie.",
+        "example_translation": "—One beef noodle soup. —Eat in or take away? —Take away, thanks.",
+        "sources": [
+          {
+            "url": "https://hsklord.com/translate/to-go-or-here",
+            "note": "Gives 这儿吃还是打包 as the casual version and notes 打包 has stretched from leftovers to takeaway",
+            "lang": "en"
+          },
+          {
+            "url": "https://en.wikipedia.org/wiki/Beijing_dialect",
+            "note": "Describes unstressed zh and sh weakening towards an r sound in fast Beijing speech",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "有忌口吗",
+        "pinyin": "yǒu jìkǒu ma",
+        "gloss": "Anything you don’t eat?",
+        "group": "opening",
+        "note": "Asked just after you order, or by a friend choosing dishes for the table. Learners wait for 不吃 or 过敏 and miss it. Dictionaries link 忌口 to avoiding food when ill, but here it covers allergies, religion and plain dislikes. Say 没有 if anything goes, or name the thing: 不吃香菜.",
+        "blend": "忌口 comes out as one quick block, jìkǒu. It is easy to mishear as 借口 (jièkǒu, an excuse).",
+        "example": "—先点这些吧。 —好的，有忌口吗？ —不要香菜，别的都行。",
+        "example_pinyin": "—Xiān diǎn zhèxiē ba. —Hǎo de, yǒu jìkǒu ma? —Bú yào xiāngcài, biéde dōu xíng.",
+        "example_translation": "—That’s all for now. —OK. Anything you don’t eat? —No coriander, everything else is fine.",
+        "sources": [
+          {
+            "url": "https://english.shanghai.gov.cn/en-LearnChinese/20240408/233e22b629f64bf1bfe06d155a3109c7.html",
+            "note": "Shanghai government phrase page: translates 你有忌口吗 as “Is there anything you don’t eat?” and says restaurant staff may ask it",
+            "lang": "en"
+          },
+          {
+            "url": "https://hsklord.com/topics/at-a-restaurant",
+            "note": "Restaurant word list: gives 忌口 as food restrictions or a dietary taboo, with the example 你有什么忌口吗？",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "尾号多少",
+        "pinyin": "wěihào duōshao",
+        "gloss": "Last four digits of your phone number?",
+        "group": "opening",
+        "note": "The driver’s first words when you get into a ride you booked on an app. You may hear it at parcel and food pick-up counters too. 尾号 is literally “tail number”, and 手机 and 后四位 are often left out. Just say the four digits one at a time. In a string of digits, 1 is often said as yāo.",
+        "blend": "Often mumbled as you sit down. If you catch only hào and duōshao, it still means your number, not a price.",
+        "example": "—您好，尾号多少？ —幺三五八。 —好，系好安全带。",
+        "example_pinyin": "—Nín hǎo, wěihào duōshao? —Yāo sān wǔ bā. —Hǎo, jìhǎo ānquándài.",
+        "example_translation": "—Hello, last four digits? —One three five eight. —Right, seat belt on, please.",
+        "sources": [
+          {
+            "url": "https://m.gmw.cn/2026-09/29/content_1304569530.htm",
+            "note": "News story in which a passenger gets in and gives the 尾号, and the driver enters it to start the trip; it is the last four digits of the phone number",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "借过 / 让一下",
+        "pinyin": "jièguò / ràng yíxià",
+        "gloss": "Coming through; mind out, please",
+        "group": "opening",
+        "note": "What you hear from behind on trains, in lifts and in narrow aisles. The speaker is usually already moving, so step aside, no reply needed. 借过 is literally “borrow passage” and is a touch more formal. 让一下 is plainer and can sound like an order, so people soften it with 麻烦 or 不好意思. Textbook 请问 is for asking questions, not for getting past.",
+        "blend": "借过 is easy to mishear as 结果 (jiéguǒ, result). Both syllables of 借过 fall. 一下 is light and quick, so 让 carries the weight.",
+        "example": "—不好意思，借过一下。 —哦，你过你过。",
+        "example_pinyin": "—Bù hǎoyìsi, jièguò yíxià. —Ò, nǐ guò nǐ guò.",
+        "example_translation": "—Sorry, can I just get past? —Oh, go ahead, go ahead.",
+        "sources": [
+          {
+            "url": "https://migaku.com/blog/chinese/excuse-me-in-chinese",
+            "note": "Explains both as requests for space made while moving, with 借过 slightly more formal",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "慢走",
+        "pinyin": "mànzǒu",
+        "gloss": "Take care; bye now",
+        "group": "closing",
+        "note": "Called out by shop and restaurant staff as you leave, or by a host at the door. The words say “walk slowly”, but nobody is commenting on your pace. Only the person staying behind says it, so do not say it back to the shopkeeper. A nod, 谢谢 or 拜拜 is plenty.",
+        "example": "—谢谢老板，走了啊。 —好嘞，慢走，下次再来！",
+        "example_pinyin": "—Xièxie lǎobǎn, zǒu le a. —Hǎo lei, mànzǒu, xiàcì zài lái!",
+        "example_translation": "—Thanks, boss, I’m off. —Right you are, take care, come again!",
+        "sources": [
+          {
+            "url": "https://studycli.org/learn-chinese/goodbye-in-chinese/",
+            "note": "Explains 慢走 as “take care on your way”, said by hosts and shopkeepers and never by the person leaving",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "又不是…… / 又没……",
+        "pinyin": "yòu bú shì … / yòu méi …",
+        "gloss": "It's not as if…; I never…, so why the fuss?",
+        "group": "frame",
+        "note": "又 has nothing to do with “again” here. It pushes back at something the other person seems to assume: it's not as if that's true, so why worry, blame me or ask? It usually sounds a little annoyed or defensive, so be careful with it around strangers and bosses. The same trick works with other negatives, as in 我又不知道.",
+        "blend": "又 is quick and light, and the weight lands on what follows. If “again” makes no sense and 不 or 没 comes next, you are hearing this one.",
+        "example": "—你怎么不早说？ —你又没问我。",
+        "example_pinyin": "—Nǐ zěnme bù zǎo shuō? —Nǐ yòu méi wèn wǒ.",
+        "example_translation": "—Why didn't you say so earlier? —Well, you never asked me.",
+        "sources": [
+          {
+            "url": "https://flexiclasses.com/chinese-grammar-bank/how-to-use-%E5%8F%88",
+            "note": "Flexi Classes grammar bank: 又 before 不 or 没 stresses the negation, colloquial, often annoyed or accusing",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "就不……",
+        "pinyin": "jiù bù …",
+        "gloss": "I simply won't; no, and that's that (with 就 said hard)",
+        "group": "frame",
+        "note": "Listen for the weight on 就. Said hard, 我就不去 is a flat refusal: I'm not going, full stop. Said lightly, usually with 了 at the end, 那我就不去了 just means “in that case I won't go”. The heavy version is stubborn and can sound childish or teasing, so it is common between couples, friends and small children.",
+        "blend": "The refusal has a loud, full “jiù”. In the mild version 就 shrinks to a quick “jiu” and is easy to miss.",
+        "example": "—快把药吃了。 —我就不吃！",
+        "example_pinyin": "—Kuài bǎ yào chī le. —Wǒ jiù bù chī!",
+        "example_translation": "—Come on, take your medicine. —I won't, so there!",
+        "sources": [
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/adverbs/jiu-senses",
+            "note": "Elon grammar guide: stressed 就 hammers home resolve, as in 我就不去",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "还真……",
+        "pinyin": "hái zhēn …",
+        "gloss": "Actually, it really is; huh, so it is",
+        "group": "frame",
+        "note": "还 does not mean “still” here. The speaker half doubted something, or never expected it, and it has turned out to be true. 还真是 on its own is a handy reply once you have checked for yourself: “huh, you're right”. 我还真不知道 is a softer, more surprised “I don't know” than plain 我不知道.",
+        "example": "—你看，那是不是小王？ —哎，还真是！",
+        "example_pinyin": "—Nǐ kàn, nà shì bu shì Xiǎo Wáng? —Āi, hái zhēn shì!",
+        "example_translation": "—Look, isn't that Xiao Wang? —Oh, so it is!",
+        "sources": [
+          {
+            "url": "https://laoshi.io/grammar/en/257/",
+            "note": "Laoshi grammar page: 还真 marks something as true but unexpected, with 还真是 examples",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "该不会……吧",
+        "pinyin": "gāi bú huì … ba",
+        "gloss": "Don't tell me…; it couldn't be that…, could it?",
+        "group": "frame",
+        "note": "Word by word it looks like “should not”, but it is a guess, usually about something unwelcome or a bit embarrassing. The speaker suspects it is true and wants you to say yes or no. It can be real worry or just teasing. 不会吧 on its own reacts to news you have already heard, while 该不会 puts forward the speaker's own theory.",
+        "blend": "The guess sits between 该不会 and 吧. Catch 该不会 early and treat everything after it as a suspicion, not a fact.",
+        "example": "—他怎么还没到？ —该不会又睡过头了吧？",
+        "example_pinyin": "—Tā zěnme hái méi dào? —Gāi bú huì yòu shuì guòtóu le ba?",
+        "example_translation": "—Why isn't he here yet? —Don't tell me he's overslept again.",
+        "sources": [
+          {
+            "url": "https://www.italki.com/ar/post/question-173666",
+            "note": "Native speakers on italki explain 该不会 as a guess, not “shouldn't”, sometimes teasing, with an oversleeping example",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "……着……着就……",
+        "pinyin": "… zhe … zhe jiù …",
+        "gloss": "Was busy doing it, and before you knew it…",
+        "group": "frame",
+        "note": "Say the same verb twice, each time with 着: 说着说着, 走着走着, 看着看着. It sets a scene that is rolling along, then 就 brings in something nobody planned. A favourite in storytelling, so when you hear it, get ready for the twist. It is different from 走走, which only means having a bit of a walk.",
+        "blend": "Both 着 are weak, just a light “juh”. Listen for the beat: strong-weak-strong-weak, then 就.",
+        "example": "—电影好看吗？ —不知道，我看着看着就睡着了。",
+        "example_pinyin": "—Diànyǐng hǎokàn ma? —Bù zhīdào, wǒ kànzhe kànzhe jiù shuìzháo le.",
+        "example_translation": "—Was the film any good? —No idea, I was watching it and just dropped off.",
+        "sources": [
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/aspect/zhe-v-zhe-v",
+            "note": "Elon grammar guide: the repeated verb with 着 sets up something unexpected, nearly always with 就",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "有的是……",
+        "pinyin": "yǒudeshì …",
+        "gloss": "There's loads of it; we've got plenty",
+        "group": "frame",
+        "note": "It looks like 有的 (some) plus 是, but it is one fixed chunk meaning “no shortage at all”. Often used to calm someone down: 有的是时间, there's plenty of time. Said about someone else's money, it can sound envious. The thing itself can also come first, as in 时间有的是.",
+        "blend": "Hear it as one block, “yǒu-de-shì”, with a tiny 的. Don't stop at 有的 and wait for “some are…”.",
+        "example": "—哎呀，来不及了！ —别急，有的是时间。",
+        "example_pinyin": "—Āiyā, láibují le! —Bié jí, yǒudeshì shíjiān.",
+        "example_translation": "—Oh no, we won't make it! —Relax, we've got loads of time.",
+        "sources": [
+          {
+            "url": "https://mandarintemple.com/chinese-grammar/hsk-3/youdeshi-plenty",
+            "note": "Mandarin Temple: a fixed phrase read as one unit, informal and reassuring, envious about other people's money",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "非得……",
+        "pinyin": "fēiděi …",
+        "gloss": "Absolutely has to; insists on, no matter what",
+        "group": "frame",
+        "note": "非 looks negative, but the meaning is a strong “must”. Textbooks teach 非得……不可, while in speech the 不可 is often left off, so don't wait for it. About other people it is usually a grumble: why do you have to do it that way? 必须 is the plainer, more formal word.",
+        "blend": "得 is “děi” here, not “dé” or a light “de”. So the ear gets “fēi-děi”, two rhyming beats.",
+        "example": "—咱们现在就走吧。 —非得今天去吗？外面下雨呢。",
+        "example_pinyin": "—Zánmen xiànzài jiù zǒu ba. —Fēiděi jīntiān qù ma? Wàimiàn xià yǔ ne.",
+        "example_translation": "—Let's go now. —Does it have to be today? It's raining out there.",
+        "sources": [
+          {
+            "url": "https://laoshi.io/grammar/en/379/",
+            "note": "Laoshi grammar page: 不可 is often dropped after 非得 in speech, with 你非得把音乐放那么响吗",
+            "lang": "en"
+          },
+          {
+            "url": "https://www.italki.com/ja/post/question-246008",
+            "note": "italki answers: 必须 is more formal, 非得 mostly spoken",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "是不是……",
+        "pinyin": "shì bu shì …",
+        "gloss": "Is it that…?; I bet…, am I right?",
+        "group": "frame",
+        "note": "Placed early in a sentence, this is often not an open question. The speaker usually has a guess already and wants you to confirm it. At the very front, as in 是不是你拿的, it can sound like an accusation; tone and context decide whether it is caring or suspicious. An ordinary 吗 question leaves the answer more open.",
+        "blend": "不 has no tone and is very short: ‘shì-b’-shì’. Many southern and Taiwan speakers say ‘sì bu sì’, which sounds like 四不四. Nobody is counting.",
+        "example": "—你是不是没睡好？ —嗯，昨天三点才睡。",
+        "example_pinyin": "—Nǐ shì bu shì méi shuì hǎo? —Èn, zuótiān sān diǎn cái shuì.",
+        "example_translation": "—You didn't sleep well, did you? —Yeah, I didn't get to sleep till three.",
+        "sources": [
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/questions/shi-bu-shi",
+            "note": "Elon grammar guide: 是不是 checks a guess you already hold, strongest at the front, with a toneless 不",
+            "lang": "en"
+          },
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/register/dialect-awareness",
+            "note": "Says southern speech can flatten sh to s, so 是 sounds like 四",
+            "lang": "en"
+          },
+          {
+            "url": "https://mandarinhq.com/?p=1856",
+            "note": "Says southern speakers may pronounce zh, ch and sh as z, c and s",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "没事儿",
+        "pinyin": "méi shìr",
+        "gloss": "‘méi shèr’: it’s fine; no worries; no thanks, I’m all right",
+        "group": "fast",
+        "note": "One phrase, several jobs. It answers a sorry or a thank you, comforts someone upset, and turns down an offer of help. It can also dodge a question, so “it's nothing” may mean “I don't want to talk about it”. Often doubled as 没事儿没事儿, which sounds warmer. The 儿 is a northern habit, and 没事 does the same work.",
+        "blend": "Two beats, not three. 事儿 (shìr) → ‘shèr’, one falling, curled sound, so don’t wait for a separate ‘er’.",
+        "example": "—我帮你拿吧？ —没事儿没事儿，不沉。",
+        "example_pinyin": "—Wǒ bāng nǐ ná ba? —Méi shìr méi shìr, bù chén.",
+        "example_translation": "—Shall I carry that for you? —No, no, I'm fine, it's not heavy.",
+        "sources": [
+          {
+            "url": "https://revistas.unileon.es/index.php/sinologia/article/download/7109/5574/31981",
+            "note": "Study of 没事儿 in TV drama dialogue: replies to thanks and apologies, consoling, refusing, and avoiding saying more",
+            "lang": "en"
+          },
+          {
+            "url": "https://chinese-forums.com/forums/topic/25217-mei-shir-mei-shir",
+            "note": "Thread on saying it once or twice, and on the northern 儿 ending",
+            "lang": "en"
+          },
+          {
+            "url": "https://elon.io/grammar/chinese-mandarin/pronunciation/erhua",
+            "note": "Says shì in 没事儿 becomes shèr",
+            "lang": "en"
+          },
+          {
+            "url": "https://www.echineselearning.com/?p=2001664",
+            "note": "Explains its use for having nothing to do, and in reply to apologies and thanks",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "等会儿",
+        "pinyin": "děng huìr",
+        "gloss": "Hang on; give me a sec; in a bit",
+        "group": "hedging",
+        "note": "Friends use it where a textbook has 请等一下. On its own it usually means “hang on”. In front of a verb it means “in a bit”, so 等会儿吃 is “I'll eat later”. It is a loose promise and can cover a longer wait than 等等. Service staff tend to say 稍等, which is more polite.",
+        "blend": "会儿 is one curled syllable. Many people say it in the third tone, 'huǐr', though dictionaries give the fourth, and 等 then rises: 'déng huǐr'.",
+        "example": "—走不走啊？ —等会儿，我找一下手机。",
+        "example_pinyin": "—Zǒu bu zǒu a? —Děng huìr, wǒ zhǎo yíxià shǒujī.",
+        "example_translation": "—Are we going or what? —Hang on, I'm just finding my phone.",
+        "sources": [
+          {
+            "url": "https://chinese-forums.com/forums/topic/26243-blah-blah-one-minute",
+            "note": "A speaker names 等等 and 等会儿 as their normal choices, with 稍等 politer and 等一会儿 a longer wait",
+            "lang": "en"
+          },
+          {
+            "url": "https://www.italki.com/en/post/question-160391",
+            "note": "Native speakers on 等一会儿: fourth tone in the dictionary, third tone more colloquial",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "你管我",
+        "pinyin": "nǐ guǎn wǒ",
+        "gloss": "Mind your own business; what's it to you?",
+        "group": "reacting",
+        "kind": "pushback",
+        "note": "It looks like “you look after me”, but it means the opposite: you have no say in this. Close friends and siblings throw it at each other half jokingly. With a cross voice it is properly rude, so don't try it on elders or colleagues. The longer 你管我这些干嘛 makes the same point.",
+        "blend": "Three third tones in a row, so the first two tend to rise: 'ní guán wǒ'.",
+        "example": "—都两点了，你还不睡？ —你管我，明天又不上班。",
+        "example_pinyin": "—Dōu liǎng diǎn le, nǐ hái bú shuì? —Nǐ guǎn wǒ, míngtiān yòu bú shàngbān.",
+        "example_translation": "—It's two in the morning, aren't you going to bed? —What's it to you? I'm not working tomorrow.",
+        "sources": [
+          {
+            "url": "https://www.italki.com/en/post/question-386044",
+            "note": "Native speakers explain 你管我这些干嘛 as “it's my business, you have no say”, with an impatient tone",
+            "lang": "zh"
+          }
+        ]
+      },
+      {
+        "hanzi": "管他呢",
+        "pinyin": "guǎn tā ne",
+        "gloss": "Who cares; never mind that; sod it",
+        "group": "reacting",
+        "kind": "pushback",
+        "note": "Waves a worry away. 他 need not be a person: it can be the rain, the cost or what people might think. It often comes just before doing the thing anyway. Stronger than 无所谓, which calmly says you don't mind either way. Don't mix it up with 你管我, which pushes back at the person you are talking to.",
+        "blend": "The weight falls on 管, and 他呢 trails off lightly after it.",
+        "example": "—这么晚还吃烧烤，会胖的。 —管他呢，先吃了再说。",
+        "example_pinyin": "—Zhème wǎn hái chī shāokǎo, huì pàng de. —Guǎn tā ne, xiān chī le zài shuō.",
+        "example_translation": "—Barbecue this late? You'll put on weight. —Who cares. Eat first, worry later.",
+        "sources": [
+          {
+            "url": "https://chinesemoment.com/?p=4571",
+            "note": "Compares ways to say “I don't care”: 管他呢 is truly indifferent, 无所谓 carries no emotion",
+            "lang": "en"
+          }
+        ]
+      },
+      {
+        "hanzi": "你吃什么",
+        "pinyin": "nǐ chī shénme",
+        "gloss": "‘nǐ cī sénme’: what are you having? (zh, ch, sh said as z, c, s)",
+        "note": "The most useful accent to get used to, because it covers so many people from the south and Taiwan. The h drops out of zh, ch and sh, so 吃 sounds like “tsuh” and 十 (ten) can sound like 四 (four). If a word makes no sense, try putting the h back. Some speakers do it all the time and others only when they talk fast.",
+        "blend": "吃 (chī) → ‘cī’, 什 (shén) → ‘sén’. The tones stay the same, so trust the tune.",
+        "example": "—你吃什么？ —我吃炒面，你呢？",
+        "example_pinyin": "—Nǐ chī shénme? —Wǒ chī chǎomiàn, nǐ ne?",
+        "example_translation": "—What are you having? —Fried noodles. You?",
+        "sources": [
+          {
+            "url": "https://duchinese.net/blog/2025/07/16/chinese-in-the-real-world-accents/",
+            "note": "Guide to accented Mandarin: gives 你吃什么 heard as “nǐ cī sénme” as typical of southern accents",
+            "lang": "en"
+          }
+        ],
+        "group": "accent"
+      },
+      {
+        "hanzi": "能不能",
+        "pinyin": "néng bu néng",
+        "gloss": "‘léng bu léng’: can you? (n and l swapped)",
+        "note": "Many speakers from the south and south-west, including Sichuan and Chongqing, do not keep n and l apart. 你 can sound like “lǐ” and 能 like “léng”. It can go the other way too: one learner in Taiwan heard 冷 (cold) as “něng” and was lost until their friend mimed shivering. If you hear an l word that does not fit, try n, and the other way round.",
+        "blend": "能不能 → ‘léng bu léng’. 送你 (for you, free) and 送礼 (give a gift) can sound the same.",
+        "example": "—你能不能帮我拿一下？ —能啊，给我吧。",
+        "example_pinyin": "—Nǐ néng bu néng bāng wǒ ná yíxià? —Néng a, gěi wǒ ba.",
+        "example_translation": "—Could you hold this for me? —Sure, give it here.",
+        "sources": [
+          {
+            "url": "https://duchinese.net/blog/2025/07/16/chinese-in-the-real-world-accents/",
+            "note": "Guide to accented Mandarin: 你 heard as “lǐ” and 能 as “léng” in southern accents",
+            "lang": "en"
+          },
+          {
+            "url": "https://www.hackingchinese.com/learning-to-understand-regionally-accented-mandarin/",
+            "note": "Hacking Chinese: 冷 heard as “něng”, and 送你 mixed up with 送礼",
+            "lang": "en"
+          },
+          {
+            "url": "https://www.frontiersin.org/articles/10.3389/fcomm.2021.639390",
+            "note": "Study of the n and l merger in south-western Mandarin speakers and how it carries into their standard Mandarin",
+            "lang": "en"
+          }
+        ],
+        "group": "accent"
+      },
+      {
+        "hanzi": "父母",
+        "pinyin": "fùmǔ",
+        "gloss": "‘hùmǔ’: parents (f and h swapped)",
+        "note": "Some southern speakers swap f and h. People from Fujian are famous for it, and the running joke is that they come from “Hújiàn”. One learner listened to a radio guest talk about their “hùmǔ” for a good while before realising it was 父母. The clue is usually the topic, so keep listening instead of stopping on the odd word.",
+        "blend": "父母 (fùmǔ) → ‘hùmǔ’. 福建 (Fújiàn) → ‘Hújiàn’.",
+        "example": "—你过年回家吗？ —回啊，父母年纪大了，得多陪陪。",
+        "example_pinyin": "—Nǐ guònián huí jiā ma? —Huí a, fùmǔ niánjì dà le, děi duō péipei.",
+        "example_translation": "—Are you going home for New Year? —Yes, my parents are getting on, so I should spend more time with them.",
+        "sources": [
+          {
+            "url": "https://www.hackingchinese.com/learning-to-understand-regionally-accented-mandarin/",
+            "note": "Hacking Chinese: a radio speaker’s 父母 heard as “hùmǔ”",
+            "lang": "en"
+          },
+          {
+            "url": "https://duchinese.net/blog/2025/07/16/chinese-in-the-real-world-accents/",
+            "note": "Guide to accented Mandarin: 福建 heard as “hú jiàn”, and says people from Fujian are known for it",
+            "lang": "en"
+          }
+        ],
+        "group": "accent"
+      },
+      {
+        "hanzi": "要加热吗",
+        "pinyin": "yào jiā rè ma",
+        "gloss": "‘yào jiā lè ma’: shall I heat it up? (r said as l)",
+        "note": "What a convenience store clerk asks when you buy a ready meal or a drink. In Taiwan and parts of the south, r can come out as l, so 热 (hot) sounds like 乐 (happy). One learner thought they were being offered extra happiness. If you hear an l word that makes no sense, r is worth trying as well as n.",
+        "blend": "热 (rè) → ‘lè’. The tone still falls.",
+        "example": "—要加热吗？ —要，谢谢。",
+        "example_pinyin": "—Yào jiā rè ma? —Yào, xièxie.",
+        "example_translation": "—Shall I heat it up? —Yes, please.",
+        "sources": [
+          {
+            "url": "https://www.hackingchinese.com/learning-to-understand-regionally-accented-mandarin/",
+            "note": "Hacking Chinese: a shop clerk in Taiwan asks 要加热吗, heard as “yào jiā lè ma”",
+            "lang": "en"
+          }
+        ],
+        "group": "accent"
+      },
+      {
+        "hanzi": "人 / 肉",
+        "pinyin": "rén / ròu",
+        "gloss": "‘yín’ / ‘yòu’: person / meat, in a north-eastern accent",
+        "note": "In traditional north-eastern (Dongbei) speech, r often turns into y. So 人 sounds like 银 (silver) and 肉 sounds like 又 (again). It is a big part of the accent you hear in Dongbei comedy. Younger people do it less, but it survives in favourite words such as the dish 锅包肉, heard as “guōbāoyòu”.",
+        "blend": "人 (rén) → ‘yín’. 肉 (ròu) → ‘yòu’.",
+        "example": "—这家锅包肉咋样？ —老好吃了，天天那么多人！",
+        "example_pinyin": "—Zhè jiā guōbāoròu zǎyàng? —Lǎo hǎochī le, tiāntiān nàme duō rén!",
+        "example_translation": "—What’s the sweet and sour pork like here? —So good. It’s packed every day!",
+        "sources": [
+          {
+            "url": "https://zh.moegirl.org.cn/%E4%B8%9C%E5%8C%97%E8%AF%9D",
+            "note": "萌娘百科“东北话”：声母 r 大多读成 y、l 等，举例“人儿（yínr）”“锅包肉（yòu）”，并说现在已不如过去普遍",
+            "lang": "zh"
+          }
+        ],
+        "group": "accent"
+      },
+      {
+        "hanzi": "朋友",
+        "pinyin": "péngyou",
+        "gloss": "‘pényou’: friend (the ng ending said as n)",
+        "note": "In Taiwan, many people say eng as en, so 朋 loses its ng. The endings in and ing get mixed up too, and that can go either way. A study of 80 students there found the eng to en change is now widespread, among men and women, north and south. You rarely need to hear the difference: the rest of the word tells you what it is.",
+        "blend": "朋友 (péngyou) → ‘pényou’. The back-of-the-throat ng becomes a plain n.",
+        "example": "—这是谁啊？ —我朋友，刚从台北过来。",
+        "example_pinyin": "—Zhè shì shéi a? —Wǒ péngyou, gāng cóng Táiběi guòlái.",
+        "example_translation": "—Who’s this? —My friend, just in from Taipei.",
+        "sources": [
+          {
+            "url": "https://labphon.org/sites/default/files/labphon19/Papers/LabPhon19_paper_142.pdf",
+            "note": "Lee-Kim and others, study of 80 students in Taiwan: the eng to en merger is widespread across sex and region, and in and ing merge in either direction",
+            "lang": "en"
+          }
+        ],
+        "group": "accent"
       }
     ]
   }
