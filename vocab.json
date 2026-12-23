@@ -12517,5 +12517,96 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "dong-ni-yisi",
+    "hanzi": "懂你意思",
+    "pinyin": "dǒng nǐ yìsi",
+    "literal": "understand + your + meaning",
+    "short": "\"I see what you're hinting at\" (knowing wink)",
+    "meaning": "A bullet-screen comment sent when you think you've caught the hidden message in what someone said, or when another viewer's creative reading clicks with you. It says nothing about the content itself; it just signals 'we both know what this is really about'. It is also used to stir: viewers seize on an innocent phrase, flood the screen with 懂你意思, and leave the streamer stuck with a meaning they never intended.",
+    "meaning_zh": "弹幕常用语，表示听出了对方话里的言外之意，或者对别人的解读心领神会。也常被用来起哄：观众抓住主播一句普通的话断章取义，集体刷“懂你意思”，让主播有口难辩。",
+    "example": "主播刚说了一句“今年好热啊”，弹幕就开始刷“懂你意思”。",
+    "example_pinyin": "Zhǔbō gāng shuō le yí jù “jīnnián hǎo rè a”, dànmù jiù kāishǐ shuā “dǒng nǐ yìsi”.",
+    "example_translation": "The streamer had only said \"it's so hot this year\" when the chat started spamming \"I see what you mean\".",
+    "context": "Bilibili named it Danmaku of the Year on 23 December 2026: over six million sent by 2.53 million users, nearly 60% of them born after 2000. Its exact origin is hard to pin down, though League of Legends streamers were saying it early on. A Gamersky columnist noted in July that it had two faces: a cosy shared code, and a way for chat to twist a streamer's words. A showcase moment came when BLG won the 2026 LoL Worlds by beating four Korean teams (一穿四). Fans flooded a video about the barbecue documentary 《人生一串4》, whose title sounds similar, with 懂你意思.",
+    "category": "slang",
+    "date_added": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://finance.sina.com.cn/tech/roll/2026-12-23/doc-inkfasht6858138.shtml",
+        "note": "新浪科技：B站公布2026年度弹幕“懂你意思”，含释义与数据",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.gamersky.com/news/202607/2177470.shtml",
+        "note": "游民星空专栏（2026-07-25）：《“懂你意思”，到底在懂什么？》，用法与来源",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.163.com/dy/article/LER7VPET055040N3.html",
+        "note": "网易订阅：“懂你意思”当选B站年度弹幕，BLG“一穿四”与《人生一串4》的例子",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "mean-ren",
+    "hanzi": "mean人",
+    "pinyin": "mean rén",
+    "literal": "mean (English) + person",
+    "short": "a snide colleague who belittles others to look sharp",
+    "meaning": "Someone, usually at work, who is cutting and condescending and passes it off as being clear-headed or professional. The English adjective is used as is: 很mean, 太mean了, 职场mean人. It is a criticism, and the typical target sneers at juniors while flattering bosses. Some young workers half-admire it, though, as armour against being a pushover.",
+    "meaning_zh": "指说话刻薄、居高临下的人，多用于职场。这类人靠贬低别人来显得自己清醒、专业，往往对上讨好、对下刻薄。“mean”直接借自英语，可以说“很mean”“太mean了”。多含贬义，但也有人把它当成不被欺负的自保方式。",
+    "example": "新来的组长太mean了，我问个问题都要被她嘲讽半天。",
+    "example_pinyin": "Xīn lái de zǔzhǎng tài mean le, wǒ wèn ge wèntí dōu yào bèi tā cháofěng bàntiān.",
+    "example_translation": "The new team lead is so mean. I can't even ask a question without her mocking me for ages.",
+    "context": "The label was already going round in autumn 2026: job seekers complained you couldn't pass a group interview without being mean enough, and in November the line 老的登，小的mean ('the old ones are 登, the young ones are mean'; compare the deck word 老登) spread as a summary of big-company life. It blew up on 4 December, when a VOGUE China editor known as 辣堡 posted a student's email asking about internships, captioned 扶贫中 ('doing poverty relief'). The magazine's editorial director apologised overnight and she left. The row moved beyond fashion to a wider question: when did being nasty start to pass for being good at your job?",
+    "category": "social",
+    "date_added": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://www.huxiu.com/article/4911923.html",
+        "note": "虎嗅（2026-12-08，爅爅有闻）：《当下职场，为什么“mean”成了一种时尚单品？》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_34646692",
+        "note": "澎湃号·湃客（2026-12-08）：《时尚编辑“挂人”翻车，全网年轻人都受不了职场mean人了》",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "fu-meiyi",
+    "hanzi": "服美役",
+    "pinyin": "fú měiyì",
+    "literal": "serve + beauty + compulsory service",
+    "short": "to slave away at looking pretty, as if conscripted",
+    "meaning": "A critical feminist term for the time, money and effort spent on meeting beauty standards (make-up, outfits, cosmetic procedures), seen as unpaid service to a patriarchal society. Opting out is 脱美役. It is loaded: aimed at another woman, it can sound like an accusation that she has been brainwashed. It is now also used of men who take up skincare and cosmetic treatments.",
+    "meaning_zh": "化用“服役”一词，把化妆、穿搭、医美等为了变美的付出比作苦役，批评社会对女性外表的规训。反义说法是“脱美役”。这个词争议较大，用来指责别的女性时容易引发争吵；如今也用来形容热衷护肤、医美的男性。",
+    "example": "我今天不想服美役，素颜出门。",
+    "example_pinyin": "Wǒ jīntiān bù xiǎng fú měiyì, sùyán chūmén.",
+    "example_translation": "I'm not doing beauty duty today. I'm going out bare-faced.",
+    "context": "A play on 服役, to serve in the army or do a term of service. Discussion has grown since around 2021, drawing partly on South Korea's 6B4T movement, whose supporters 'take off the corset' by rejecting beauty norms; on Xiaohongshu, women posted bare faces and cropped hair. By 2023 critics were saying a term meant to free women had become a stick for beating other women who enjoy dressing up. In June 2026 a piece on Huxiu asked why more and more straight men were now 服美役, arguing that short video had turned male good looks from an expense into an investment.",
+    "category": "social",
+    "date_added": "2026-12-23",
+    "sources": [
+      {
+        "url": "https://m.jiemian.com/article/9919216.html",
+        "note": "界面文化（2023-08）：《拒服美役，远离婚恋：排斥男性是好的策略吗？》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://i.ifeng.com/c/8SoUwm0Bq4P",
+        "note": "凤凰网·简单心理（2023-09-04）：《拒绝「服美役」，是自由还是一种新枷锁？》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.huxiu.com/article/4870326.html",
+        "note": "虎嗅（2026-06-25）：《为什么越来越多直男开始“服美役”？》",
+        "lang": "zh"
+      }
+    ]
   }
 ]

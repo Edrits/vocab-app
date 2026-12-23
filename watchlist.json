@@ -1,13 +1,5 @@
 [
   {
-    "hanzi": "AI脑雾",
-    "reason": "unverified",
-    "first_seen": "2026-11-25",
-    "last_seen": "2026-12-12",
-    "sightings": 2,
-    "note": "'AI brain fog': foggy thinking and poor focus from leaning on AI (36氪 2026-05-11, reposted from 经济观察报, alongside 前额叶损伤 and 空心人). Cf. English 'AI brain fry' (HBR/BCG 2026). Check whether netizens use it as a joking self-label rather than only as a media term. | 2026-12-12: 2026-12-12: Re-sighted in search: 投资界 (2026-09) and others discuss 'AI脑雾' with programmers' self-descriptions of foggy thinking after leaning on AI; still mostly media framing, no clear netizen self-label explainer."
-  },
-  {
     "hanzi": "暖到发紫",
     "reason": "too-new",
     "first_seen": "2026-11-27",
@@ -224,14 +216,6 @@
     "note": "Baidu hot search 2026-12-13 '果然长得好看的都上交国家了' (airshow visitors photographing PLA soldiers). Long-running joke that good-looking people (honour guards, men in uniform) have been 'handed over to the state'; only Toutiao/Douyin usage pages found 2026-12-13, no explainer or origin. Find one before adding."
   },
   {
-    "hanzi": "扶贫中",
-    "reason": "too-new",
-    "first_seen": "2026-12-13",
-    "last_seen": "2026-12-13",
-    "sightings": 1,
-    "note": "Vogue China editor captioned a student's internship-request email '扶贫中' (doing poverty relief), suspended/left 2026-12-05 (Sixth Tone, The Standard, 光明网 m.gmw.cn/2026-12/06/content_1304592397.htm). Single incident; add only if 扶贫中 becomes a reusable sneer/self-mocking caption."
-  },
-  {
     "hanzi": "从我开始三代不准",
     "reason": "unverified",
     "first_seen": "2026-12-13",
@@ -384,11 +368,11 @@
     "note": "Derivative of deck word 不烧心: anything that leaves you feeling cheated (预制菜冒充现炒, filter-heavy 民宿); 新周刊 2026 keywords and 光明网 2026-10-22. Probably covered by 不烧心; add only if it gains independent life."
   },
   {
-    "hanzi": "服美役",
-    "reason": "backfill",
-    "first_seen": "2026-12-22",
-    "last_seen": "2026-12-22",
+    "hanzi": "锐角人",
+    "reason": "unverified",
+    "first_seen": "2026-12-23",
+    "last_seen": "2026-12-23",
     "sightings": 1,
-    "note": "'Serving beauty duty': feminist term for the unpaid labour of looking pretty (pun on 服兵役/劳役); opposite 脱美役. Discussed since c. 2021 with links to Korea's 6B4T (界面 m.jiemian.com/article/9919216.html, 2023-08); now also applied to straight men (虎嗅 huxiu.com/article/4870326.html, 2026-06-25). Both opened 2026-12-22; held only because 忮忌 went in the same day."
+    "note": "'Acute-angle person': someone who refuses to people-please and states boundaries bluntly without being hostile; credited to Douban's 软柿子组 in Digitaling's 2026 round-up (digitaling.com/articles/1650655.html). 2026-12-23 search found no second source. Useful counterpart to deck word mean人 if one turns up."
   }
 ]
