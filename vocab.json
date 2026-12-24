@@ -12608,5 +12608,133 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "daikuan-chao",
+    "hanzi": "贷款嘲",
+    "pinyin": "dàikuǎn cháo",
+    "literal": "loan (贷款) + mock (嘲): mocking on credit",
+    "short": "to mock something before it has even happened",
+    "meaning": "Sneering at something before there is anything to sneer at: the film isn't out, the result isn't in, but the verdict already is. The joke is that you've 'taken out a loan' on a failure that hasn't happened yet. 贷款 works as a prefix for other premature reactions too: 贷款夸 is praise in advance, and 贷款领奖 is celebrating an award nobody has won. It is often a criticism of other people, but you can also admit to doing it yourself.",
+    "meaning_zh": "指事情还没发生、结果还没出来，就提前开始嘲讽，好像先“贷款”把嘲笑预支了。“贷款”也可以搭配别的动词，比如“贷款夸”（提前夸）、“贷款领奖”（奖还没拿到就先庆祝）。多用来批评别人没有依据就下结论，也可以用来自嘲。",
+    "example": "电影还没上映呢，你们就别贷款嘲了。",
+    "example_pinyin": "Diànyǐng hái méi shàngyìng ne, nǐmen jiù bié dàikuǎn cháo le.",
+    "example_translation": "The film isn't even out yet, so stop mocking it in advance.",
+    "context": "Fan-circle (饭圈) slang. Online explainers trace it to the actress Dilraba Dilmurat (迪丽热巴) winning a Golden Eagle best actress award: when fans defended the win by saying she would collect many bigger prizes later, netizens teased them for 贷款领奖, 'collecting awards on a loan'. From there 贷款 came loose as a prefix, giving 贷款嘲 and 贷款夸. It suits comment sections well, because so many arguments there are about things that haven't happened: a casting rumour, a trailer, a match still to be played. Telling someone they are mocking on credit says their evidence hasn't arrived yet.",
+    "category": "slang",
+    "date_added": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://www.maigoo.com/goomai/284172.html",
+        "note": "MAIGOO知识：贷款嘲的含义与“贷款领奖”来源",
+        "lang": "zh"
+      },
+      {
+        "url": "https://henan.china.com/m/news/yaowen/2023/0427/2530431302.html",
+        "note": "中华网河南（万能百科）2023-04-27：贷款嘲、贷款夸、贷款领奖释义",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "saibo-huofo",
+    "hanzi": "赛博活佛",
+    "pinyin": "sàibó huófó",
+    "literal": "cyber (赛博) + living Buddha (活佛)",
+    "short": "a saintly provider of free online services",
+    "meaning": "A half-joking, genuinely grateful title for a company or person who gives away something useful online for nothing. Among Chinese developers it usually means Cloudflare, whose free plan covers most small websites. Variants include 赛博菩萨 (cyber bodhisattva), 赛博佛祖 (cyber Buddha) and plain 大善人 (great benefactor).",
+    "meaning_zh": "网友对在网上慷慨提供免费服务的公司或个人的戏称，半开玩笑，也带着真心的感谢。在开发者圈子里多指 Cloudflare，因为它的入门级服务对大多数中小网站免费。类似的说法还有“赛博菩萨”“赛博佛祖”“大善人”。",
+    "example": "这个软件免费又没广告，作者真是赛博活佛。",
+    "example_pinyin": "Zhège ruǎnjiàn miǎnfèi yòu méi guǎnggào, zuòzhě zhēn shì sàibó huófó.",
+    "example_translation": "This software is free and has no ads. Its author is a true cyber saint.",
+    "context": "The name grew up around Cloudflare's generous free tier. In March 2025 the developer site OSChina billed a public spat between Cloudflare and Vercel, another firm with a generous free plan, as 'Cyber Buddha' versus 'Cyber Bodhisattva'. It reported that Cloudflare's boss Matthew Prince jokingly used the 赛博活佛 title for himself. The pattern extends to people: in August 2026 a Baidu Tieba moderator who had spent over ten years removing strangers' computer viruses for free was dubbed 赛博华佗, after the legendary physician Hua Tuo. It pairs neatly with the deck word 白嫖, as the saint is whoever lets you do it.",
+    "category": "slang",
+    "date_added": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://www.163.com/dy/article/JREHD8GU0511CUMI.html",
+        "note": "开源中国（网易号）2025-03-24：“赛博佛祖”与“赛博菩萨”中门对狙",
+        "lang": "zh"
+      },
+      {
+        "url": "https://ecomools.com/cloudflare-cdn/",
+        "note": "Ecomools：Cloudflare 因免费服务被业内戏称“大善人”“赛博活佛”",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.txbb888.com/yxxw/202608/141587.html",
+        "note": "百湖网 2026-08-14：贴吧吧主免费清毒，被称“赛博华佗”",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.huxiu.com/article/4872733.html",
+        "note": "虎嗅 2026-07-05：赛博菩萨 Cloudflare 与 AI 爬虫",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "xiancheng-poluomen",
+    "hanzi": "县城婆罗门",
+    "pinyin": "xiànchéng Póluómén",
+    "literal": "county town (县城) + Brahmin (婆罗门)",
+    "short": "small-town elite with money and connections",
+    "meaning": "The entrenched upper crust of a small county town: families who hold the local resources and connections, and pass them on through marriage and inheritance. The label is loaded, since it borrows the top rank of the caste system to say that status there is something you are born into. Online it has also softened into a joke for anyone living comfortably back home, with a paid-off flat, a car and a steady job.",
+    "meaning_zh": "原指在小县城里掌握资源和人脉的群体，他们的财富和关系可以通过联姻、世袭等方式延续。借用种姓制度中最高的“婆罗门”，带有讽刺阶层固化的意味。后来用法变宽，也用来调侃在老家有房有车、工作稳定、日子舒服的人。",
+    "example": "他在老家有房有车，工作又稳定，活脱脱一个县城婆罗门。",
+    "example_pinyin": "Tā zài lǎojiā yǒu fáng yǒu chē, gōngzuò yòu wěndìng, huótuōtuō yí gè xiànchéng Póluómén.",
+    "example_translation": "He's got a flat, a car and a steady job back home. He's a textbook small-town Brahmin.",
+    "context": "By April 2024 the tech site MyDrivers was carrying a piece headlined 'Big-city wage earners dream of becoming county-town Brahmins'. It noted that the word started out serious, about inherited local power, and was then stretched until a hotpot spread at home could qualify. That stretch is the interesting part: the term carries both resentment of closed local networks and envy from people renting in big cities. It was still going in December 2025, when a commentary on county life pictured the 县城婆罗门 with designer bags in a large villa. Its natural opposite is the deck word 牛马, the overworked city employee.",
+    "category": "social",
+    "date_added": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://news.mydrivers.com/1/975/975705.htm",
+        "note": "快科技（转自差评）2024-04-22：大城市的打工仔 做梦都想成为县城婆罗门",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.ifeng.com/c/8pVmciWjhyP",
+        "note": "凤凰网大风号 2025-12-30：县城人类学，堪称当代清明上河图",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "chixie-ru-song",
+    "hanzi": "持械入宋",
+    "pinyin": "chí xiè rù Sòng",
+    "literal": "carrying (持) weapons (械) + entering (入) the Song (宋)",
+    "short": "AI drama: modern soldiers land in Song China",
+    "meaning": "The title of the AI-generated short drama that became a nationwide hit in autumn 2026. A modern five-person special forces squad is thrown back to the last years of the Northern Song, shortly before the Jingkang Incident, when the dynasty's north fell. Their ammunition runs out, so they have to survive by Song rules. The title is now riffed on: put the squad in the Tang and you get 持械入唐.",
+    "meaning_zh": "2026年秋天走红的AI短剧。五名现代特战队员穿越到北宋末年，离靖康之变只有几年；弹药会用完，他们不能靠武器碾压一切，只能按宋代的规则求生。剧名也被拿来改编，比如把“宋”换成“唐”，就成了“持械入唐”。",
+    "example": "我爸最近天天追《持械入宋》，一集接一集停不下来。",
+    "example_pinyin": "Wǒ bà zuìjìn tiāntiān zhuī 《Chí xiè rù Sòng》, yì jí jiē yì jí tíng bu xià lái.",
+    "example_translation": "My dad's been watching 'Armed into the Song' every day lately. He can't stop, one episode after another.",
+    "context": "Of the moment, late 2026. The show found a niche following in September, broke out in October and peaked in November, with a claimed 12 billion plays across platforms. It mattered because of who made it: press reports describe a team of amateurs, including ride-hailing drivers, delivery drivers and stay-at-home mums, using AI to stage battles that would once have needed a huge budget. Reviewers credit its period detail and the old national wound of Jingkang, though one historian found the overall logic weak. On 23 December the struggling film studio Huayi Brothers signed its chief planner to make an AI Detective Dee film, working title 狄仁杰之持械入唐.",
+    "category": "news",
+    "date_added": "2026-12-24",
+    "sources": [
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_34774983",
+        "note": "澎湃新闻：从《持械入宋》看AI短剧的生产与传播",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261211A0DMPK00",
+        "note": "正观新闻（腾讯新闻）2026-12-11：《持械入宋》爆火的四个维度",
+        "lang": "zh"
+      },
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-11-20/doc-inizihpr5892546.shtml",
+        "note": "江西日报（新浪财经）2026-11：AI短剧《持械入宋》为何爆火",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_34775633",
+        "note": "澎湃新闻：华谊兄弟，“持械入唐”",
+        "lang": "zh"
+      }
+    ]
   }
 ]
