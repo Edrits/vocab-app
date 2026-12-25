@@ -1,21 +1,5 @@
 [
   {
-    "hanzi": "暖到发紫",
-    "reason": "too-new",
-    "first_seen": "2026-11-27",
-    "last_seen": "2026-11-30",
-    "sightings": 2,
-    "note": "Baidu hot search 2026-11-27 '大回暖来了 暖到发紫' (big warm spell from 30 Nov). Hyperbolic 'X到发紫' intensifier (cf. 红到发紫); check whether X到发紫 is a productive netizen formula with a real explainer. | 2026-11-30: Re-sighted 2026-11-30 as Baidu '暖到离谱 12月全国多地首次热上30℃' (X到离谱 rather than 发紫). Still weather-headline phrasing; no explainer for the formula."
-  },
-  {
-    "hanzi": "融脸",
-    "reason": "unverified",
-    "first_seen": "2026-11-27",
-    "last_seen": "2026-11-29",
-    "sightings": 3,
-    "note": "Baidu hot search 2026-11-27 '《丑狐》融脸': a model says her likeness was merged into an AI short-drama 'cyber villain'. Seems a variant of deck word 偷脸 (added 2026-11-27); add only if 融脸 gets its own established sense. | 2026-11-28: 2026-11-28: Re-sighted on Baidu hot search ('我的脸被AI融走了 谁之责' — model says AI short drama 融脸'd her; experts say liability is hard to pin down). Still reads as a variant of deck word 偷脸. | 2026-11-29: 2026-11-29: Third Baidu hot-search sighting ('模特遭AI短剧融脸：脸上的痣都一样'). Still reads as a variant of deck word 偷脸."
-  },
-  {
     "hanzi": "数字实习生",
     "reason": "unverified",
     "first_seen": "2026-11-28",
@@ -355,9 +339,9 @@
     "hanzi": "大睡理论",
     "reason": "too-new",
     "first_seen": "2026-12-21",
-    "last_seen": "2026-12-21",
-    "sightings": 1,
-    "note": "Baidu hot search 2026-12-21 '“大睡理论”火到国外': 冯骥's advice to answer AI anxiety by spending AI-saved time sleeping/resting/socialising (字母榜 via 36氪/虎嗅 m.huxiu.com/article/4913748.html, 2026-12-15). One commentary source; add if it becomes a general label."
+    "last_seen": "2026-12-25",
+    "sightings": 2,
+    "note": "Baidu hot search 2026-12-21 '“大睡理论”火到国外': 冯骥's advice to answer AI anxiety by spending AI-saved time sleeping/resting/socialising (字母榜 via 36氪/虎嗅 m.huxiu.com/article/4913748.html, 2026-12-15). One commentary source; add if it becomes a general label. | 2026-12-25: 2026-12-25: re-sighted in 虎嗅's 2026 round-up (huxiu.com/article/4916225.html) as part of a joking 'health trilogy' with 大水 and 薄肌: grand 'theories' for drinking water and sleeping."
   },
   {
     "hanzi": "烧心套餐",
@@ -376,19 +360,27 @@
     "note": "'Acute-angle person': someone who refuses to people-please and states boundaries bluntly without being hostile; credited to Douban's 软柿子组 in Digitaling's 2026 round-up (digitaling.com/articles/1650655.html). 2026-12-23 search found no second source. Useful counterpart to deck word mean人 if one turns up."
   },
   {
-    "hanzi": "雌竞",
-    "reason": "backfill",
-    "first_seen": "2026-12-24",
-    "last_seen": "2026-12-24",
-    "sightings": 1,
-    "note": "'Female rivalry': loaded label for women competing with each other, borrowed from biology; critics say the label itself polices women (Huxiu 424564 in 2021 and 505441 in 2022). 2026-12-24 the Huxiu page returned 502, so no source was opened. Open one before adding."
-  },
-  {
     "hanzi": "纯恨CP",
     "reason": "niche",
     "first_seen": "2026-12-24",
     "last_seen": "2026-12-24",
     "sightings": 1,
     "note": "Once-close pair who fell out and stopped speaking for years, from 厉娜 and 许飞 in 后会友期 (geng8.com/yearbook/2026/, opened 2026-12-24). Close to deck word 纯恨战士; add only if it is used widely for other pairs."
+  },
+  {
+    "hanzi": "投毒",
+    "reason": "backfill",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "sightings": 1,
+    "note": "AI sense (GEO投毒 / 给AI投毒): flooding the web with planted copy so chatbots recommend your product; exposed on CCTV's 15 March 2026 consumer show (36kr.com/p/3724411683895943, m.gmw.cn/2026-03/15/content_1304377375.htm). Held 2026-12-25 because the batch already had an AI word; open the sources before adding."
+  },
+  {
+    "hanzi": "沈腾鼓掌",
+    "reason": "unverified",
+    "first_seen": "2026-12-25",
+    "last_seen": "2026-12-25",
+    "sightings": 1,
+    "note": "Clapping along politely while not meaning it, from 沈腾 eating an orange while seeming to applaud at the 2026 CCTV gala (虎嗅 huxiu.com/article/4916225.html, opened 2026-12-25). No second source found; needs one."
   }
 ]

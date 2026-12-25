@@ -12736,5 +12736,116 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "wei-ren",
+    "hanzi": "伪人",
+    "pinyin": "wěirén",
+    "literal": "fake + person",
+    "short": "a not-quite-human lookalike; an AI fake person",
+    "meaning": "A thing that passes for a person at first glance but is subtly, creepily wrong. It began as a type of horror monster and is now a common complaint about AI-generated people, especially the glossy models in adverts (AI伪人广告). It is stronger than calling something fake: it says the image gives you the creeps.",
+    "meaning_zh": "乍一看像真人，细看却处处不对劲的“假人”。原指恐怖作品里冒充人类的怪物，现在多用来吐槽AI生成的人物形象，尤其是广告里皮肤油亮、笑容完美的假模特，强调让人发毛的恐怖谷感。",
+    "example": "地铁里全是AI伪人广告，看得我心里发毛。",
+    "example_pinyin": "Dìtiě lǐ quán shì AI wěirén guǎnggào, kàn de wǒ xīnlǐ fāmáo.",
+    "example_translation": "The underground is full of adverts with creepy AI fake people. They give me the chills.",
+    "context": "The word was known from analogue horror: a 2023 TapTap article describes the horror series The Mandela Catalogue (曼德拉记录), whose 伪人 replace people you know and look almost normal. In autumn 2026 it took off as a label for AI models in public adverts. In October, tech site ifanr complained about the ones in Guangzhou's metro, and in November the blog 差评 called them 'a new urban disease', quoting the comment 一眼AI伪人，恐怖谷效应犯了 ('AI fake person at a glance, my uncanny valley is acting up'). On Christmas Day 2026 the metro adverts were on Baidu's hot search. Compare AI脸, which complains that the faces all look alike; 伪人 says they aren't human.",
+    "category": "slang",
+    "date_added": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://tech.ifeng.com/c/8yJBO1lbv1h",
+        "note": "凤凰网转载差评，2026-11-24：《伪人AI广告，已经成了一种新的城市病》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://finance.sina.cn/stock/jdts/2026-10-26/detail-iniwpwiv2213965.d.html?vt=4",
+        "note": "新浪转载爱范儿，2026-10-26：《地铁里的 AI 伪人广告，正在集体霸凌人类》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://taptap.cn/moment/473628022985985197",
+        "note": "TapTap编辑，2023-11-14：介绍《曼德拉记录》中的“伪人”设定",
+        "lang": "zh"
+      },
+      {
+        "url": "https://top.baidu.com/board?tab=realtime",
+        "note": "百度热搜，2026-12-25：“地铁AI伪人广告 实在是看吐了”",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "ci-jing",
+    "hanzi": "雌竞",
+    "pinyin": "cíjìng",
+    "literal": "female (animal) + compete",
+    "short": "women competing against each other (loaded)",
+    "meaning": "Short for 雌性竞争, 'female competition': women trying to outdo or undermine one another, typically over looks or age. It is a loaded word. Some use it to call out rivalry that hurts women; others object that it gets stuck on ordinary things like wearing make-up. Often heard in 别雌竞了 ('stop competing with other women').",
+    "meaning_zh": "“雌性竞争”的缩写，指女性之间互相比较、攻击或排挤，常围绕外貌和年龄。这个词争议很大：有人用它批评女性之间的内斗，也有人反感它，认为连化妆都被说成雌竞，是在乱扣帽子。",
+    "example": "我化妆是因为自己喜欢，别什么都说成雌竞。",
+    "example_pinyin": "Wǒ huàzhuāng shì yīnwèi zìjǐ xǐhuan, bié shénme dōu shuōchéng cíjìng.",
+    "example_translation": "I wear make-up because I like it. Stop calling everything competing with other women.",
+    "context": "雌 is normally used for female animals, and the word borrows from biology, where the usual pattern is males competing and females choosing. It drew wide attention in a 2021 row over a Weibo post claiming that women wear make-up only for 雌竞; the post drew over 40,000 likes. Critics called the word a way of slapping a label on everything, while others felt it named misogyny between women. In 2022 the Economic Observer noted how much it was discussed in Douban groups with many women members. It is still in use: in March 2026 the entertainer 伊能静 (Annie Yi) wrote a long post opening with 真的，别再雌竞了 ('Really, stop this rivalry'), which itself started an argument. The male version is 雄竞.",
+    "category": "social",
+    "date_added": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://m.huxiu.com/article/424564.html",
+        "note": "虎嗅转载塔门，2021-04-27：雌竞的定义、生物学来源与微博化妆争议",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.huxiu.com/article/505441.html",
+        "note": "虎嗅转载经济观察报，2022-03-08：《“雌竞”是怎么被塑造的？》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.huxiu.com/article/4840010.html",
+        "note": "虎嗅转载眸娱，2026-03-07：伊能静发长文拒绝雌竞引争议",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "tuan-bo",
+    "hanzi": "团播",
+    "pinyin": "tuánbō",
+    "literal": "group + broadcast",
+    "short": "group livestream: dancers performing live for tips",
+    "meaning": "Short for 团体直播: a livestream in which a team of hosts, usually dancing like a pop group, performs for viewers' paid gifts. Used for the format, the industry and the job (做团播, 'to work in group streaming').",
+    "meaning_zh": "“团体直播”的简称，指三名及以上主播组团出镜、一起跳舞表演的直播形式，主要靠观众打赏赚钱。既指这种直播，也指这个行业。",
+    "example": "她以前是练习生，现在在做团播。",
+    "example_pinyin": "Tā yǐqián shì liànxíshēng, xiànzài zài zuò tuánbō.",
+    "example_translation": "She used to be an idol trainee; now she works in group livestreaming.",
+    "context": "Group streaming began around 2020 and grew after China's idol-training shows cooled in 2021, borrowing their centre spots, contests and trainee-style discipline. Fans' gifts decide who wins a round and who stands in the middle, and stage sets and camerawork now approach TV standards. Xinhua put the 2025 market at an expected 15 billion yuan. Rules followed: an industry standard in January 2026 defined it as three or more hosts and told them not to stoke tipping contests, and that summer the internet regulator ran a two-month campaign against suggestive streams, with over 1,840 accounts dealt with. The big tippers are 大哥 and 大姐, as in the deck word 榜一大哥.",
+    "category": "news",
+    "date_added": "2026-12-25",
+    "sources": [
+      {
+        "url": "https://news.qq.com/rain/a/20260128A05DC400",
+        "note": "腾讯新闻，2026-01-28：首个团播管理要求，定义为3名及以上主播",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.news.cn/legal/20260708/563303ac8d8f40fcab9f56cb54dabde6/c.html",
+        "note": "新华网，2026-07-08：团播乱象、专项行动与150亿元市场规模",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.huxiu.com/article/4889040.html?type=text",
+        "note": "虎嗅转载青年志，2026-09-07：团播的兴起、练习生模式与1840余个账号被处置",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.jiemian.com/article/13829412.html",
+        "note": "界面新闻转载阿尔法工场，2025-12-30：始于2020年的团播行业",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_32549048",
+        "note": "澎湃号·湃客，2026-02-09：团播主播的一天、C位竞争与“大哥大姐”",
+        "lang": "zh"
+      }
+    ]
   }
 ]
