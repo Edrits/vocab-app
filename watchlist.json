@@ -1,21 +1,5 @@
 [
   {
-    "hanzi": "数字实习生",
-    "reason": "unverified",
-    "first_seen": "2026-11-28",
-    "last_seen": "2026-11-28",
-    "sightings": 1,
-    "note": "'Digital intern': office workers' name for AI tools/agents (one ad agency gave its AI a staff number and desk). Seen 2026-11-28 only in a search summary of 2026 meme round-ups; no page opened. Check for real use and a source."
-  },
-  {
-    "hanzi": "比奇堡居民",
-    "reason": "niche",
-    "first_seen": "2026-11-28",
-    "last_seen": "2026-11-28",
-    "sightings": 1,
-    "note": "Blank-faced Bikini Bottom residents from SpongeBob used as a stand-in for exhausted office workers; seen as a Halloween costume theme in Digitaling 2026-11-03 (digitaling.com/articles/1615564.html). Add if used as a general label for the worker state."
-  },
-  {
     "hanzi": "俺不中嘞",
     "reason": "unverified",
     "first_seen": "2026-11-29",
@@ -368,19 +352,27 @@
     "note": "Once-close pair who fell out and stopped speaking for years, from 厉娜 and 许飞 in 后会友期 (geng8.com/yearbook/2026/, opened 2026-12-24). Close to deck word 纯恨战士; add only if it is used widely for other pairs."
   },
   {
-    "hanzi": "投毒",
-    "reason": "backfill",
-    "first_seen": "2026-12-25",
-    "last_seen": "2026-12-25",
-    "sightings": 1,
-    "note": "AI sense (GEO投毒 / 给AI投毒): flooding the web with planted copy so chatbots recommend your product; exposed on CCTV's 15 March 2026 consumer show (36kr.com/p/3724411683895943, m.gmw.cn/2026-03/15/content_1304377375.htm). Held 2026-12-25 because the batch already had an AI word; open the sources before adding."
-  },
-  {
     "hanzi": "沈腾鼓掌",
     "reason": "unverified",
     "first_seen": "2026-12-25",
     "last_seen": "2026-12-25",
     "sightings": 1,
     "note": "Clapping along politely while not meaning it, from 沈腾 eating an orange while seeming to applaud at the 2026 CCTV gala (虎嗅 huxiu.com/article/4916225.html, opened 2026-12-25). No second source found; needs one."
+  },
+  {
+    "hanzi": "数字小姐",
+    "reason": "unverified",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "sightings": 1,
+    "note": "Actor who recites numbers (1234567) instead of learning lines, to be dubbed later. Relevant again after 李乃文's 21 Dec 2026 talk on actors not learning lines, but 2026-12-26 searches found only a 2020 Douyin clip title (douyin.com/video/6888577349122559244). Needs a proper explainer and signs of current use."
+  },
+  {
+    "hanzi": "AI梦男",
+    "reason": "unverified",
+    "first_seen": "2026-12-26",
+    "last_seen": "2026-12-26",
+    "sightings": 1,
+    "note": "Mocking label for bosses infatuated with AI who make staff hop between tools; seen 2026-12-26 in a search summary of a Huxiu piece (page not opened). Check for use beyond that one author; deck already has many AI words."
   }
 ]

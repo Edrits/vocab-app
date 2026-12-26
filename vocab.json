@@ -12847,5 +12847,106 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "chi-juehu",
+    "hanzi": "吃绝户",
+    "pinyin": "chī juéhù",
+    "literal": "eat + household with no (male) heir",
+    "short": "to grab the wealth of a family with no son to defend it",
+    "meaning": "To take the property of someone seen as having no heir to defend it. Traditionally, relatives stripping a household that had no son. Online it also covers a man marrying an only daughter with an eye on her parents' assets, or family circling a single woman's flat and savings. An accusation, and a loaded one: 绝户 ('ended household') assumes that daughters don't count as heirs.",
+    "meaning_zh": "原指亲属趁一户人家没有儿子、无人撑腰，用各种名目侵占其财产。现在网上也指男方冲着独生女家的家产结婚，或亲戚惦记单身女性的房子和存款。带有强烈的指责意味，而“绝户”一词本身也含有重男轻女的偏见。",
+    "example": "她怕被亲戚吃绝户，早早就立了遗嘱。",
+    "example_pinyin": "Tā pà bèi qīnqi chī juéhù, zǎozǎo jiù lì le yízhǔ.",
+    "example_translation": "Afraid her relatives would strip her of everything, she made a will early on.",
+    "context": "An old village phrase that found new targets. In the traditional version, male relatives would carry off a sonless family's belongings, spend its money on a lavish funeral, and sometimes push the widow into remarrying. Online writers later turned it on marriage, warning parents of only daughters about husbands who treat the in-laws' money as already theirs. It was back on Baidu's hot list on 26 December 2026: a single woman in Shanghai, born after 1995, had overheard her brother and sister-in-law, while she lay seriously ill, saying her property would be theirs. She willed most of it to the friend who had looked after her, and set some cash aside for her parents.",
+    "category": "social",
+    "date_added": "2026-12-26",
+    "sources": [
+      {
+        "url": "https://news.qq.com/rain/a/20261226A05E8500",
+        "note": "新民晚报（腾讯新闻），2026-12-26：95后女生担心被哥嫂“吃绝户”，立遗嘱赠好友",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261225A0IDMF00",
+        "note": "潮新闻转新闻晨报，2026-12-25：同一事件报道",
+        "lang": "zh"
+      },
+      {
+        "url": "https://k.sina.cn/article_5391229802_14157a36a00100hh49.html",
+        "note": "新浪个人作者文章，2019-09-18：“吃绝户”的传统含义与做法",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.sohu.com/a/439783906_120463113",
+        "note": "搜狐·奶球教育经，2020-12-22：婚恋语境中的“吃绝户”",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "tou-du-ai",
+    "hanzi": "投毒",
+    "pinyin": "tóudú",
+    "literal": "throw in + poison",
+    "short": "to feed AI planted content so it repeats your ad",
+    "meaning": "Literally 'to poison (food or water)'. In AI talk, to flood the web with planted articles, fake reviews and invented rankings so that chatbots pick them up and present an advert, or a smear of a rival, as a neutral answer. Often 给AI投毒 or GEO投毒, where GEO is 'generative engine optimisation', the chatbot version of SEO.",
+    "meaning_zh": "本义是投放毒物。在AI语境里，指在网上大量发布软文、假测评和假排名，让大模型抓取引用，把广告或抹黑对手的内容当成“标准答案”告诉用户。常说“给AI投毒”或“GEO投毒”。",
+    "example": "AI推荐的也别全信，说不定早被商家投毒了。",
+    "example_pinyin": "AI tuījiàn de yě bié quán xìn, shuōbudìng zǎo bèi shāngjiā tóudú le.",
+    "example_translation": "Don't fully trust what AI recommends either; sellers may well have poisoned it already.",
+    "context": "The word went mainstream through CCTV's consumer-rights show on 15 March 2026. For the test, an insider invented a smart bracelet, the Apollo-9, with nonsense features such as 'quantum entanglement sensing', and had off-the-shelf GEO software write and post articles about it. About two hours later a chatbot was describing the bracelet as if it were real, and after 11 more posts over three days two models were recommending it. One seller used the word himself, saying that too many people across the web were 'poisoning'. An expert told Xinhua that the model's 'brain' isn't rewritten; the material it looks things up in is contaminated.",
+    "category": "slang",
+    "date_added": "2026-12-26",
+    "sources": [
+      {
+        "url": "https://m.thepaper.cn/newsDetail_forward_32773464",
+        "note": "澎湃新闻转央视财经，2026-03-15：315晚会曝光给AI“投毒”产业链",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.36kr.com/p/3724411683895943",
+        "note": "36氪转智东西，2026-03-16：虚构手环Apollo-9的测试经过",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.news.cn/fortune/20260320/8009fe1271fe49d896855f0c1557396e/c.html",
+        "note": "新华网，2026-03-20：GEO“投毒”的手法、危害与专家解释",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "wu-chun-nian",
+    "hanzi": "无春年",
+    "pinyin": "wúchūnnián",
+    "literal": "without + spring + year",
+    "short": "a lunar year said to be unlucky for weddings",
+    "meaning": "A lunar year in which the solar term 立春 (Start of Spring, around 4 February) never falls. Folk belief calls it a bad year to marry, so some couples rush to register before it begins. Also called 盲年 ('blind year') or 寡年, and more bluntly 寡妇年 ('widow year').",
+    "meaning_zh": "指从头到尾没有“立春”这一天的农历年，又叫“盲年”“寡年”，民间也说成“寡妇年”。有人认为这样的年份不宜结婚，于是赶在年前领证；专家说这只是历法现象，与吉凶无关。",
+    "example": "明年是无春年，我妈催我们年前就领证。",
+    "example_pinyin": "Míngnián shì wúchūnnián, wǒ mā cuī wǒmen niánqián jiù lǐngzhèng.",
+    "example_translation": "Next year is a 'no-spring year', so my mum is pushing us to register our marriage before New Year.",
+    "context": "Trending in late December 2026 because the coming Year of the Goat is one. It starts on 6 February 2027, two days after 立春, and ends before the next. By 25 December, marriage slots for 1 January were fully booked in Guangzhou, Shenzhen, Foshan and Zhuhai. Experts point out how ordinary it is: a normal lunar year of 354 or 355 days is shorter than the solar one, and this century has 37 such years, matched by 37 with two 立春. The Year of the Dragon, 2024, was another. One explanation for the scary nickname is that 寡 here only meant 'lacking' (a 立春), and was later misread as the 寡 of 寡妇, widow.",
+    "category": "news",
+    "date_added": "2026-12-26",
+    "sources": [
+      {
+        "url": "https://news.qq.com/rain/a/20261225A0G50Z00",
+        "note": "腾讯新闻，2026-12-25：广东多地元旦婚登约满，专家解释“无春年”",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.sohu.com/a/1119717088_120492236",
+        "note": "搜狐，2026年12月：2027年“无春年”辟谣与历法解释",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.sohu.com/a/1087352069_121119109/?pvid=000115_3w_a",
+        "note": "搜狐·百合妈妈懂育儿，2026-10-13：“寡年”被误读为“寡妇年”的说法与立春时间",
+        "lang": "zh"
+      }
+    ]
   }
 ]
