@@ -12948,5 +12948,138 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "shan-shen-bu",
+    "hanzi": "闪身步",
+    "pinyin": "shǎn shēn bù",
+    "literal": "dodge + body + step",
+    "short": "the viral sideways dodge step; a comic quick getaway",
+    "meaning": "A sharp twist-and-slide move from Anhui folk dance that became one of autumn 2026's biggest dance memes. People film themselves copying it, and jokingly use the name for any sudden exit: dodging the boss's gaze, or shooting out of the office at home time.",
+    "meaning_zh": "原是安徽花鼓灯里的一个基本步法：拧腰错肩，身体突然向旁边闪出去。2026年9月教学视频走红后，网友纷纷模仿，也用它调侃躲领导、下班开溜等“一闪就不见人”的场景。",
+    "example": "领导刚说要加班，他一个闪身步就溜出了办公室。",
+    "example_pinyin": "Lǐngdǎo gāng shuō yào jiābān, tā yí gè shǎn shēn bù jiù liū chūle bàngōngshì.",
+    "example_translation": "The boss had only just mentioned overtime when he pulled a dodge step and slipped out of the office.",
+    "context": "The step belongs to huagudeng (花鼓灯), a folk dance from Anhui's Huai River region. Beijing Dance Academy professor Zhao Tiechun taught it in a 2018 training video that sat unnoticed until it resurfaced on Douyin in September 2026. Singers such as 单依纯 and 汪苏泷 copied it, and the catchphrase became 谁来了都得闪两步 (whoever turns up has to do a couple of dodges). Hospitals then reported knee injuries among imitators. An official inheritor of the dance welcomed the craze, noting that this is just one of its hundreds of moves.",
+    "category": "meme",
+    "date_added": "2026-12-27",
+    "sources": [
+      {
+        "url": "https://www.sohu.com/a/1082433896_121124574",
+        "note": "搜狐号“周叔说生活”2026-09-29：闪身步的来源、教学视频与走红经过",
+        "lang": "zh"
+      },
+      {
+        "url": "http://api.app.anhuinews.com/appcontent/9613945.html",
+        "note": "中安在线“光明顶评论”：闪身步热梗源自安徽花鼓灯，含传承人回应",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.wenxuecity.com/news/2026/09/29/126789634.html",
+        "note": "NOWnews（文学城转载）2026-09-29：抖音闪身步走红与膝伤就医",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.163.com/dy/article/L7LRVF3H05564NPM.html",
+        "note": "网易号“垛垛糖”2026-09-25：网友用闪身步调侃躲老板、下班开溜",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "tian-long-ren",
+    "hanzi": "天龙人",
+    "pinyin": "tiān lóng rén",
+    "literal": "heaven + dragon + person",
+    "short": "the untouchable, born-privileged elite (loaded)",
+    "meaning": "A loaded, resentful label for people who seem to live above the rules thanks to family power or money, especially the children of officials and the rich. It accuses someone of being handed what others must fight for, and is often thrown around before anything is proved.",
+    "meaning_zh": "带有强烈讽刺和不满的标签，指靠家庭背景或财富享有特权、仿佛不受规则约束的人，常用来说官二代、富二代。网上有时还没有证据，就先给人扣上这顶帽子。",
+    "example": "我们挤破头抢一个名额，天龙人打个招呼就进去了。",
+    "example_pinyin": "Wǒmen jǐ pò tóu qiǎng yí gè míng'é, tiān lóng rén dǎ gè zhāohu jiù jìnqù le.",
+    "example_translation": "The rest of us fight tooth and nail for one place, while the untouchables just have a word with someone and walk in.",
+    "context": "From the manga One Piece, where the Celestial Dragons descend from the founders of the World Government and stand above the law. Taiwanese netizens borrowed the name to mock Taipei's elite. It went mainstream on the mainland around May 2025, amid rows over privileged young people: that month a teenage actress's emerald earrings, said to be worth 2.3 million yuan, had headlines asking if she was 又一个特权天龙人 (her father said they were fake). With 天 and 龙 both evoking imperial power, it makes sense even if you've never read the manga.",
+    "category": "social",
+    "date_added": "2026-12-27",
+    "sources": [
+      {
+        "url": "https://substack.com/@realtimemandarin/note/c-193877971",
+        "note": "RealTime Mandarin (Andrew Methven), 2026-01-01: origin and spread of the term",
+        "lang": "en"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20250516A09AIX00",
+        "note": "腾讯新闻·萝严肃 2025-05-16：耳环事件报道，标题用“特权天龙人”",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "fu-cong-xing-ce-shi",
+    "hanzi": "服从性测试",
+    "pinyin": "fú cóng xìng cè shì",
+    "literal": "obedience + nature + test",
+    "short": "a small demand made to see if you'll obey",
+    "meaning": "Calling something a 服从性测试 means the request isn't really about the task: it's a probe to see how much you'll put up with. The demands start small (buy my breakfast, down this drink) and grow if you comply. Used of bosses, partners and pushy hosts.",
+    "meaning_zh": "指对方提出某个要求，重点不在事情本身，而是试探你听不听话、底线在哪里。通常从小事开始，你答应了就一步步加码。常用来形容领导、恋人或酒桌上的操控行为。",
+    "example": "他天天让我带早餐，这哪是帮忙，分明是服从性测试。",
+    "example_pinyin": "Tā tiāntiān ràng wǒ dài zǎocān, zhè nǎ shì bāngmáng, fēnmíng shì fú cóng xìng cè shì.",
+    "example_translation": "He has me bring him breakfast every single day. That's not a favour, it's an obedience test.",
+    "context": "In dating talk it's known as a PUA (pick-up artist) tactic: get someone to do small things on command, then see how far they'll go. Popular-science writers also link the idea to Stanley Milgram's 1963 obedience experiments. It suits office life just as well. In September 2024 a teacher at a Shanghai education firm was sacked after asking to be paid up front for the breakfasts a supervisor kept requesting; the firm later fired the supervisor instead. Critics say the same of drinking culture: the toast is a test, not a treat.",
+    "category": "slang",
+    "date_added": "2026-12-27",
+    "sources": [
+      {
+        "url": "https://news.mydrivers.com/1/1014/1014626.htm",
+        "note": "快科技转载科普中国 2024-11-18：服从性测试的含义、米尔格拉姆实验与上海带早餐事件",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.xinli001.com/qa/100845648",
+        "note": "壹心理问答：恋爱中的“服从性测试”与PUA",
+        "lang": "zh"
+      },
+      {
+        "url": "https://blog.104.com.tw/obedience-test/",
+        "note": "104职场力 2026-04-08：职场服从性测试的定义与常见手法",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_13993384",
+        "note": "澎湃·湃客 2021-08-11：称酒桌文化是一种服从性测试",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "ti-tong-pao-lu",
+    "hanzi": "提桶跑路",
+    "pinyin": "tí tǒng pǎo lù",
+    "literal": "carry + bucket + run + road",
+    "short": "to grab your things and quit a bad job fast",
+    "meaning": "To walk out of a job, usually soon after starting, because the pay or conditions aren't worth it. It began with factory workers but now covers any abrupt exit, even by star engineers. The tone is wry and self-mocking rather than angry.",
+    "meaning_zh": "原指年轻工人进厂后觉得工资低、环境差，没干多久就提着装行李的塑料桶走人。现在也泛指突然辞职、赶紧离开，带自嘲和调侃的语气。",
+    "example": "这厂天天加班，我干了三天就提桶跑路了。",
+    "example_pinyin": "Zhè chǎng tiāntiān jiābān, wǒ gànle sān tiān jiù tí tǒng pǎo lù le.",
+    "example_translation": "This factory had us on overtime every day, so I lasted three days, then grabbed my bucket and left.",
+    "context": "The bucket is real. For young migrants entering electronics factories, a plastic bucket is standard kit: for washing clothes, soaking feet and carrying everything when you leave. In mid-2020, Kuaishou and Douyin filled with clips of workers walking off with bucket and sleeping mat to a deadpan voiceover: 宝龙电子厂，挑战失败，提桶跑路 (Baolong electronics factory, challenge failed, grab the bucket and go). By late July 2020 the Douyin topic had passed 500 million views. It has since moved up the ladder: a March 2026 headline used it for Alibaba's departing AI talent.",
+    "category": "slang",
+    "date_added": "2026-12-27",
+    "sources": [
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_8539861",
+        "note": "澎湃号 2020-07-31《五环外年轻人的桶装生活》：提桶跑路的背景与抖音热度",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.163.com/dy/article/FEOO1QMP0511RIND.html",
+        "note": "网易号“WIFI新连接”2020-06-10：宝龙厂与快手上的提桶跑路视频",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.sohu.com/a/993541982_211762?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+        "note": "搜狐·大力财经 2026-03-07：标题用“提桶跑路”形容阿里人才离职",
+        "lang": "zh"
+      }
+    ]
   }
 ]

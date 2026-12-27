@@ -1,21 +1,5 @@
 [
   {
-    "hanzi": "俺不中嘞",
-    "reason": "unverified",
-    "first_seen": "2026-11-29",
-    "last_seen": "2026-11-29",
-    "sightings": 1,
-    "note": "Mock-Henanese 'I can't / no way', made up by self-styled beginners learning Henan dialect tones (World Journal via 新周刊, 2025); on 克劳锐's 2025 top-ten 梗 list (woshipm.com/it/6307727.html). No explainer for the phrase itself or sign of current use found 2026-11-29."
-  },
-  {
-    "hanzi": "职场CK裤衩",
-    "reason": "unverified",
-    "first_seen": "2026-11-29",
-    "last_seen": "2026-11-29",
-    "sightings": 1,
-    "note": "'AI is job seekers' CK underpants' — you must wear it and let the waistband show, i.e. flaunt AI skills on the CV (36氪/酷玩实验室 2026-06-15, 36kr.com/p/3854150322050056). Only one author's phrase so far; check for independent use."
-  },
-  {
     "hanzi": "小字成语",
     "reason": "unverified",
     "first_seen": "2026-11-30",
@@ -374,5 +358,13 @@
     "last_seen": "2026-12-26",
     "sightings": 1,
     "note": "Mocking label for bosses infatuated with AI who make staff hop between tools; seen 2026-12-26 in a search summary of a Huxiu piece (page not opened). Check for use beyond that one author; deck already has many AI words."
+  },
+  {
+    "hanzi": "窝囊费",
+    "reason": "backfill",
+    "first_seen": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "sightings": 1,
+    "note": "Wages as 'compensation for putting up with it', punning on 窝囊废 (wimp); said to date from Weibo in 2022. A 2024 NetEase piece (163.com/dy/article/JFHMOT7C0514SKKT.html) glosses it. Held on 2026-12-27 because the batch already had two work words; also mention 窝囊消费 (lifeweek.com.cn artId=252214, 2025-08-14: penny-pinching on many cheap things and still losing out), relevant to Baidu hot search 2026-12-27 '我不敢花1000却敢花100个9块9'."
   }
 ]
