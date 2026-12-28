@@ -13081,5 +13081,155 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "che-dang",
+    "hanzi": "撤档",
+    "pinyin": "chèdàng",
+    "literal": "撤 withdraw + 档 (release) slot",
+    "short": "to pull a film from its scheduled release date",
+    "meaning": "To withdraw a film from its announced release slot before it opens, often with no new date. The reason may be commercial (weak bookings, tough competition), but the word also makes people suspect trouble with the censors or a cast member. Its opposite is 定档, to fix a release date; 改档 is merely moving to another one.",
+    "meaning_zh": "影片在上映前取消原定档期，往往也不公布新的日期。原因可能是市场因素，如预售不佳、竞争太激烈，也可能是审查或艺人出了问题，所以观众一看到这个词就会猜测背后的缘由。反义词是“定档”；只是换个日期则叫“改档”。",
+    "example": "票都买好了，结果电影突然撤档，连个理由都没给。",
+    "example_pinyin": "Piào dōu mǎi hǎo le, jiéguǒ diànyǐng tūrán chèdàng, lián ge lǐyóu dōu méi gěi.",
+    "example_translation": "I'd already bought my ticket, then the film was suddenly pulled without so much as a reason.",
+    "context": "Film-trade jargon that audiences have learnt to read between the lines. In summer 2019 《八佰》 (The Eight Hundred) and 《少年的你》 (Better Days) both dropped their dates, and the press talked wryly of 技术原因 ('technical reasons'), the stock euphemism when nobody will say what went wrong. The word was back in December 2026 around Dune: Part Three. Its mainland previews and premiere were cancelled after the costume designer said a robe was inspired by one she had seen the Dalai Lama wear. The organisers cited only 'changes to event arrangements', leaving people to guess whether a full 撤档 of the 31 December release would follow.",
+    "category": "slang",
+    "date_added": "2026-12-28",
+    "sources": [
+      {
+        "url": "https://www.jiemian.com/article/3259197.html",
+        "note": "界面新闻：影片集中撤档改名，谈“技术原因”，2019-06-28",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20200216A09U6900",
+        "note": "腾讯新闻/开腔电影：关于电影撤档那些学问，2020-02-16",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261219A0CW7O00",
+        "note": "腾讯新闻：《沙丘3》点映和首映取消，2026-12-19",
+        "lang": "zh"
+      },
+      {
+        "url": "https://ici.radio-canada.ca/rci/zh-hans/%E6%96%B0%E9%97%BB/2308576/%E6%B2%99%E4%B8%983-%E8%BE%BE%E8%B5%96%E5%96%87%E5%98%9B-%E8%A8%80%E8%AE%BA-%E4%B8%AD%E5%9B%BD-%E9%A6%96%E6%98%A0-%E5%8F%96%E6%B6%88",
+        "note": "加拿大国际广播电台中文：《沙丘3》中国首映礼取消，2026-12-19",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "die-jia",
+    "hanzi": "叠甲",
+    "pinyin": "diéjiǎ",
+    "literal": "叠 stack up + 甲 armour",
+    "short": "to pile on disclaimers before giving an opinion",
+    "meaning": "To 'stack armour': to pad an opinion with disclaimers so nobody can attack you for it. Typical armour is 'just my personal view', 'not trying to start a fight', or a bracketed 'tastes differ' after a harmless remark. People say it of themselves as a joke (先叠个甲, 'let me armour up first') and of others who hedge too much.",
+    "meaning_zh": "发表观点时先加上一堆免责声明，免得被人抬杠或辱骂，就像游戏里给自己叠护甲。常见的“甲”有“仅代表个人观点”“非引战”，或者在句尾用括号补一句“每个人口味不同”。可以用来自嘲，如“先叠个甲”，也可以吐槽别人说话过于小心。",
+    "example": "先叠个甲，我没有说这部剧不好，只是我个人看不下去。",
+    "example_pinyin": "Xiān dié ge jiǎ, wǒ méiyǒu shuō zhè bù jù bù hǎo, zhǐshì wǒ gèrén kàn bu xiàqù.",
+    "example_translation": "Let me armour up first: I'm not saying the show is bad, I just personally couldn't get through it.",
+    "context": "Borrowed from gaming, where you stack armour to soak up damage; one meme dictionary traces it to the Warrior class in Hearthstone. It moved to comment sections because the experience is the same: you know the hit is coming, so you raise your defences first. A 2025 Weibo post explaining the word gave a perfect specimen: 'I don't like egg tarts (everyone's tastes are different).' The joke has a weary edge, since it admits that even a remark about pastry can bring out a 杠精 (deck word: someone who argues for the sake of it).",
+    "category": "slang",
+    "date_added": "2026-12-28",
+    "sources": [
+      {
+        "url": "https://www.sina.cn/news/detail/5234005806940505.html",
+        "note": "新浪/微博博主鳄鱼十三：解释“叠甲”及蛋挞例句，2025-11-17",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.yehuowiki.com/meme/13/",
+        "note": "野火词典：“叠甲”词条，含义与《炉石传说》来源",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "zhiye-bidianren",
+    "hanzi": "职业闭店人",
+    "pinyin": "zhíyè bìdiànrén",
+    "literal": "职业 professional + 闭 close + 店 shop + 人 person",
+    "short": "a fixer paid to shut shops and dodge customer refunds",
+    "meaning": "A 'professional shop-closer': someone hired to make a failing gym, salon or training centre disappear along with its customers' prepaid money. They swap in a legal representative with no assets, shift the funds, often run one last top-up promotion, then lock the doors. A strongly negative term from consumer-rights news.",
+    "meaning_zh": "专门帮经营不善的健身房、美容店、培训机构等关门脱身的人。他们先把法定代表人换成没有偿还能力的人，再转移资产，常常还搞最后一轮充值促销，然后突然关店失联，让办了卡的消费者退不了钱。带有强烈的贬义。",
+    "example": "健身房刚换老板就拼命劝我续卡，我怀疑是遇上职业闭店人了。",
+    "example_pinyin": "Jiànshēnfáng gāng huàn lǎobǎn jiù pīnmìng quàn wǒ xù kǎ, wǒ huáiyí shì yùshàng zhíyè bìdiànrén le.",
+    "example_translation": "The gym had barely changed owners when they started pushing me hard to renew. I suspect I've run into a professional shop-closer.",
+    "context": "China's gyms and salons run on prepaid cards, so a shop's last asset is its customers' money. The China Consumers' Association put 职业闭店人 first among its consumer-rights hot spots for 2024. Reports put the fee at 10–30% of the prepayments a shop holds, and the new 'owner' on paper is often a 职业背债人 (deck word: a paid debt-carrier). In January 2026 a Shanghai court gave one operator five years for contract fraud, after they had taken over four struggling fitness businesses within a year and collected over 750,000 yuan in fees.",
+    "category": "social",
+    "date_added": "2026-12-28",
+    "sources": [
+      {
+        "url": "https://legal.gmw.cn/2026-05/25/content_38787414.htm",
+        "note": "光明网：职业闭店行为与上海虹口判例，2026-05-25",
+        "lang": "zh"
+      },
+      {
+        "url": "https://finance.sina.cn/2026-05-01/detail-inhwkimm0700536.d.html?vt=4&cid=76675&node_id=76675",
+        "note": "新华网（新浪转载）：专接烂摊子，诱骗充值，闭店跑路，2026-05-01",
+        "lang": "zh"
+      },
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-03-15/doc-inhqzkiy6922384.shtml",
+        "note": "新浪财经：揭秘“职业闭店”套路及收费，2026-03-15",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "xiao-fa-lei-ting",
+    "hanzi": "小发雷霆",
+    "pinyin": "xiǎo fā léi tíng",
+    "literal": "小 small + 发 let out + 雷霆 thunderclap",
+    "short": "to throw a tiny, harmless tantrum",
+    "meaning": "To have a 'small thunderous rage': a playful shrinking of the chengyu 大发雷霆 (to fly into a fury). It describes a brief, rather cute fit of temper that frightens nobody, and is mostly used about yourself or someone you're fond of.",
+    "meaning_zh": "把成语“大发雷霆”的“大”换成“小”，指小小地生一下气，没什么杀伤力，反而有点可爱。多用来自嘲，或者调侃亲近的人闹小脾气。",
+    "example": "奶茶又忘了加珍珠，我决定小发雷霆一下。",
+    "example_pinyin": "Nǎichá yòu wàng le jiā zhēnzhū, wǒ juédìng xiǎo fā léi tíng yíxià.",
+    "example_translation": "They forgot the pearls in my milk tea again, so I've decided to throw a very small tantrum.",
+    "context": "From the 小字成语 ('small-character idioms') craze of 2026. Netizens noticed that swapping 大 for 小 in a grand chengyu gives it a cute, out-of-options charm, and compiled a mock dictionary of them. Siblings include 小名鼎鼎 ('slightly renowned') and 勃然小怒 ('to flare into a minor rage'). A Hunan columnist compared 小发雷霆 to a hamster stamping its foot: more cute than scary. The joke works because your brain has already filled in the 大. A WeChat essay read it as a gentle way of coping: when you can't change your circumstances, you shrink the drama instead.",
+    "category": "slang",
+    "date_added": "2026-12-28",
+    "sources": [
+      {
+        "url": "https://hunan.voc.com.cn/news/202606/32913830.html?mobile=",
+        "note": "华声在线·湘江副刊：“小发雷霆”与“恍然小悟”，2026-06-16",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.huxiu.com/article/4860727.html",
+        "note": "虎嗅转知著网：网友发明“小字成语”，2026-05-22",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "kong-xue-lai-feng",
+    "hanzi": "空穴来风",
+    "pinyin": "kōng xué lái fēng",
+    "literal": "空 empty + 穴 hole + 来 come + 风 wind",
+    "short": "a baseless rumour (originally: one with a cause)",
+    "meaning": "Wind from an empty hole: today usually a rumour with no basis at all. The original sense was nearly the reverse: wind gets in because there is a hole, so talk has a cause. Both readings survive, so check the context. 并非空穴来风 ('not without foundation') is a very common way to say there's something in it.",
+    "meaning_zh": "字面意思是有了洞穴，风才会进来。原本比喻消息的传播有一定依据，现在多用来指消息毫无根据、纯属谣言，意思几乎反了过来。常说“并非空穴来风”，表示传言有一定的道理。",
+    "example": "看来他要离职的传闻并非空穴来风，工位都收拾干净了。",
+    "example_pinyin": "Kànlái tā yào lízhí de chuánwén bìngfēi kōng xué lái fēng, gōngwèi dōu shōushi gānjìng le.",
+    "example_translation": "So the rumour that he's leaving wasn't baseless after all. He's already cleared his desk.",
+    "context": "From the 'Rhapsody on the Wind' (风赋), attributed to the Warring States poet Song Yu: 枳句来巢，空穴来风, roughly 'crooked branches invite nests, empty holes invite wind'. The logic was cause and effect, but modern readers see 空 ('empty') and hear 'made of nothing', and that reading has largely won. It suits gossip threads, where people argue over whether a leak is 空穴来风 or has something behind it. It's also a favourite of language pedants: the 2005 edition of 现代汉语词典 is quoted as adding 'now mostly used for baseless rumours', and a January 2026 column on the Beijing Daily site was still untangling how the meaning flipped.",
+    "category": "chengyu",
+    "date_added": "2026-12-28",
+    "sources": [
+      {
+        "url": "https://xinwen.bjd.com.cn/content/s695c7331d5dedd6a22ca9597.html",
+        "note": "北京日报客户端：“空穴来风”的因果逻辑与语义反转，2026-01-06",
+        "lang": "zh"
+      },
+      {
+        "url": "https://blog.sina.com.cn/s/blog_5dd172e10100gh9m.html",
+        "note": "新浪博客：引《现代汉语词典》2002年与2005年版“空穴来风”释义",
+        "lang": "zh"
+      }
+    ]
   }
 ]
