@@ -13231,5 +13231,133 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "xia-chong-bu-ke-yu-bing",
+    "hanzi": "夏虫不可语冰",
+    "pinyin": "xià chóng bù kě yǔ bīng",
+    "literal": "夏虫 summer insect + 不可 cannot + 语 talk about + 冰 ice",
+    "short": "you can't explain ice to a summer insect; why bother arguing",
+    "meaning": "You can't talk about ice with an insect that only lives through summer: some people's experience is too narrow for them to grasp what you're saying. It's a cutting but elegant way to call someone ignorant, and it sounds superior, so it's rarely polite.",
+    "meaning_zh": "夏天的虫子活不到冬天，没法跟它谈冰。比喻人受见识和经历的限制，听不懂超出自己认知的事。用来说别人时带讽刺，有居高临下的味道。",
+    "example": "别跟他争了，夏虫不可语冰。",
+    "example_pinyin": "Bié gēn tā zhēng le, xià chóng bù kě yǔ bīng.",
+    "example_translation": "Stop arguing with him. You can't explain ice to a summer insect.",
+    "context": "From the 'Autumn Floods' chapter of the Zhuangzi, where the spirit of the North Sea says it to the god of the Yellow River. It sits beside the frog in the well: the frog is limited by where it lives, the insect by when. The original line is 夏虫不可以语于冰者，笃于时也. It was trending in the last days of December 2026, when posts spread on Weibo, Hupu and Bilibili claiming that a Chinese netizen's casual use of it had left Japanese netizens stunned by how sharp it sounded. The evidence is mostly screenshots, so treat the scale of the amazement with care. On Hupu, the top replies soon turned into an argument about what really counts as 文化自信 (cultural confidence).",
+    "category": "chengyu",
+    "date_added": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=7913",
+        "note": "教育部《成语典》：夏虫不可语冰，释义与《庄子·秋水》出处",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.ourchinastory.com/zh/4220",
+        "note": "当代中国：夏虫不可以语冰的典故与今义",
+        "lang": "zh"
+      },
+      {
+        "url": "https://zh.wikisource.org/wiki/莊子/秋水",
+        "note": "维基文库：《庄子·秋水》原文",
+        "lang": "zh"
+      },
+      {
+        "url": "https://bbs.hupu.com/644951421.html",
+        "note": "虎扑步行街热帖及高赞回复，2026-12-27",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.sina.cn/weibo/detail/5380819700941315.html",
+        "note": "微博博文（飞扬军事铁背心）：日本网友对这句话的反应，2026-12-27",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "jie-hu",
+    "hanzi": "截胡",
+    "pinyin": "jié hú",
+    "literal": "截 cut off, intercept + 胡 (for 和 hú) a winning mahjong hand",
+    "short": "to snatch something just as someone else is about to get it",
+    "meaning": "To swoop in and take what somebody else was about to win: a job, a deal, a customer, a role. The sting is in the timing, as the first person was nearly there. Often passive: 被截胡了, 'I got beaten to it at the last second'.",
+    "meaning_zh": "原是麻将用语，指别人眼看要赢牌时被另一家抢先赢走。引申为在别人快要成功时半路抢走机会、客户、角色等，常说“被截胡”。",
+    "example": "我都准备签合同了，结果被同行截胡了。",
+    "example_pinyin": "Wǒ dōu zhǔnbèi qiān hétong le, jiéguǒ bèi tóngháng jié hú le.",
+    "example_translation": "I was all set to sign the contract, and then a competitor snatched it from under me.",
+    "context": "A mahjong term that leaked into everyday talk. When one player is about to win on a tile and another gets in first with the same tile, the win has been 'intercepted'. Purists say it should be written 截和, because 和 is read hú when it means a winning hand; online, the sound-alike 胡 is common. It was back on the hot-search lists on 29 December 2026, after the actor 孙浩 said on the variety show 《快乐老家2》 that a role he was about to sign for went to another actor who offered to do it for less, and who later rang him to ask for an introduction. The Paper tied the story to the industry's 'winter', with fewer dramas starting to film.",
+    "category": "slang",
+    "date_added": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_34807285",
+        "note": "澎湃新闻·澎湃号：孙浩称角色被另一男演员降价截胡，2026-12-29",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.sohu.com/a/121696511_108117",
+        "note": "搜狐·扁舟听雨轩：“截胡”应为“截和”，麻将来源与引申义，2016-12-15",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "kan-b",
+    "hanzi": "看B",
+    "pinyin": "kàn B",
+    "literal": "看 see + B (first letter of bìng, illness)",
+    "short": "filter-dodging way to write 'see a doctor' in captions",
+    "meaning": "A caption spelling of 看病, 'to see a doctor'. The voice in the video says the word normally; only the subtitle swaps 病 for the letter B, in the hope of not being throttled. It looks rude, because B is also a common stand-in for a vulgar word.",
+    "meaning_zh": "短视频字幕里“看病”的替代写法。配音照常说“病”，字幕只写拼音首字母B，为的是躲开平台限流。因为B也常代指一个脏字，看起来很容易让人误会。",
+    "example": "字幕上写着“带我妈去看B”，我愣了半天才明白是看病。",
+    "example_pinyin": "Zìmù shàng xiězhe “dài wǒ mā qù kàn B”, wǒ lèng le bàntiān cái míngbai shì kànbìng.",
+    "example_translation": "The subtitle said 'taking my mum to see a B', and it took me ages to realise it meant seeing a doctor.",
+    "context": "Part of what netizens call Douyin's 'B文化' (B culture), already being written about in 2022. Creators believe that 病 gets a video flagged as unlicensed medical content and quietly throttled, so they caption it as B. The most quoted example is a woman asking 大夫，我这个B还有救吗？ ('Doctor, can my B still be saved?'). The letter does other jobs too: B水面膜 is a hydrating (补水) face mask. In December 2025 Taiwan's Liberty Times reported history and military creators writing B for 兵 (soldier), giving absurdities like 不战而屈人之B. Douyin has denied over-moderating, so the 'banned word' lists are users' guesswork.",
+    "category": "abbreviation",
+    "date_added": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://www.163.com/dy/article/HG911TEI05530WRI.html",
+        "note": "网易号·广州神鹰网络：抖音的B文化，2022-09-02",
+        "lang": "zh"
+      },
+      {
+        "url": "https://cj.sina.com.cn/articles/view/5622417668/14f1f490401901gin4",
+        "note": "新浪财经·远方青木：抖音B文化是什么鬼",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.ltn.com.tw/news/world/breakingnews/5282155",
+        "note": "自由时报：“兵”字在抖音被列敏感词，网民改用B，2025-12-18",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "wo-nang-fei",
+    "hanzi": "窝囊费",
+    "pinyin": "wō nang fèi",
+    "literal": "窝囊 put-upon, humiliated + 费 fee",
+    "short": "wages, seen as payment for swallowing humiliation",
+    "meaning": "A bitterly funny name for your salary: you aren't being paid for your work so much as compensated for everything you put up with. It puns on 窝囊废 (a spineless good-for-nothing), which sounds exactly the same.",
+    "meaning_zh": "打工人对工资的自嘲叫法：挣的不是工资，而是忍气吞声换来的补偿。谐音“窝囊废”，多用来吐槽付出和收入不成正比、上班受气。",
+    "example": "又被老板骂了一顿，算了，这个月的窝囊费到账了。",
+    "example_pinyin": "Yòu bèi lǎobǎn mà le yí dùn, suàn le, zhège yuè de wō nang fèi dàozhàng le.",
+    "example_translation": "The boss had another go at me. Never mind, this month's humiliation pay has landed.",
+    "context": "The joke is one character deep. 窝囊废 is an old insult for a useless, spineless person; swap 废 (waste) for 费 (fee) and the insult becomes a payslip. It spread as the line that what you earn at work isn't wages but 窝囊费, compensation for the lost hair and dark circles. The follow-up completes the trap: 上班挣的是窝囊费，不上班在家是窝囊废 (go to work and you earn humiliation pay; stay at home and you're a good-for-nothing). A politer version is 情绪损耗费, an 'emotional wear-and-tear fee'. A 2024 article on old words and their new names listed it simply: what used to be 工资 is now 窝囊费.",
+    "category": "slang",
+    "date_added": "2026-12-29",
+    "sources": [
+      {
+        "url": "https://wiki.yglsr.com/2023/11/341/",
+        "note": "网络梗百科条目：窝囊费的含义与相关句子，2023-11",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.163.com/dy/article/JFHMOT7C0514SKKT.html",
+        "note": "网易号·写给设计：以前叫“工资”，现在叫“窝囊费”，2024-10-27",
+        "lang": "zh"
+      }
+    ]
   }
 ]
