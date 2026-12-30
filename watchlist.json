@@ -1,21 +1,5 @@
 [
   {
-    "hanzi": "喜欢XX么么哒",
-    "reason": "unverified",
-    "first_seen": "2026-12-02",
-    "last_seen": "2026-12-02",
-    "sightings": 1,
-    "note": "Bilibili 梗指南 explainer 2026-11-16 ('喜欢XX么么哒是什么梗', BV1RUsA6YEJ3), but the page gave no meaning or origin when fetched 2026-12-02. Find out what it is and whether the template is productive."
-  },
-  {
-    "hanzi": "冬天的狠人",
-    "reason": "too-new",
-    "first_seen": "2026-12-02",
-    "last_seen": "2026-12-02",
-    "sightings": 1,
-    "note": "Baidu hot search 2026-12-02 '冬天的狠人belike': winter-morning 'tough guys' who get up the moment the alarm rings. Looks like a seasonal 'belike' format; no explainer found. Add only if 狠人 + situation becomes a reusable label."
-  },
-  {
     "hanzi": "少了尊重",
     "reason": "niche",
     "first_seen": "2026-12-03",
@@ -334,5 +318,21 @@
     "last_seen": "2026-12-29",
     "sightings": 1,
     "note": "Baidu hot search 2026-12-29 '商家称电蚯蚓半小时赚千元' and '记者调查电蚯蚓机黑产': shocking worms out of the soil with electric machines to sell, reported as a black-market trade. News story so far, no article opened; news-lane candidate only if it becomes a lasting handle."
+  },
+  {
+    "hanzi": "拉完了",
+    "reason": "backfill",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "sightings": 1,
+    "note": "Bottom rung of the 从夯到拉 tier-ranking format ('utterly rubbish'), opposite of deck word 夯爆了; glossed as a blunt put-down in 浙江宣传 2026-12-29 (nb.ifeng.com/c/8zEAd2A1hc5). Origin not confirmed 2026-12-30. Add only if it earns a card separate from 夯爆了."
+  },
+  {
+    "hanzi": "低端客户",
+    "reason": "too-new",
+    "first_seen": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "sightings": 1,
+    "note": "Baidu hot search 2026-12-30 '用8元电话套餐怎么成了“低端客户”': row over a user of the cheapest 8-yuan phone plan being labelled a 'low-end customer'. No article opened; add if it becomes a self-mocking label."
   }
 ]

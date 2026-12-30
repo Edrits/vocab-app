@@ -13359,5 +13359,138 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "fa-jiu-san-bei",
+    "hanzi": "罚酒三杯",
+    "pinyin": "fá jiǔ sān bēi",
+    "literal": "罚酒 drink as a forfeit + 三杯 three cups",
+    "short": "a slap on the wrist",
+    "meaning": "A sarcastic name for a punishment so light it is no punishment at all. When an official, company or celebrity does something serious and gets only a telling-off or a token fine, people say they were made to 'drink three cups'. The variant 自罚三杯 ('fines himself three cups') mocks someone who picks their own painless penalty.",
+    "meaning_zh": "原指酒桌上迟到或说错话的人喝三杯酒赔罪，网上用来讽刺处罚太轻、走过场：犯了大错，却只受到不痛不痒的处理。也说“自罚三杯”，讽刺当事人自己象征性地认个错就想了事。",
+    "example": "造假赚了几个亿，最后只罚五十万，这不就是罚酒三杯吗？",
+    "example_pinyin": "Zàojiǎ zhuànle jǐ gè yì, zuìhòu zhǐ fá wǔshí wàn, zhè bú jiùshì fá jiǔ sān bēi ma?",
+    "example_translation": "They made hundreds of millions from fraud and got fined just 500,000. Isn't that a slap on the wrist?",
+    "context": "At a Chinese dinner, someone who turns up late may be told to down three cups as a forfeit, and then all is forgiven. That is the joke: the 'penalty' is part of the party. By 2015 a commentary on People's Daily Online was already describing '罚酒三杯-style' discipline for civil servants, after a county safety official caught sleeping at work was merely criticised in a circular. The phrase is so well known that regulators now argue with it. In June 2024 Wu Qing, head of China's securities regulator, told the Lujiazui Forum that serious accounting fraud is 'absolutely not just 罚酒三杯' and that some people will go to prison. It was back in a Baidu hot-search headline on 30 December 2026.",
+    "category": "slang",
+    "date_added": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://m.haiwainet.cn/middle/345439/2015/0323/content_28555481_1.html",
+        "note": "人民网评论（海外网转载）2015-03-23《处理“睡觉局长”不能“自罚三杯”》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_27783041",
+        "note": "澎湃新闻 2024-06-19：证监会主席吴清称财务造假绝不只“罚酒三杯”",
+        "lang": "zh"
+      },
+      {
+        "url": "http://finance.people.com.cn/BIG5/n1/2023/0918/c1004-40080012.html",
+        "note": "证券日报/人民网 2023-09-18《违规减持不再“罚酒三杯”》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://top.baidu.com/board?tab=realtime",
+        "note": "百度热搜 2026-12-30：“可能再也没有罚酒三杯了”",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "tie-lian-kai-da",
+    "hanzi": "贴脸开大",
+    "pinyin": "tiē liǎn kāi dà",
+    "literal": "贴脸 right up against the face + 开大 fire off the ultimate move",
+    "short": "to go for someone's sore spot right to their face",
+    "meaning": "To say the most awkward or cutting thing directly to the person it concerns, with no build-up and no mercy. It covers blunt personal questions, teasing a celebrity to their face, and jokes that land on a sore point. The tone is usually amused rather than angry, though it can also be a complaint about someone with no tact.",
+    "meaning_zh": "原是电竞用语，指贴到对手面前直接放大招。网上用来形容当着本人的面，毫不客气地提对方的痛处或尴尬事，有“哪壶不开提哪壶”的意思，多带调侃语气。",
+    "example": "他一见面就问我工资多少，简直是贴脸开大！",
+    "example_pinyin": "Tā yí jiànmiàn jiù wèn wǒ gōngzī duōshao, jiǎnzhí shì tiē liǎn kāi dà!",
+    "example_translation": "The moment we met he asked how much I earn. Talk about going straight for the sore spot!",
+    "context": "This comes from competitive gaming. 大 is short for 大招, a character's ultimate move, and 贴脸 means standing nose to nose with an enemy. Firing your ultimate at that range does full damage, but it's also a reckless, all-or-nothing way to play. Off the battlefield, the 'ultimate' became a remark. By summer 2024 Sichuan TV's new-media account was explaining it as teasing that is over-familiar or slightly offensive, close to the old saying 哪壶不开提哪壶 (lifting the one kettle that isn't boiling, or raising just the wrong subject). One of its examples: greeting a colleague at a weekend shift with 'You're the model worker, hurry up and get to work!'",
+    "category": "slang",
+    "date_added": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://news.qq.com/rain/a/20240803A06BNM00",
+        "note": "四川观察/腾讯新闻 2024-08-03《观观有梗丨贴脸开大》，释义、来源与例句",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.sohu.com/a/793876711_121924583",
+        "note": "搜狐 2024-07-17《「贴脸开大」：从电竞术语到社交热梗》，例句出处",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "a8-a9",
+    "hanzi": "A8 / A9",
+    "pinyin": "A bā / A jiǔ",
+    "literal": "A (asset) + 8 / 9 (number of digits)",
+    "short": "code for having eight- or nine-figure wealth",
+    "meaning": "Online shorthand for how rich someone is. A stands for 'asset' and the number is how many digits their (usually household) wealth has in yuan: A8 is 10 million to just under 100 million, A9 is 100 million to just under a billion. It describes what you own, not what you earn. People use it to boast, to size each other up, and to joke about how far down the scale they are.",
+    "meaning_zh": "网上划分财富等级的暗语。A取自英文asset（资产），数字表示资产有几位数（按人民币计）：A8是千万级，A9是上亿。说的是资产，不是收入。有人用来炫富或打探对方家底，也有人拿来自嘲。",
+    "example": "网上人人都是A8，只有我还在为房租发愁。",
+    "example_pinyin": "Wǎngshàng rénrén dōu shì A bā, zhǐyǒu wǒ hái zài wèi fángzū fāchóu.",
+    "example_translation": "Everyone online is worth eight figures, and I'm the only one still worrying about rent.",
+    "context": "Explainers trace this to finance and investment circles, where it was insider code for grading wealth before it leaked onto the wider internet. By 2026 it was common enough to need decoding: one August explainer opens with its author scrolling past the 'mysterious code' A8, A9 and having no idea what it meant. Whether property, mortgages or only net worth should count is never quite settled. In Taiwan, 'which A is your family?' has its own table, with different sums in Taiwan dollars. On 29 December 2026 a Zhejiang propaganda department essay on the year's memes listed A8 and A9 as labels that sort money and social status into recognisable ranks.",
+    "category": "social",
+    "date_added": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://www.sohu.com/a/1069291709_404981",
+        "note": "搜狐/学为贵 2026-08-29《网上很火的A8、A9，是什么意思？》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.sohu.com/a/1026926420_121124300",
+        "note": "搜狐 2026-05-24《网上疯传的A8、A9，究竟是什么暗语？》，称其源自财经圈、投资圈",
+        "lang": "zh"
+      },
+      {
+        "url": "https://nb.ifeng.com/c/8zEAd2A1hc5",
+        "note": "浙江宣传/凤凰网 2026-12-29《2026很有梗》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://joelin.cc/zh-hans/p/9654",
+        "note": "老乔报：台湾“你家是A几”分级表对照",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "gao-ji-hei-di-ji-hong",
+    "hanzi": "高级黑 / 低级红",
+    "pinyin": "gāojí hēi / dījí hóng",
+    "literal": "高级 high-level + 黑 smear / 低级 low-level + 红 (Party) red",
+    "short": "mockery posing as praise / loyalty so crude it backfires",
+    "meaning": "A politically loaded pair. 高级黑 is criticism dressed up as praise, subtle enough that the target may not notice. 低级红 is the reverse: a show of loyalty so clumsy or over the top that it makes the cause look ridiculous. Netizens use both to tease, often when they can't tell which one they are looking at. Officials use them as a serious accusation.",
+    "meaning_zh": "“高级黑”指表面夸奖、实际讽刺，手法隐蔽；“低级红”指表忠心、唱赞歌的方式太夸张、太拙劣，反而招人反感。网友多用来调侃，官方文件里则是严肃的批评用语。",
+    "example": "这篇文章夸得太过头了，我都分不清是低级红还是高级黑。",
+    "example_pinyin": "Zhè piān wénzhāng kuā de tài guòtóu le, wǒ dōu fēn bù qīng shì dījí hóng háishì gāojí hēi.",
+    "example_translation": "This article lays the praise on so thick that I can't tell if it's clumsy propaganda or sly mockery.",
+    "context": "Both began as internet slang and were then adopted by the Party. 高级黑 reached the People's Daily in June 2014. 低级红 took off in November 2018, when a marshal at the Suzhou Marathon ran out to hand runner He Yinli a national flag near the finish and she lost her lead. In February 2019 a Central Committee document banned 'any form' of either. A 2022 essay from Zhejiang's propaganda department gave examples: praising a deputy mayor for paying for his own mooncakes was 低级红, while gushing articles about the 'department-chief look' in fashion were 高级黑. The joke has a real edge, since calling something 高级黑 suggests that the author meant it.",
+    "category": "slang",
+    "date_added": "2026-12-30",
+    "sources": [
+      {
+        "url": "https://chinadigitaltimes.net/space/Low-level_red,_high-level_black",
+        "note": "China Digital Space entry: origins, Suzhou Marathon, 2019 document",
+        "lang": "en"
+      },
+      {
+        "url": "https://chinamediaproject.org/the_ccp_dictionary/high-level-black/",
+        "note": "China Media Project, CMP Dictionary entry on 高级黑",
+        "lang": "en"
+      },
+      {
+        "url": "https://www.peopleapp.com/article/6856251/6721898",
+        "note": "人民日报客户端转载“之江轩”2022-09-05《“低级红”“高级黑”的六种形式》",
+        "lang": "zh"
+      }
+    ]
   }
 ]
