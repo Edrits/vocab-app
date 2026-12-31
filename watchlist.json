@@ -1,21 +1,5 @@
 [
   {
-    "hanzi": "少了尊重",
-    "reason": "niche",
-    "first_seen": "2026-12-03",
-    "last_seen": "2026-12-03",
-    "sightings": 1,
-    "note": "From 陈瑶's elimination in the 《乘风2026》 finale (June 2026); used to mock unfair results or being undervalued (波普辞典 entry, 2026-08-12). 2026-12-03 search found Sina coverage of the fan outcry but no independent source using the phrase. Add if it detaches from the show."
-  },
-  {
-    "hanzi": "全网最尊重大眼",
-    "reason": "niche",
-    "first_seen": "2026-12-03",
-    "last_seen": "2026-12-03",
-    "sightings": 1,
-    "note": "Riff on 许飞 claiming fan red envelopes then unfollowing (Nov 2026), part of the 许飞/厉娜 后会友期 meme cluster (deck has 厉娜, 画地为牢). No explainer found 2026-12-03; probably a one-off."
-  },
-  {
     "hanzi": "人生只是支线",
     "reason": "unverified",
     "first_seen": "2026-12-04",
@@ -320,19 +304,27 @@
     "note": "Baidu hot search 2026-12-29 '商家称电蚯蚓半小时赚千元' and '记者调查电蚯蚓机黑产': shocking worms out of the soil with electric machines to sell, reported as a black-market trade. News story so far, no article opened; news-lane candidate only if it becomes a lasting handle."
   },
   {
-    "hanzi": "拉完了",
-    "reason": "backfill",
-    "first_seen": "2026-12-30",
-    "last_seen": "2026-12-30",
-    "sightings": 1,
-    "note": "Bottom rung of the 从夯到拉 tier-ranking format ('utterly rubbish'), opposite of deck word 夯爆了; glossed as a blunt put-down in 浙江宣传 2026-12-29 (nb.ifeng.com/c/8zEAd2A1hc5). Origin not confirmed 2026-12-30. Add only if it earns a card separate from 夯爆了."
-  },
-  {
     "hanzi": "低端客户",
     "reason": "too-new",
     "first_seen": "2026-12-30",
     "last_seen": "2026-12-30",
     "sightings": 1,
     "note": "Baidu hot search 2026-12-30 '用8元电话套餐怎么成了“低端客户”': row over a user of the cheapest 8-yuan phone plan being labelled a 'low-end customer'. No article opened; add if it becomes a self-mocking label."
+  },
+  {
+    "hanzi": "爆金币",
+    "reason": "unverified",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "sightings": 1,
+    "note": "Gaming 'monster drops gold coins', extended to squeezing money out of parents (打老头爆金币) and to spending big oneself. 2026-12-31 search found only game-portal/content-farm glosses tracing it to Tieba 家里蹲吧; needs one solid explainer."
+  },
+  {
+    "hanzi": "拱火",
+    "reason": "backfill",
+    "first_seen": "2026-12-31",
+    "last_seen": "2026-12-31",
+    "sightings": 1,
+    "note": "To egg on a quarrel / stoke a row for fun; near 引战, contrast deck word 乐子人. 2026-12-31 saw it in a search summary of 萌娘百科 对立厨 (zh.moegirl.org.cn) but opened no page; dialect origin unconfirmed."
   }
 ]

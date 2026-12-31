@@ -13492,5 +13492,123 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "ti-gan-wen-cha",
+    "hanzi": "体感温差",
+    "pinyin": "tǐgǎn wēnchā",
+    "literal": "body-felt + temperature difference",
+    "short": "gap between upbeat economic data and how life feels",
+    "meaning": "Borrowed from weather talk: the numbers say it's warm, but you feel cold. In arguments about the economy it names the gap between healthy official figures and people's own sense of tight wages, jobs and spending. The term is loaded. Official commentary uses it to explain the gap, while critics hear a polite way of telling people their feelings are wrong.",
+    "meaning_zh": "本是形容天气的说法，借来指宏观经济数据与普通人实际感受之间的落差：数据看着“暖”，自己却觉得“冷”。官方评论常用它解释这种落差，批评者则认为它是在淡化老百姓的真实感受。",
+    "example": "新闻里说消费回暖，我看了看自己的钱包，这体感温差也太大了。",
+    "example_pinyin": "Xīnwén lǐ shuō xiāofèi huínuǎn, wǒ kànle kàn zìjǐ de qiánbāo, zhè tǐgǎn wēnchā yě tài dà le.",
+    "example_translation": "The news says spending is warming up again, but one look at my wallet and that's quite a gap in the felt temperature.",
+    "context": "The temperature metaphor ran through 2026's economic commentary. In August a Beijing Daily piece asked how to view the 'temperature gap' between macro data and personal experience. It boiled over in late November, when the Zhejiang propaganda department's WeChat account ran three essays on three consecutive days. One called talk of 'consumption downgrade' a false proposition, and the next was titled 'Where the felt temperature gap comes from'. It argued that the gap is neither new, nor unique to China, nor proof of a weak economy. One blogger's verdict was that it didn't deny the cold, it explained where the cold came from. Another complained that people were no longer even allowed to say they felt cold.",
+    "category": "social",
+    "date_added": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.nbd.com.cn/articles/2026-11-24/4656973.html",
+        "note": "每经网转载浙江宣传 2026-11-24《“体感温差”怎么来的》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.bjd.com.cn/2026/08/17/11919074.shtml",
+        "note": "京报网 2026-08-17《如何看待宏观数据与微观感受的“温差”》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.163.com/dy/article/LCJCTLBE0556HZME.html",
+        "note": "网易号/鲁先生的笔《浙江宣传三连发，抢的是定义权》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.szhgh.com/Article/opinion/zatan/2026-11-27/418322.html",
+        "note": "红歌会网转载陈方勇视点 2026-11-27，批评三篇文章",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "duan-qin",
+    "hanzi": "断亲",
+    "pinyin": "duànqīn",
+    "literal": "cut off + relatives",
+    "short": "to drift out of contact with your extended family",
+    "meaning": "Letting ties with aunts, uncles and cousins lapse: no visits, few messages, contact only when something comes up. It sounds like a dramatic break, but it usually means quiet neglect rather than a formal declaration. The word divides people. Some see healthy boundaries, others see coldness or a failure of family duty.",
+    "meaning_zh": "指年轻人懒得、很少或不愿与二代以内的亲戚来往，基本不走亲戚、没事不联系。听起来决绝，其实多半不是正式断绝关系，而是慢慢疏远。有人认为这是有边界感，也有人觉得太冷漠。",
+    "example": "他过年不走亲戚，家族群也屏蔽了，差不多算是断亲了。",
+    "example_pinyin": "Tā guònián bù zǒu qīnqi, jiāzúqún yě píngbì le, chàbuduō suànshì duànqīn le.",
+    "example_translation": "He doesn't visit relatives at New Year and he's muted the family group chat. He's more or less cut ties with the extended family.",
+    "context": "Nanjing University sociologist Hu Xiaowu noticed more and more people online describing unhappy run-ins with relatives. Over the 2021 Spring Festival he and his students ran a survey with 1,200 questionnaires. Among under-18s, 63.1 per cent said they had almost no contact with family unless something came up. By 2023 a widely shared magazine essay by a 33-year-old who, together with their parents, cut off the relatives had people arguing. Was it an escape from overbearing family hierarchy, or resentment of better-off small-town kin? The word returned to the news in autumn 2026 with Hu's book of the same name. He blames city life, distance and time pressure more than bad manners, and says studying it isn't encouraging it.",
+    "category": "social",
+    "date_added": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.bjnews.com.cn/detail/1793664741168322.html",
+        "note": "新京报 2026-11-03 胡小武与《断亲》报道，含定义和问卷数据",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.jiemian.com/article/9475190.html",
+        "note": "界面新闻 2023-05-28 圆桌讨论：断亲的定义与争议",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "he-bu-shi-rou-mi",
+    "hanzi": "何不食肉糜",
+    "pinyin": "hé bù shí ròumí",
+    "literal": "why + not + eat + meat porridge",
+    "short": "'let them eat cake': cluelessness about ordinary hardship",
+    "meaning": "A classical quotation thrown at anyone comfortable who talks about hardship without understanding it, such as an expert, official or celebrity with useless advice for people who are struggling. It works as a whole sentence, or as a label for that kind of remark. Strictly it is a quotation rather than a standard chengyu, and it is always a criticism.",
+    "meaning_zh": "字面意思是“为什么不喝肉粥呢”。用来讽刺生活优越的人不了解民间疾苦，说出脱离实际的话。网上常用来批评某些专家、官员或名人的“高见”。",
+    "example": "专家建议年轻人把闲置的房子租出去，网友直呼“何不食肉糜”。",
+    "example_pinyin": "Zhuānjiā jiànyì niánqīngrén bǎ xiánzhì de fángzi zū chūqù, wǎngyǒu zhíhū “hé bù shí ròumí”.",
+    "example_translation": "An expert suggested young people rent out their spare homes, and netizens cried, 'Let them eat cake!'",
+    "context": "The Book of Jin says that when famine left commoners starving to death, Emperor Hui of Western Jin asked: why don't they eat meat porridge? It made him a byword for cluelessness, much like Marie Antoinette and her cake. The story may be unfair: a historian writing in The Paper in July 2026 noted that no other surviving record backs it up, that we don't know when or in what tone he said it, and that modern scholars doubt he was a fool. Online the line is still a ready-made rebuke. In November 2026, after an official account played down talk of falling spending, one blogger asked: if people aren't even allowed to say they feel cold, how is that different from 何不食肉糜?",
+    "category": "chengyu",
+    "date_added": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_33492863",
+        "note": "澎湃新闻·上海书评 2026-07-12 赵灿鹏《晋惠帝与玛丽王后》，引《晋书·惠帝纪》并考辨真伪",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.szhgh.com/Article/opinion/zatan/2026-11-27/418322.html",
+        "note": "红歌会网转载陈方勇视点 2026-11-27，标题即用“何不食肉糜”",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "qi-hao",
+    "hanzi": "起号",
+    "pinyin": "qǐhào",
+    "literal": "start up + (social media) account",
+    "short": "to get a new social media account off the ground",
+    "meaning": "Creator jargon for the launch phase of an account: finding a hook, posting steadily and getting the algorithm to work out who you are and whom to show you to. Opening the account isn't enough. It has 'started' once recommendations flow steadily. Viewers also use it cynically, to say that someone's dramatic story is only there to win followers.",
+    "meaning_zh": "自媒体行话，指把一个新账号从零做起来：找准定位，持续发内容，让平台和用户尽快认识你，拿到稳定的推荐流量。光注册账号不算，有了稳定流量才算“起来了”。有时带讽刺意味，说某人讲故事只是为了涨粉。",
+    "example": "他为了起号，一天发五条视频，结果粉丝还是只有他妈。",
+    "example_pinyin": "Tā wèile qǐhào, yì tiān fā wǔ tiáo shìpín, jiéguǒ fěnsī háishi zhǐyǒu tā mā.",
+    "example_translation": "He's posting five videos a day to get his account going, and his only follower is still his mum.",
+    "context": "This is trade talk from people who run accounts for a living. A 2023 guide for WeChat writers said that public accounts, too, now had to be 'started', and counted one as launched only when the platform kept recommending it. A February 2026 essay defined it as a cold start: in a fierce fight for attention, make yourself quick to recognise and remember. Its examples came from Xiaohongshu, where newcomers lean on labels such as 'ex-big-tech', 'former founder' or 'million-yuan salary' and promise insider secrets. Once you know the word, a lot of confessional posts start to look like launch strategy.",
+    "category": "slang",
+    "date_added": "2026-12-31",
+    "sources": [
+      {
+        "url": "https://www.woshipm.com/operate/6336765.html",
+        "note": "人人都是产品经理/寻空 2026-02-02《起号到底是种什么号？》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.woshipm.com/share/5908037.html",
+        "note": "人人都是产品经理/职场退役的老七 2023-09-22 公众号起号攻略",
+        "lang": "zh"
+      }
+    ]
   }
 ]
