@@ -13610,5 +13610,143 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "xiguan-le-jinlai",
+    "hanzi": "习惯了近来平平淡淡的日子",
+    "pinyin": "xíguàn le jìnlái píngpíngdàndàn de rìzi",
+    "literal": "be used to + lately + plain and uneventful + (possessive) + days",
+    "short": "innocent-looking line banned for hiding Xi Jinping's name",
+    "meaning": "On the surface: 'I've got used to these quiet, uneventful days lately.' But the first, fourth and sixth characters spell 习近平 (Xi Jinping), and in autumn 2026 people who posted it reported losing their accounts. It is now known as a banned sentence, and posting a variant is a way of testing the censors. One to recognise, not to post: users have reported permanent bans on WeChat, QQ and Weibo.",
+    "meaning_zh": "表面意思是已经适应了最近平淡的生活。但这句话的第一、第四、第六个字连起来是一个高度敏感的人名，2026年秋天有不少网友说自己发了这句话后被封号。后来它成了审查的代名词，也有人故意发各种变体来试探底线。",
+    "example": "他只发了一句“习惯了近来平平淡淡的日子”，第二天号就没了。",
+    "example_pinyin": "Tā zhǐ fāle yí jù “xíguàn le jìnlái píngpíngdàndàn de rìzi”, dì-èr tiān hào jiù méi le.",
+    "example_translation": "All he posted was 'I've got used to these quiet days lately', and the next day his account was gone.",
+    "context": "China Digital Times (CDT), which tracks Chinese censorship, couldn't find who wrote the line first. It records a Weibo user posting it on 20 October 2026 and being permanently banned the next day, then a wave of screenshots from people who had lost WeChat Moments. Reports of bans spread to QQ, and by 13 November just the words 习惯了 ('got used to') had reportedly cost someone a Weibo account. CDT made 习惯了 its sensitive word of 2026, partly because it also describes how people adapt to such rules. The accounts rest largely on users' own screenshots. Posting variants to see what survives has been called a 'gentle' form of 冲塔.",
+    "category": "meme",
+    "date_added": "2027-01-01",
+    "sources": [
+      {
+        "url": "https://chinadigitaltimes.net/chinese/734864.html",
+        "note": "中国数字时代 2026-12 年终专题《“习惯了”……2026年度敏感词》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://chinadigitaltimes.net/2026/10/wechat-qq-users-banned-for-hiding-the-emperors-new-clothes/",
+        "note": "China Digital Times 2026-10-29, explains the hidden name and the WeChat/QQ bans",
+        "lang": "en"
+      },
+      {
+        "url": "https://molihua.org/sm-403/",
+        "note": "茉莉花新闻网 2026-10-25，封号截图汇总，并注明未能独立核实",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "bi-chen",
+    "hanzi": "避谶",
+    "pinyin": "bìchèn",
+    "literal": "avoid + prophecy, omen",
+    "short": "to avoid saying unlucky things in case they come true",
+    "meaning": "To steer clear of ill-omened words so you don't jinx yourself: no 'I'm going to fail', no 'this job will kill me'. It can be a verb, or a comment telling someone to take it back. Often half-joking, much like 'touch wood', though some people treat it as a serious habit. The fear behind it is 一语成谶, a careless remark that turns out to be a prophecy.",
+    "meaning_zh": "指避开不吉利的话，免得“一语成谶”，也就是随口说的坏事真的应验。比如不说“我肯定考不上”，说错了就赶紧“呸呸呸”。网上常半开玩笑地用，也有人当成生活习惯。",
+    "example": "别说“这次肯定完了”，快避谶，呸呸呸！",
+    "example_pinyin": "Bié shuō “zhè cì kěndìng wán le”, kuài bìchèn, pēi pēi pēi!",
+    "example_translation": "Don't say 'I'm definitely done for this time'. Quick, don't jinx it. Touch wood!",
+    "context": "谶 is an old, bookish word for a prophecy, but the habit is homely. A February 2025 essay on Huxiu, already calling 避谶 a current buzzword, recalled a mother making her daughter say 呸呸呸，乌鸦嘴 ('ptooey, crow's mouth!') after an unlucky remark. Its author says 我出门了 ('I'm heading out') rather than 我走了 ('I'm gone'), which sounds too final. In July 2026 a clip gave the word a showcase: on a river-drifting trip, actor Gong Jun called out 下面见 ('see you down there') and Liu Yuning shot back, 'Down where? Don't talk rubbish!' Weibo's TV account praised the reflex as very Chinese.",
+    "category": "slang",
+    "date_added": "2027-01-01",
+    "sources": [
+      {
+        "url": "https://www.huxiu.com/article/4027933.html",
+        "note": "虎嗅/知止斋主 2025-02-17《学会说话，从避谶开始》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.sina.cn/news/detail/5319902464312550.html",
+        "note": "微博电视（新浪新闻）2026-07-12 #刘宇宁紧急避谶#",
+        "lang": "zh"
+      },
+      {
+        "url": "https://m.sohu.com/a/1000958966_122654976",
+        "note": "搜狐号 2026-03-25，向太劝网友“避谶”，含释义",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "gong-huo",
+    "hanzi": "拱火",
+    "pinyin": "gǒnghuǒ",
+    "literal": "push up + fire",
+    "short": "to egg people on so a quarrel gets worse",
+    "meaning": "To stoke someone else's row: goading one side, carrying tales between the two, or posting a clip cut to make people angry. The person doing it usually takes no risk themselves. It's an accusation, as in 别拱火了 ('stop stirring'), and is also used of countries accused of fanning a conflict. A 乐子人 may simply enjoy the chaos; 拱火 is the act of feeding it.",
+    "meaning_zh": "指在别人有矛盾时煽风点火，用话刺激一方或两头传话，让冲突越闹越大，自己却置身事外。网上常用来批评故意挑起争吵的评论、剪辑和博主，也可以用来说国家之间的事。",
+    "example": "他俩本来都要和好了，你就别在旁边拱火了。",
+    "example_pinyin": "Tā liǎ běnlái dōu yào héhǎo le, nǐ jiù bié zài pángbiān gǒnghuǒ le.",
+    "example_translation": "The two of them were about to make up, so stop stirring from the sidelines.",
+    "context": "One online dictionary says it began as dialect, without saying where. Its best-known comic scene comes from the TV drama Yongzheng Dynasty (雍正王朝), which enjoyed a meme revival in 2024, some 25 years after it aired. Fellow officials goad the officer Ma Guocheng into confronting the minor official Tian Wenjing, and he explodes into swearing. Netizens named their lines the 拱火三件套, the 'three-piece stirring kit': 别丢份 ('don't lose face'), 精神点 ('look sharp') and 好样的 ('good man!'). The word is still everyday ammunition: in December 2026 an esports fan complained that stream clips were being cut out of context to 拱火.",
+    "category": "slang",
+    "date_added": "2027-01-01",
+    "sources": [
+      {
+        "url": "https://news.qq.com/rain/a/20240708A03KRI00",
+        "note": "腾讯新闻 2024-07《雍正王朝》25年后翻红，列出“拱火三件套”",
+        "lang": "zh"
+      },
+      {
+        "url": "https://p8nda.com/dictionary/拱火",
+        "note": "p8nda dictionary entry: meaning, usage and dialect note",
+        "lang": "en"
+      },
+      {
+        "url": "https://chinadigitaltimes.net/chinese/685252.html",
+        "note": "中国数字时代转载 2022-08-03《千万要远离那些上蹿下跳两头拱火的人》",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.sina.cn/news/detail/5375690205563233.html",
+        "note": "新浪新闻/微博 2026-12-13，电竞粉丝批评用切片拱火",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "liangzi-mori",
+    "hanzi": "量子末日",
+    "pinyin": "liàngzǐ mòrì",
+    "literal": "quantum + doomsday",
+    "short": "Q-Day: when quantum computers can crack encryption",
+    "meaning": "The Chinese name for 'Q-Day', the future moment when quantum computers become able to break the public-key encryption behind bank cards, online accounts and cryptocurrencies. Nobody knows the date and it hasn't happened. In headlines it works as shorthand for the fear as much as for the event.",
+    "meaning_zh": "即“Q-Day”，指量子计算机能够破解现有主流公钥密码的那一天。到那时，银行卡、社交账号和加密货币都可能有风险。目前还没有发生，具体时间也没有定论，新闻里常用来形容这种恐慌。",
+    "example": "“量子末日”还没来，币圈已经先慌了。",
+    "example_pinyin": "“Liàngzǐ mòrì” hái méi lái, bìquān yǐjīng xiān huāng le.",
+    "example_translation": "Q-Day hasn't arrived yet, but the crypto crowd is already panicking.",
+    "context": "The phrase was in the business press by April 2026, when an article on 36Kr reported that Google had moved its deadline for preparing up to 2029. It became a live worry in December. On 2 December the US National Security Agency urged national security systems to speed up their move to quantum-resistant encryption. The next day Bitcoin fell roughly 13% at one point, dropping below $52,000, and by 4 December it was about 60% under its October 2025 peak. US agencies said the findings were not an immediate, widespread threat, and no working encryption was shown to have been broken. The fear alone had been enough to move the market.",
+    "category": "news",
+    "date_added": "2027-01-01",
+    "sources": [
+      {
+        "url": "https://finance.eastmoney.com/a/202612043948066088.html",
+        "note": "东方财富网/科创板日报 2026-12-04《比特币暴跌背后》，含“量子末日”定义",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.36kr.com/p/3765196992889603",
+        "note": "36氪/每经头条 2026-04-13，2029年“量子末日”倒计时",
+        "lang": "zh"
+      },
+      {
+        "url": "https://finance.sina.com.cn/stock/hkstock/hkstocknews/2026-12-04/doc-inkaxnvs9695527.shtml",
+        "note": "新浪财经 2026-12-04，比特币暴跌与美官方澄清",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.panewslab.com/zh/articles/01a24041-28f1-71b6-ac62-9d3dc4216166",
+        "note": "PANews 2026-12-04，称尚无现有加密算法被攻破的证据",
+        "lang": "zh"
+      }
+    ]
   }
 ]

@@ -1,21 +1,5 @@
 [
   {
-    "hanzi": "人生只是支线",
-    "reason": "unverified",
-    "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
-    "sightings": 1,
-    "note": "'Life is just a side quest': consolation template for failed exams/jobs (考研只是人生支线), listed in 2026 meme round-ups (search summary 2026-12-04). No origin or real explainer found; sibling of deck word 人生是旷野 and 地球online."
-  },
-  {
-    "hanzi": "量子末日",
-    "reason": "too-new",
-    "first_seen": "2026-12-04",
-    "last_seen": "2026-12-04",
-    "sightings": 1,
-    "note": "Baidu hot search 2026-12-04 '币圈“量子末日”有多危险' and 'AI引爆“千年虫2.0”': fear that AI/quantum will break encryption, hitting crypto and stocks. News-lane candidate only if it becomes a lasting handle; no source opened."
-  },
-  {
     "hanzi": "新大众XX",
     "reason": "niche",
     "first_seen": "2026-12-05",
@@ -320,11 +304,11 @@
     "note": "Gaming 'monster drops gold coins', extended to squeezing money out of parents (打老头爆金币) and to spending big oneself. 2026-12-31 search found only game-portal/content-farm glosses tracing it to Tieba 家里蹲吧; needs one solid explainer."
   },
   {
-    "hanzi": "拱火",
-    "reason": "backfill",
-    "first_seen": "2026-12-31",
-    "last_seen": "2026-12-31",
+    "hanzi": "低电量人生",
+    "reason": "too-new",
+    "first_seen": "2027-01-01",
+    "last_seen": "2027-01-01",
     "sightings": 1,
-    "note": "To egg on a quarrel / stoke a row for fun; near 引战, contrast deck word 乐子人. 2026-12-31 saw it in a search summary of 萌娘百科 对立厨 (zh.moegirl.org.cn) but opened no page; dialect origin unconfirmed."
+    "note": "'Low-battery life': frankly admitting you have limited energy, grouped with 前额叶友好 and 我已力竭 in 浙江宣传's 2026 meme round-up (nb.ifeng.com/c/8zEAd2A1hc5, 2026-12-29, opened 2027-01-01). Close to deck words 低能量人 and 社交电池; add only if it proves distinct and a second explainer turns up."
   }
 ]
