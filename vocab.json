@@ -13748,5 +13748,128 @@
         "lang": "zh"
       }
     ]
+  },
+  {
+    "id": "bao-gai",
+    "hanzi": "爆改",
+    "pinyin": "bào gǎi",
+    "literal": "explosive (爆) + modify (改)",
+    "short": "to give something or someone a drastic makeover",
+    "meaning": "To transform something, or someone, so thoroughly that the before and after barely match. It works as a verb with an object (爆改宿舍, 'radically redo a dorm room') and also in the pattern 爆改 + new identity, for a person who has jokingly been turned into something else. The point is the contrast: a small tidy-up is not a 爆改.",
+    "meaning_zh": "指对人或事物进行彻底、大幅度的改造，强调改造前后的强烈反差。可以带宾语，如“爆改宿舍”；也可以接新身份，调侃某人摇身一变成了另一种角色。",
+    "example": "她花了一个周末，把出租屋爆改成了小咖啡馆。",
+    "example_pinyin": "Tā huāle yí gè zhōumò, bǎ chūzūwū bàogǎi chéngle xiǎo kāfēiguǎn.",
+    "example_translation": "She spent a weekend transforming her rented flat into a little café.",
+    "context": "爆改 began as car and motorbike talk, for daring changes to a vehicle's looks or insides. By late 2023 it had spread across social media to dorm rooms, flats, shoes and then people: make-up videos in which a middle-aged man comes out looking like a young heart-throb. In July 2024 a Dalian paper counted over 1.7 million posts for it on one platform. It is still going strong. At New Year 2027 the hashtag was about Mr Li, a Zhengzhou street popcorn seller 爆改 into a coffee roaster. A blogger asked him to try beans in his popcorn cannon, and he now offers deep, medium and light 'pops' (深崩、中崩、浅崩) in place of roasts.",
+    "category": "slang",
+    "date_added": "2027-01-02",
+    "sources": [
+      {
+        "url": "https://www.xhby.net/content/s6576ca27e4b06569fa93bc6f.html",
+        "note": "新江苏/地评线 2023-12-11：年轻小伙伴热衷“爆改”（词义来源与例子）",
+        "lang": "zh"
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20240724A09TT500",
+        "note": "大连晚报 2024-07-24：爆改的风，还是吹向了普通人",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.sina.cn/weibo/detail/5382889908210317.html",
+        "note": "新浪转齐鲁晚报 2027-01-01：郑州爆米花大爷爆改咖啡崩豆师",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "yan-chun-zheng",
+    "hanzi": "厌蠢症",
+    "pinyin": "yàn chǔn zhèng",
+    "literal": "loathe (厌) + stupid (蠢) + disorder (症)",
+    "short": "a mock illness: zero patience for stupidity",
+    "meaning": "A made-up 'condition' people claim when someone else's cluelessness makes them furious: the colleague who forgets what you taught them three days ago, the person stuck at the ticket gate. Usually said as 我的厌蠢症要犯了 ('my stupidity allergy is about to flare up'). It is half a joke, but it can sound arrogant, and it is not a real diagnosis.",
+    "meaning_zh": "网友自造的“病名”，指一遇到自己觉得愚蠢、缺乏常识的人或事就烦躁、发火，常说“我的厌蠢症要犯了”。多为夸张的吐槽，并非医学诊断，说多了容易显得傲慢。",
+    "example": "同一个问题他问了五遍，我的厌蠢症要犯了。",
+    "example_pinyin": "Tóng yí gè wèntí tā wènle wǔ biàn, wǒ de yànchǔnzhèng yào fàn le.",
+    "example_translation": "He's asked the same question five times. My stupidity allergy is about to flare up.",
+    "context": "The Beijing News traced the word's move into public debate to a short-video creator, 打工仔小张, whose 'Xiao Zhang teaches you step by step' series went viral. By November 2023 the paper was calling 我的厌蠢症要犯了 a major online catchphrase, seen in bullet comments on TV dramas and under social posts. The argument came with it. Critics say it treats gaps in experience as gaps in worth and looks down on whoever knows less. It hasn't faded: in August 2026 the science outlet Guokr was still asking what sort of 'stupid' these people actually hate, and noted that the target is often an innocent slip or perfectly normal behaviour.",
+    "category": "slang",
+    "date_added": "2027-01-02",
+    "sources": [
+      {
+        "url": "https://www.bjnews.com.cn/detail/1698812159168656.html",
+        "note": "新京报书评周刊 2023-11-01：为什么我们容易犯“厌蠢症”？",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.huxiu.com/article/4885602.html",
+        "note": "虎嗅转果壳 2026-08-24：那些声称自己有“厌蠢症”的人，厌的到底是什么样的“蠢”？",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "wang-zuo",
+    "hanzi": "网左",
+    "pinyin": "wǎng zuǒ",
+    "literal": "internet (网) + left (左), short for 网络左翼",
+    "short": "'online leftist', usually a put-down",
+    "meaning": "A loaded political label. Broadly it covers anyone with left-wing views online, but it mostly points at young people seen as parroting Marxist and class-struggle language without much grasp of real problems. Close in tone to 'keyboard Marxist'. Few people call themselves this; it is normally what someone else calls you in an argument.",
+    "meaning_zh": "“网络左翼”的缩略，带有明显争议。泛指在网上持左翼观点的人，更常特指只会照搬左翼理论和阶级话语、对现实理解肤浅的年轻网民。多为他人贴的标签，含贬义，很少有人自称。",
+    "example": "我就说了句加班太多，评论区就有人骂我是网左。",
+    "example_pinyin": "Wǒ jiù shuōle jù jiābān tài duō, pínglùnqū jiù yǒu rén mà wǒ shì wǎngzuǒ.",
+    "example_translation": "All I said was that there's too much overtime, and someone in the comments called me an online leftist.",
+    "context": "In China's online politics circles (键政圈, from deck word 键政), 网左 is said to have started as fairly neutral shorthand for people spreading Marxism and criticising capitalism. Around 2020, as the economy slowed and young people's sense of unfairness grew, many angrier newcomers joined in. Factions began 'expelling' each other from the left (开除左籍), while critics on the right stretched the label wider. Initium Media reported in May 2026 that the group had moved from the fringe into mainstream view, and that many avoid the name because of its stigma. Left-wing writers call it a smear; their critics say it describes a subculture of posturing.",
+    "category": "social",
+    "date_added": "2027-01-02",
+    "sources": [
+      {
+        "url": "https://theinitium.com/202605xx-mainland-leftwing-young-zh-hans/",
+        "note": "端传媒 2026-05-25：新一代“网左”青年的希望与挣扎",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.szhgh.com/Article/opinion/WeMedia/2026-11-06/417104.html",
+        "note": "红歌会网（左翼立场）2026年11月：当批判只剩立场：网左、平台算法与左翼忧郁",
+        "lang": "zh"
+      },
+      {
+        "url": "https://www.wyzxwk.com/Article/qingnian/2026/01/518018.html",
+        "note": "乌有之乡（左翼立场）2026-01-03：网左调研报告，50人访谈",
+        "lang": "zh"
+      }
+    ]
+  },
+  {
+    "id": "wei-hu-zuo-chang",
+    "hanzi": "为虎作伥",
+    "pinyin": "wèi hǔ zuò chāng",
+    "literal": "for (为) the tiger (虎) act as (作) its ghost servant (伥)",
+    "short": "to do a villain's dirty work",
+    "meaning": "To help a wicked or powerful person harm others. The helper is often a victim too, which gives the phrase its sting: the 伥 is the ghost of someone the tiger has already eaten. Strongly critical. Online, the ghost itself, 伥鬼 (chāngguǐ), is also used as an insult or dark joke about a person.",
+    "meaning_zh": "比喻给恶人当帮凶，帮着坏人害人。“伥”是传说中被老虎吃掉的人变成的鬼，反过来替老虎引诱别人。贬义很重。网上也直接用“伥鬼”来骂人或调侃人。",
+    "example": "明知道是骗局还帮着拉人，这不是为虎作伥吗？",
+    "example_pinyin": "Míng zhīdào shì piànjú hái bāngzhe lā rén, zhè bú shì wèihǔzuòchāng ma?",
+    "example_translation": "Recruiting people when you know it's a scam: isn't that doing the villain's dirty work?",
+    "context": "This comes from folklore. Anyone eaten by a tiger was said to become a 伥, a ghost bound to the beast that lures in its next meal. In a tale set in the 820s and kept in the collection 太平广记, a hunter's trap kills a tiger and its ghosts gather round to weep, until two travellers scold them for mourning their own killer. The late Qing writer 吴趼人 turned the image on people who 'led the tiger in' by serving foreign powers. It still bites because it describes victims who recruit more victims. Netizens now use the ghost by itself: a June 2026 Huxiu piece on revenge-quitting joked about ready-made tutorials for '伥鬼 employees'.",
+    "category": "chengyu",
+    "date_added": "2027-01-02",
+    "sources": [
+      {
+        "url": "https://www.thepaper.cn/newsDetail_forward_12437686",
+        "note": "澎湃新闻 2021-05-01 呼延云：“为虎作伥”的伥究竟是个什么鬼？",
+        "lang": "zh"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Chang_(monster)",
+        "note": "Wikipedia: Chang (monster), legend and idiom",
+        "lang": "en"
+      },
+      {
+        "url": "https://at.laborinfocn6.com/articles/101815",
+        "note": "工劳网转虎嗅 2026-06-07：从“报复”到“安静”（“伥鬼员工”用例）",
+        "lang": "zh"
+      }
+    ]
   }
 ]

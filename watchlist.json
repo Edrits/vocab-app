@@ -1,21 +1,5 @@
 [
   {
-    "hanzi": "新大众XX",
-    "reason": "niche",
-    "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "sightings": 1,
-    "note": "《咬文嚼字》2026 top-ten 流行语 (announced 2026-12-01, m.gmw.cn/2026-12/01/content_1304591061.htm): from the official phrase 新大众文艺 (15th Five-Year Plan proposal, 2026 government work report), spawning 新大众学术/历史/教育. An official/policy coinage so far; add if netizens use it as a joking template rather than only in media."
-  },
-  {
-    "hanzi": "短剧改名",
-    "reason": "too-new",
-    "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "sightings": 1,
-    "note": "Baidu hot search 2026-12-05 '短剧进入大改名时代': 红果短剧 renaming posters and titles under new review rules, replacing sensitive words (an earlier wave in early 2025 swapped 总裁/战神 for 老公/夫人 and poetic titles, 36kr.com/p/3131129809049857). Censorship-lane candidate if a named term or a list of the substitutions emerges."
-  },
-  {
     "hanzi": "善意剧本",
     "reason": "too-new",
     "first_seen": "2026-12-06",
@@ -131,9 +115,9 @@
     "hanzi": "慌啥子嘛",
     "reason": "too-new",
     "first_seen": "2026-12-15",
-    "last_seen": "2026-12-15",
-    "sightings": 1,
-    "note": "Sichuan-dialect 'what's the rush', the title of a song by 困困羊. It spread through AI covers in 赵本山's voice, and 《走马上任》 later bought the song for promotion (Digitaling 2026-12-01). It carries a 松弛感 attitude. Add if it holds up as an everyday catchphrase beyond the song."
+    "last_seen": "2027-01-02",
+    "sightings": 2,
+    "note": "Sichuan-dialect 'what's the rush', the title of a song by 困困羊. It spread through AI covers in 赵本山's voice, and 《走马上任》 later bought the song for promotion (Digitaling 2026-12-01). It carries a 松弛感 attitude. Add if it holds up as an everyday catchphrase beyond the song. | 2027-01-02: 2027-01-02: re-sighted in Sina lists of memes netizens predict for the 2027 Spring Festival Gala (alongside deck words 闪身步, 不烧心). Check again after the gala."
   },
   {
     "hanzi": "雷霆XX",
@@ -310,5 +294,13 @@
     "last_seen": "2027-01-01",
     "sightings": 1,
     "note": "'Low-battery life': frankly admitting you have limited energy, grouped with 前额叶友好 and 我已力竭 in 浙江宣传's 2026 meme round-up (nb.ifeng.com/c/8zEAd2A1hc5, 2026-12-29, opened 2027-01-01). Close to deck words 低能量人 and 社交电池; add only if it proves distinct and a second explainer turns up."
+  },
+  {
+    "hanzi": "伥鬼朋友",
+    "reason": "unverified",
+    "first_seen": "2027-01-02",
+    "last_seen": "2027-01-02",
+    "sightings": 1,
+    "note": "Friend who stands up for you in a row with your partner and ends up the one hurt once you two make up (快懂百科 entry seen in search summary, page 403 on 2027-01-02). Related to deck word 为虎作伥; needs an openable explainer that settles who the 伥鬼 is."
   }
 ]
